@@ -1,0 +1,23 @@
+{
+  "_comment": "Journal full title -> JCR abbreviation. JCR's profile URL accepts only its own abbreviation, never the title. Seeded from danielhttsai.github.io's map; the rest need JCR's search endpoint (a signed-in Web of Science session).",
+  "Asian Journal of Psychiatry": "ASIAN J PSYCHIATR",
+  "BMC Complementary Medicine and Therapies": "BMC COMPLEMENT MED",
+  "BMC Medicine": "BMC MED",
+  "BMJ": "BMJ-BRIT MED J",
+  "British Journal of Clinical Pharmacology": "BRIT J CLIN PHARMACO",
+  "Canadian Medical Association Journal": "CAN MED ASSOC J",
+  "Clinical Epidemiology": "CLIN EPIDEMIOL",
+  "Communications Medicine": "COMMUN MED-LONDON",
+  "Eye": "EYE",
+  "Harm Reduction Journal": "HARM REDUCT J",
+  "Heart Rhythm O2": "HEART RHYTHM O2",
+  "JAMA Network Open": "JAMA NETW OPEN",
+  "Journal of Epidemiology and Community Health": "J EPIDEMIOL COMMUN H",
+  "Mayo Clinic Proceedings": "MAYO CLIN PROC",
+  "Naunyn-Schmiedeberg's Archives of Pharmacology": "N-S ARCH PHARMACOL",
+  "Ophthalmology and Therapy": "OPHTHALMOL THER",
+  "PLOS Medicine": "PLOS MED",
+  "Rheumatology": "RHEUMATOLOGY",
+  "Risk Management and Healthcare Policy": "RISK MANAG HEALTHC P",
+  "The British Journal of Psychiatry": "BRIT J PSYCHIAT"
+}

@@ -1,0 +1,952 @@
+{
+ "1": {
+  "title": "Naunyn-Schmiedeberg's Archives of Pharmacology",
+  "short": "Naunyn-Schmiedeberg's Arch Pharmacol",
+  "issn": "0028-1298"
+ },
+ "2": {
+  "title": "Annals of Internal Medicine",
+  "short": "Ann Intern Med",
+  "issn": "0003-4819"
+ },
+ "3": {
+  "title": "Age and Ageing",
+  "short": "",
+  "issn": "0002-0729"
+ },
+ "4": {
+  "title": "Addiction",
+  "short": "Addiction",
+  "issn": "0965-2140"
+ },
+ "5": {
+  "title": "Nephrology Dialysis Transplantation",
+  "short": "",
+  "issn": "0931-0509"
+ },
+ "6": {
+  "title": "Eye",
+  "short": "Eye",
+  "issn": "0950-222X"
+ },
+ "7": {
+  "title": "Drug Safety",
+  "short": "Drug Saf",
+  "issn": "0114-5916"
+ },
+ "8": {
+  "title": "The British Journal of Psychiatry",
+  "short": "Br J Psychiatry",
+  "issn": "0007-1250"
+ },
+ "9": {
+  "title": "Drug Safety",
+  "short": "Drug Saf",
+  "issn": "0114-5916"
+ },
+ "10": {
+  "title": "Environmental Toxicology and Pharmacology",
+  "short": "Environmental Toxicology and Pharmacology",
+  "issn": "1382-6689"
+ },
+ "11": {
+  "title": "Arthritis &amp; Rheumatology",
+  "short": "Arthritis &amp; Rheumatology",
+  "issn": "2326-5191"
+ },
+ "12": {
+  "title": "Clinical Pharmacology &amp; Therapeutics",
+  "short": "Clin Pharma and Therapeutics",
+  "issn": "0009-9236"
+ },
+ "13": {
+  "title": "Clinical Epidemiology",
+  "short": "CLEP",
+  "issn": "1179-1349"
+ },
+ "14": {
+  "title": "JAMA Network Open",
+  "short": "JAMA Netw Open",
+  "issn": "2574-3805"
+ },
+ "15": {
+  "title": "Communications Medicine",
+  "short": "Commun Med",
+  "issn": "2730-664X"
+ },
+ "16": {
+  "title": "Ophthalmology and Therapy",
+  "short": "Ophthalmol Ther",
+  "issn": "2193-8245"
+ },
+ "17": {
+  "title": "British Journal of Clinical Pharmacology",
+  "short": "Br J Clin Pharmacol",
+  "issn": "0306-5251"
+ },
+ "18": {
+  "title": "Neurology",
+  "short": "Neurology",
+  "issn": "0028-3878"
+ },
+ "19": {
+  "title": "Schizophrenia Bulletin",
+  "short": "",
+  "issn": "0586-7614"
+ },
+ "20": {
+  "title": "PLOS Medicine",
+  "short": "PLoS Med",
+  "issn": "1549-1676"
+ },
+ "21": {
+  "title": "Epidemiology and Psychiatric Sciences",
+  "short": "Epidemiol Psychiatr Sci",
+  "issn": "2045-7960"
+ },
+ "22": {
+  "title": "Harm Reduction Journal",
+  "short": "Harm Reduct J",
+  "issn": "1477-7517"
+ },
+ "23": {
+  "title": "Ophthalmology and Therapy",
+  "short": "Ophthalmol Ther",
+  "issn": "2193-8245"
+ },
+ "24": {
+  "title": "Naunyn-Schmiedeberg's Archives of Pharmacology",
+  "short": "Naunyn-Schmiedeberg's Arch Pharmacol",
+  "issn": "0028-1298"
+ },
+ "25": {
+  "title": "Osteoporosis International",
+  "short": "Osteoporos Int",
+  "issn": "0937-941X"
+ },
+ "27": {
+  "title": "JAMA Internal Medicine",
+  "short": "JAMA Intern Med",
+  "issn": "2168-6106"
+ },
+ "28": {
+  "title": "Psychiatry and Clinical Neurosciences",
+  "short": "Psychiatry Clin Neurosci",
+  "issn": "1323-1316"
+ },
+ "29": {
+  "title": "Thrombosis and Haemostasis",
+  "short": "Thromb Haemost",
+  "issn": "0340-6245"
+ },
+ "30": {
+  "title": "BMC Medicine",
+  "short": "BMC Med",
+  "issn": "1741-7015"
+ },
+ "31": {
+  "title": "The British Journal of Psychiatry",
+  "short": "Br J Psychiatry",
+  "issn": "0007-1250"
+ },
+ "32": {
+  "title": "European Heart Journal",
+  "short": "",
+  "issn": "0195-668X"
+ },
+ "33": {
+  "title": "Clinical Epidemiology",
+  "short": "CLEP",
+  "issn": "1179-1349"
+ },
+ "35": {
+  "title": "Mayo Clinic Proceedings",
+  "short": "Mayo Clinic Proceedings",
+  "issn": "0025-6196"
+ },
+ "37": {
+  "title": "JAMA Network Open",
+  "short": "JAMA Netw Open",
+  "issn": "2574-3805"
+ },
+ "38": {
+  "title": "Clinical Epidemiology",
+  "short": "CLEP",
+  "issn": "1179-1349"
+ },
+ "39": {
+  "title": "Risk Management and Healthcare Policy",
+  "short": "RMHP",
+  "issn": "1179-1594"
+ },
+ "40": {
+  "title": "JAMA Network Open",
+  "short": "JAMA Netw Open",
+  "issn": "2574-3805"
+ },
+ "41": {
+  "title": "JDDG: Journal der Deutschen Dermatologischen Gesellschaft",
+  "short": "J Deutsche Derma Gesell",
+  "issn": "1610-0379"
+ },
+ "42": {
+  "title": "Epidemiology and Health",
+  "short": "Epidemiol Health",
+  "issn": "2092-7193"
+ },
+ "43": {
+  "title": "Rheumatology",
+  "short": "",
+  "issn": "1462-0324"
+ },
+ "44": {
+  "title": "BMJ Open",
+  "short": "BMJ Open",
+  "issn": "2044-6055"
+ },
+ "45": {
+  "title": "BMC Complementary Medicine and Therapies",
+  "short": "BMC Complement Med Ther",
+  "issn": "2662-7671"
+ },
+ "46": {
+  "title": "Diabetes/Metabolism Research and Reviews",
+  "short": "Diabetes Metabolism Res",
+  "issn": "1520-7552"
+ },
+ "48": {
+  "title": "British Journal of Dermatology",
+  "short": "",
+  "issn": "0007-0963"
+ },
+ "49": {
+  "title": "Clinical Drug Investigation",
+  "short": "Clin Drug Investig",
+  "issn": "1173-2563"
+ },
+ "50": {
+  "title": "Clinical Kidney Journal",
+  "short": "",
+  "issn": "2048-8505"
+ },
+ "51": {
+  "title": "Epidemiology and Health",
+  "short": "Epidemiol Health",
+  "issn": "2092-7193"
+ },
+ "52": {
+  "title": "Communications Medicine",
+  "short": "Commun Med",
+  "issn": "2730-664X"
+ },
+ "53": {
+  "title": "British Journal of Ophthalmology",
+  "short": "Br J Ophthalmol",
+  "issn": "0007-1161"
+ },
+ "54": {
+  "title": "Journal of Hepatocellular Carcinoma",
+  "short": "JHC",
+  "issn": "2253-5969"
+ },
+ "55": {
+  "title": "JAMA Network Open",
+  "short": "JAMA Netw Open",
+  "issn": "2574-3805"
+ },
+ "56": {
+  "title": "Journal of Epidemiology and Community Health",
+  "short": "J Epidemiol Community Health",
+  "issn": "0143-005X"
+ },
+ "57": {
+  "title": "eClinicalMedicine",
+  "short": "eClinicalMedicine",
+  "issn": "2589-5370"
+ },
+ "59": {
+  "title": "Clinical Pharmacology &amp; Therapeutics",
+  "short": "Clin Pharma and Therapeutics",
+  "issn": "0009-9236"
+ },
+ "60": {
+  "title": "eBioMedicine",
+  "short": "eBioMedicine",
+  "issn": "2352-3964"
+ },
+ "61": {
+  "title": "Osteoporosis International",
+  "short": "Osteoporos Int",
+  "issn": "0937-941X"
+ },
+ "62": {
+  "title": "Canadian Medical Association Journal",
+  "short": "CMAJ",
+  "issn": "0820-3946"
+ },
+ "65": {
+  "title": "American Journal of Ophthalmology",
+  "short": "American Journal of Ophthalmology",
+  "issn": "0002-9394"
+ },
+ "66": {
+  "title": "Heart Rhythm O2",
+  "short": "Heart Rhythm O2",
+  "issn": "2666-5018"
+ },
+ "67": {
+  "title": "BMJ Mental Health",
+  "short": "BMJ Ment Health",
+  "issn": "2755-9734"
+ },
+ "68": {
+  "title": "Pharmacoepidemiology and Drug Safety",
+  "short": "Pharmacoepidemiology and Drug",
+  "issn": "1053-8569"
+ },
+ "69": {
+  "title": "Clinical Epidemiology",
+  "short": "CLEP",
+  "issn": "1179-1349"
+ },
+ "70": {
+  "title": "BMC Medicine",
+  "short": "BMC Med",
+  "issn": "1741-7015"
+ },
+ "71": {
+  "title": "BMC Medical Education",
+  "short": "BMC Med Educ",
+  "issn": "1472-6920"
+ },
+ "72": {
+  "title": "JAMA Network Open",
+  "short": "JAMA Netw Open",
+  "issn": "2574-3805"
+ },
+ "73": {
+  "title": "Age and Ageing",
+  "short": "",
+  "issn": "0002-0729"
+ },
+ "74": {
+  "title": "Diabetes &amp; Metabolism",
+  "short": "Diabetes &amp; Metabolism",
+  "issn": "1262-3636"
+ },
+ "75": {
+  "title": "Nature Medicine",
+  "short": "Nat Med",
+  "issn": "1078-8956"
+ },
+ "76": {
+  "title": "Medical Education",
+  "short": "Medical Education",
+  "issn": "0308-0110"
+ },
+ "77": {
+  "title": "Diabetes &amp; Metabolism",
+  "short": "Diabetes &amp; Metabolism",
+  "issn": "1262-3636"
+ },
+ "78": {
+  "title": "Biomedical Journal",
+  "short": "Biomedical Journal",
+  "issn": "2319-4170"
+ },
+ "79": {
+  "title": "Critical Care Medicine",
+  "short": "",
+  "issn": "0090-3493"
+ },
+ "80": {
+  "title": "JAMA Network Open",
+  "short": "JAMA Netw Open",
+  "issn": "2574-3805"
+ },
+ "81": {
+  "title": "Journal of Affective Disorders",
+  "short": "Journal of Affective Disorders",
+  "issn": "0165-0327"
+ },
+ "82": {
+  "title": "Frontiers in Immunology",
+  "short": "Front. Immunol.",
+  "issn": "1664-3224"
+ },
+ "83": {
+  "title": "JAMA Network Open",
+  "short": "JAMA Netw Open",
+  "issn": "2574-3805"
+ },
+ "84": {
+  "title": "Diabetes/Metabolism Research and Reviews",
+  "short": "Diabetes Metabolism Res",
+  "issn": "1520-7552"
+ },
+ "85": {
+  "title": "Biomedical Journal",
+  "short": "Biomedical Journal",
+  "issn": "2319-4170"
+ },
+ "86": {
+  "title": "BMJ Supportive &amp; Palliative Care",
+  "short": "BMJ Support Palliat Care",
+  "issn": "2045-435X"
+ },
+ "87": {
+  "title": "Clinical Kidney Journal",
+  "short": "",
+  "issn": "2048-8505"
+ },
+ "88": {
+  "title": "JAMA Internal Medicine",
+  "short": "JAMA Intern Med",
+  "issn": "2168-6106"
+ },
+ "89": {
+  "title": "Clinical Epidemiology",
+  "short": "CLEP",
+  "issn": "1179-1349"
+ },
+ "90": {
+  "title": "eClinicalMedicine",
+  "short": "eClinicalMedicine",
+  "issn": "2589-5370"
+ },
+ "91": {
+  "title": "Biomedical Journal",
+  "short": "Biomedical Journal",
+  "issn": "2319-4170"
+ },
+ "92": {
+  "title": "BioDrugs",
+  "short": "BioDrugs",
+  "issn": "1173-8804"
+ },
+ "93": {
+  "title": "BMJ",
+  "short": "BMJ",
+  "issn": "1756-1833"
+ },
+ "94": {
+  "title": "BMJ",
+  "short": "BMJ",
+  "issn": "1756-1833"
+ },
+ "95": {
+  "title": "International Journal of General Medicine",
+  "short": "IJGM",
+  "issn": "1178-7074"
+ },
+ "96": {
+  "title": "Journal of Internal Medicine",
+  "short": "J Intern Med",
+  "issn": "0954-6820"
+ },
+ "97": {
+  "title": "",
+  "short": "",
+  "issn": ""
+ },
+ "98": {
+  "title": "BMC Cancer",
+  "short": "BMC Cancer",
+  "issn": "1471-2407"
+ },
+ "99": {
+  "title": "Scientific Reports",
+  "short": "Sci Rep",
+  "issn": "2045-2322"
+ },
+ "100": {
+  "title": "BioDrugs",
+  "short": "BioDrugs",
+  "issn": "1173-8804"
+ },
+ "102": {
+  "title": "Asian Journal of Psychiatry",
+  "short": "Asian Journal of Psychiatry",
+  "issn": "1876-2018"
+ },
+ "103": {
+  "title": "Critical Care",
+  "short": "Crit Care",
+  "issn": "1364-8535"
+ },
+ "104": {
+  "title": "International Journal of Cancer",
+  "short": "Intl Journal of Cancer",
+  "issn": "0020-7136"
+ },
+ "105": {
+  "title": "International Journal of Geriatric Psychiatry",
+  "short": "Int J Geriat Psychiatry",
+  "issn": "0885-6230"
+ },
+ "106": {
+  "title": "Age and Ageing",
+  "short": "",
+  "issn": "0002-0729"
+ },
+ "107": {
+  "title": "Clinical Epidemiology",
+  "short": "CLEP",
+  "issn": "1179-1349"
+ },
+ "108": {
+  "title": "Cardiovascular Diabetology",
+  "short": "Cardiovasc Diabetol",
+  "issn": "1475-2840"
+ },
+ "109": {
+  "title": "Clinical Epidemiology",
+  "short": "CLEP",
+  "issn": "1179-1349"
+ },
+ "110": {
+  "title": "eClinicalMedicine",
+  "short": "eClinicalMedicine",
+  "issn": "2589-5370"
+ },
+ "111": {
+  "title": "Asia-Pacific Journal of Ophthalmology",
+  "short": "Asia-Pacific Journal of Ophthalmology",
+  "issn": "2162-0989"
+ },
+ "112": {
+  "title": "Frontiers in Medicine",
+  "short": "Front. Med.",
+  "issn": "2296-858X"
+ },
+ "113": {
+  "title": "JAMA Network Open",
+  "short": "JAMA Netw Open",
+  "issn": "2574-3805"
+ },
+ "114": {
+  "title": "The Lancet Regional Health - Western Pacific",
+  "short": "The Lancet Regional Health - Western Pacific",
+  "issn": "2666-6065"
+ },
+ "115": {
+  "title": "Frontiers in Cardiovascular Medicine",
+  "short": "Front. Cardiovasc. Med.",
+  "issn": "2297-055X"
+ },
+ "116": {
+  "title": "BMC Medicine",
+  "short": "BMC Med",
+  "issn": "1741-7015"
+ },
+ "117": {
+  "title": "Osteoporosis International",
+  "short": "Osteoporos Int",
+  "issn": "0937-941X"
+ },
+ "118": {
+  "title": "BioDrugs",
+  "short": "BioDrugs",
+  "issn": "1173-8804"
+ },
+ "119": {
+  "title": "",
+  "short": "",
+  "issn": ""
+ },
+ "120": {
+  "title": "Frontiers in Neurology",
+  "short": "Front. Neurol.",
+  "issn": "1664-2295"
+ },
+ "121": {
+  "title": "BioDrugs",
+  "short": "BioDrugs",
+  "issn": "1173-8804"
+ },
+ "122": {
+  "title": "Scientific Reports",
+  "short": "Sci Rep",
+  "issn": "2045-2322"
+ },
+ "123": {
+  "title": "Clinical Epidemiology",
+  "short": "CLEP",
+  "issn": "1179-1349"
+ },
+ "124": {
+  "title": "RMD Open",
+  "short": "RMD Open",
+  "issn": "2056-5933"
+ },
+ "125": {
+  "title": "Diabetes &amp; Metabolism",
+  "short": "Diabetes &amp; Metabolism",
+  "issn": "1262-3636"
+ },
+ "126": {
+  "title": "European Child &amp; Adolescent Psychiatry",
+  "short": "Eur Child Adolesc Psychiatry",
+  "issn": "1018-8827"
+ },
+ "127": {
+  "title": "Clinical Pharmacology &amp; Therapeutics",
+  "short": "Clin Pharma and Therapeutics",
+  "issn": "0009-9236"
+ },
+ "128": {
+  "title": "Cardiovascular Diabetology",
+  "short": "Cardiovasc Diabetol",
+  "issn": "1475-2840"
+ },
+ "129": {
+  "title": "Epidemiology and Psychiatric Sciences",
+  "short": "Epidemiol Psychiatr Sci",
+  "issn": "2045-7960"
+ },
+ "130": {
+  "title": "Scientific Reports",
+  "short": "Sci Rep",
+  "issn": "2045-2322"
+ },
+ "131": {
+  "title": "Archives of Osteoporosis",
+  "short": "Arch Osteoporos",
+  "issn": "1862-3522"
+ },
+ "132": {
+  "title": "Pharmacoepidemiology and Drug Safety",
+  "short": "Pharmacoepidemiology and Drug",
+  "issn": "1053-8569"
+ },
+ "133": {
+  "title": "Scientific Reports",
+  "short": "Sci Rep",
+  "issn": "2045-2322"
+ },
+ "134": {
+  "title": "BMJ",
+  "short": "BMJ",
+  "issn": "1756-1833"
+ },
+ "135": {
+  "title": "BioDrugs",
+  "short": "BioDrugs",
+  "issn": "1173-8804"
+ },
+ "136": {
+  "title": "",
+  "short": "",
+  "issn": ""
+ },
+ "137": {
+  "title": "Cancers",
+  "short": "Cancers",
+  "issn": "2072-6694"
+ },
+ "138": {
+  "title": "BMJ Open",
+  "short": "BMJ Open",
+  "issn": "2044-6055"
+ },
+ "139": {
+  "title": "Journal of Psychiatric Research",
+  "short": "Journal of Psychiatric Research",
+  "issn": "0022-3956"
+ },
+ "140": {
+  "title": "Pharmacoepidemiology and Drug Safety",
+  "short": "Pharmacoepidemiology and Drug",
+  "issn": "1053-8569"
+ },
+ "141": {
+  "title": "The Journal of Dermatology",
+  "short": "The Journal of Dermatology",
+  "issn": "0385-2407"
+ },
+ "142": {
+  "title": "Pharmacoepidemiology and Drug Safety",
+  "short": "Pharmacoepidemiology and Drug",
+  "issn": "1053-8569"
+ },
+ "143": {
+  "title": "European Child &amp; Adolescent Psychiatry",
+  "short": "Eur Child Adolesc Psychiatry",
+  "issn": "1018-8827"
+ },
+ "144": {
+  "title": "Haemophilia",
+  "short": "Haemophilia",
+  "issn": "1351-8216"
+ },
+ "145": {
+  "title": "Journal of Patient Safety",
+  "short": "J Patient Saf",
+  "issn": "1549-8425"
+ },
+ "146": {
+  "title": "PLOS ONE",
+  "short": "PLoS ONE",
+  "issn": "1932-6203"
+ },
+ "147": {
+  "title": "BMJ Open Diabetes Research &amp; Care",
+  "short": "BMJ Open Diab Res Care",
+  "issn": "2052-4897"
+ },
+ "148": {
+  "title": "Journal of Psychiatric Research",
+  "short": "Journal of Psychiatric Research",
+  "issn": "0022-3956"
+ },
+ "149": {
+  "title": "Drug and Alcohol Dependence",
+  "short": "Drug and Alcohol Dependence",
+  "issn": "0376-8716"
+ },
+ "150": {
+  "title": "CNS Drugs",
+  "short": "CNS Drugs",
+  "issn": "1172-7047"
+ },
+ "151": {
+  "title": "Critical Care",
+  "short": "Crit Care",
+  "issn": "1364-8535"
+ },
+ "152": {
+  "title": "PLOS ONE",
+  "short": "PLoS ONE",
+  "issn": "1932-6203"
+ },
+ "153": {
+  "title": "Current Opinion in Psychiatry",
+  "short": "",
+  "issn": "0951-7367"
+ },
+ "154": {
+  "title": "Reproductive Sciences",
+  "short": "Reprod. Sci.",
+  "issn": "1933-7191"
+ },
+ "155": {
+  "title": "Cardiovascular Diabetology",
+  "short": "Cardiovasc Diabetol",
+  "issn": "1475-2840"
+ },
+ "156": {
+  "title": "Annals of the New York Academy of Sciences",
+  "short": "Annals of the New York Academy of Sciences",
+  "issn": "0077-8923"
+ },
+ "157": {
+  "title": "Diabetes, Obesity and Metabolism",
+  "short": "Diabetes Obesity Metabolism",
+  "issn": "1462-8902"
+ },
+ "158": {
+  "title": "BMJ Open Diabetes Research &amp; Care",
+  "short": "BMJ Open Diab Res Care",
+  "issn": "2052-4897"
+ },
+ "159": {
+  "title": "British Journal of Cancer",
+  "short": "Br J Cancer",
+  "issn": "0007-0920"
+ },
+ "160": {
+  "title": "Rheumatology",
+  "short": "",
+  "issn": "1462-0324"
+ },
+ "161": {
+  "title": "Cardiovascular Diabetology",
+  "short": "Cardiovasc Diabetol",
+  "issn": "1475-2840"
+ },
+ "162": {
+  "title": "Alimentary Pharmacology &amp; Therapeutics",
+  "short": "Aliment Pharmacol Ther",
+  "issn": "0269-2813"
+ },
+ "164": {
+  "title": "Pharmacoepidemiology and Drug Safety",
+  "short": "Pharmacoepidemiology and Drug",
+  "issn": "1053-8569"
+ },
+ "165": {
+  "title": "BMJ",
+  "short": "BMJ",
+  "issn": "0959-8138"
+ },
+ "166": {
+  "title": "PLOS ONE",
+  "short": "PLoS ONE",
+  "issn": "1932-6203"
+ },
+ "167": {
+  "title": "Pharmacoepidemiology and Drug Safety",
+  "short": "Pharmacoepidemiology and Drug",
+  "issn": "1053-8569"
+ },
+ "169": {
+  "title": "PLOS ONE",
+  "short": "PLoS ONE",
+  "issn": "1932-6203"
+ },
+ "170": {
+  "title": "Journal of Patient Safety",
+  "short": "J Patient Saf",
+  "issn": "1549-8425"
+ },
+ "171": {
+  "title": "Journal of Patient Safety",
+  "short": "J Patient Saf",
+  "issn": "1549-8425"
+ },
+ "172": {
+  "title": "Clinical Epidemiology",
+  "short": "CLEP",
+  "issn": "1179-1349"
+ },
+ "174": {
+  "title": "Archives of Medical Science",
+  "short": "aoms",
+  "issn": "1734-1922"
+ },
+ "175": {
+  "title": "Pharmacoepidemiology and Drug Safety",
+  "short": "Pharmacoepidemiology and Drug",
+  "issn": "1053-8569"
+ },
+ "176": {
+  "title": "European Journal of Epidemiology",
+  "short": "Eur J Epidemiol",
+  "issn": "0393-2990"
+ },
+ "177": {
+  "title": "Open Heart",
+  "short": "Open Heart",
+  "issn": "2053-3624"
+ },
+ "178": {
+  "title": "Expert Opinion on Drug Safety",
+  "short": "Expert Opinion on Drug Safety",
+  "issn": "1474-0338"
+ },
+ "179": {
+  "title": "Statistics in Medicine",
+  "short": "Statist. Med.",
+  "issn": "0277-6715"
+ },
+ "180": {
+  "title": "Geriatrics &amp; Gerontology International",
+  "short": "Geriatrics Gerontology Int",
+  "issn": "1444-1586"
+ },
+ "182": {
+  "title": "Pharmacoepidemiology and Drug Safety",
+  "short": "Pharmacoepidemiol Drug Saf",
+  "issn": "1053-8569"
+ },
+ "183": {
+  "title": "Pharmacoepidemiology and Drug Safety",
+  "short": "Pharmacoepidemiol Drug Saf",
+  "issn": "1053-8569"
+ },
+ "184": {
+  "title": "International Journal of Clinical Pharmacy",
+  "short": "Int J Clin Pharm",
+  "issn": "2210-7703"
+ },
+ "185": {
+  "title": "Journal of the American Geriatrics Society",
+  "short": "J American Geriatrics Society",
+  "issn": "0002-8614"
+ },
+ "186": {
+  "title": "Current Epidemiology Reports",
+  "short": "Curr Epidemiol Rep",
+  "issn": "2196-2995"
+ },
+ "188": {
+  "title": "Drug Safety",
+  "short": "Drug Saf",
+  "issn": "0114-5916"
+ },
+ "189": {
+  "title": "Pharmacoepidemiology and Drug Safety",
+  "short": "Pharmacoepidemiol Drug Saf",
+  "issn": "1053-8569"
+ },
+ "190": {
+  "title": "Breast Cancer Research and Treatment",
+  "short": "Breast Cancer Res Treat",
+  "issn": "0167-6806"
+ },
+ "191": {
+  "title": "Journal of the American Geriatrics Society",
+  "short": "J American Geriatrics Society",
+  "issn": "0002-8614"
+ },
+ "192": {
+  "title": "Journal of Stroke and Cerebrovascular Diseases",
+  "short": "Journal of Stroke and Cerebrovascular Diseases",
+  "issn": "1052-3057"
+ },
+ "193": {
+  "title": "Evidence Based Mental Health",
+  "short": "Evid Based Mental Health",
+  "issn": "1362-0347"
+ },
+ "194": {
+  "title": "International Journal of Stroke",
+  "short": "International Journal of Stroke",
+  "issn": "1747-4930"
+ },
+ "195": {
+  "title": "Journal of the Formosan Medical Association",
+  "short": "Journal of the Formosan Medical Association",
+  "issn": "0929-6646"
+ },
+ "196": {
+  "title": "The Lancet Neurology",
+  "short": "The Lancet Neurology",
+  "issn": "1474-4422"
+ },
+ "197": {
+  "title": "International Urology and Nephrology",
+  "short": "Int Urol Nephrol",
+  "issn": "0301-1623"
+ },
+ "198": {
+  "title": "PLoS ONE",
+  "short": "PLoS ONE",
+  "issn": "1932-6203"
+ },
+ "200": {
+  "title": "Pharmacoepidemiology and Drug Safety",
+  "short": "Pharmacoepidemiology and Drug",
+  "issn": "1053-8569"
+ },
+ "201": {
+  "title": "Pharmacoepidemiology and Drug Safety",
+  "short": "Pharmacoepidemiology and Drug",
+  "issn": "1053-8569"
+ },
+ "202": {
+  "title": "Pharmacoepidemiology and Drug Safety",
+  "short": "Pharmacoepidemiology and Drug",
+  "issn": "1053-8569"
+ },
+ "203": {
+  "title": "Schizophrenia Bulletin",
+  "short": "Schizophrenia Bulletin",
+  "issn": "0586-7614"
+ },
+ "204": {
+  "title": "Epilepsia",
+  "short": "Epilepsia",
+  "issn": "0013-9580"
+ }
+}

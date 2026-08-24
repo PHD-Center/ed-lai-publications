@@ -4,7 +4,7 @@ Single self-contained HTML file — no build step, no external requests — styl
 match danielhttsai.github.io/publications (same brand tokens, year grouping,
 sticky year headings, left-rule list).
 """
-import json, io, re, html, os, subprocess
+import json, io, re, html, os, subprocess, urllib.parse
 
 # The CV is deliberately NOT kept in this repo: even the "public version" carries
 # a personal mobile number, birth year and sex. Point this at your local copy.
@@ -184,8 +184,46 @@ def author_map(pubs):
 
 
 
+def load_ids():
+    """DOI / PubMed / PMC identifiers resolved by resolve_ids.py, if it has run.
+
+    The CV carries none, so they are looked up separately and cached. A paper with
+    no confident match simply gets no links rather than a guessed one.
+    """
+    p = os.path.join(OUT_DIR, "ids.json")
+    if not os.path.exists(p):
+        return {}
+    return json.load(io.open(p, encoding="utf-8"))
+
+
+JCR_YEAR = 2025
+
+
+def load_jcr():
+    """journal title per paper, and title -> JCR abbreviation.
+
+    JCR's profile URL accepts only its own abbreviation, never the journal name;
+    a title yields a page that renders but shows every metric as N/A. Papers whose
+    journal has no confirmed abbreviation get no JCR link.
+    """
+    def rd(name):
+        p = os.path.join(OUT_DIR, name)
+        return json.load(io.open(p, encoding="utf-8")) if os.path.exists(p) else {}
+    per_paper = rd("journals.json")
+    abbrev = {k: v for k, v in rd("jcr-journals.json").items() if not k.startswith("_")}
+    return per_paper, abbrev
+
+
 def build():
     stats, pubs = extract()
+    ids = load_ids()
+    jrn, jcr_abbrev = load_jcr()
+    for p in pubs:
+        p.update({k: v for k, v in (ids.get(str(p["n"])) or {}).items()
+                  if k in ("doi", "pmid", "pmcid")})
+        jt = (jrn.get(str(p["n"])) or {}).get("title", "")
+        p["journalTitle"] = jt
+        p["jcr"] = jcr_abbrev.get(jt, "")
     for p in pubs:
         # An asterisk on any spelling of his name marks him corresponding; the
         # abbreviation carries the asterisk through, so test the rewritten form.
@@ -199,17 +237,35 @@ def build():
         items = [p for p in pubs if p["year"] == y]
         rows = []
         for p in items:
+            # Impact factor and category ranking are deliberately not shown.
             meta = []
-            if p["impactFactor"]:
-                meta.append(f'<span class="if">IF {html.escape(p["impactFactor"])}</span>')
-            if p["ranking"]:
-                meta.append(f'<span class="rank">{html.escape(p["ranking"])}</span>')
+            doi, pmid, pmcid = p.get("doi", ""), p.get("pmid", ""), p.get("pmcid", "")
+            if pmcid:
+                meta.append(f'<a class="ft" href="https://pmc.ncbi.nlm.nih.gov/articles/{html.escape(pmcid)}/"'
+                            f' target="_blank" rel="noopener" title="Free full text on PubMed Central">Full text &#8599;</a>')
+            elif pmid:
+                meta.append(f'<a class="ft" href="https://pubmed.ncbi.nlm.nih.gov/{html.escape(pmid)}/"'
+                            f' target="_blank" rel="noopener" title="Abstract on PubMed">PubMed &#8599;</a>')
+            if doi:
+                meta.append(f'<a class="doi" href="https://doi.org/{html.escape(doi)}"'
+                            f' target="_blank" rel="noopener">DOI &#8599;</a>')
+                meta.append(f'<button type="button" class="cite-btn" data-doi="{html.escape(doi, quote=True)}"'
+                            f' title="Download a RIS file for EndNote / Zotero / Mendeley">&#10697; Cite</button>')
+            if p.get("jcr"):
+                meta.append(
+                    '<a class="doi" target="_blank" rel="noopener"'
+                    f' title="{html.escape(p["journalTitle"], quote=True)} &mdash; impact factor on'
+                    ' Journal Citation Reports (needs Web of Science access)"'
+                    f' href="https://jcr.clarivate.com/jcr-jp/journal-profile?journal='
+                    f'{urllib.parse.quote(p["jcr"])}&amp;year={JCR_YEAR}">JCR &#8599;</a>')
             if p["corresponding"]:
                 meta.append('<span class="corr">Corresponding author</span>')
+            if pmcid:
+                meta.append('<span class="oa">Open access</span>')
             rows.append(
                 f'<li class="pub{" corr-pub" if p["corresponding"] else ""}" '
                 f'data-t="{html.escape(p["citation"].lower(), quote=True)}">'
-                f'<p class="cite"><span class="num">{p["n"]}.</span> {cite_html(p["citation"])}</p>'
+                f'<p class="cite">{cite_html(p["citation"])}</p>'
                 + (f'<div class="meta">{"".join(meta)}</div>' if meta else "")
                 + "</li>")
         sections.append(
@@ -280,12 +336,17 @@ def build():
   li.corr-pub {{ border-left-color:var(--brand-600); }}
   .cite {{ margin:0; font-size:.9rem; line-height:1.65; }}
   .cite strong {{ color:var(--ink); font-weight:700; }}
-  .num {{ color:#94a3b8; font-variant-numeric:tabular-nums; margin-right:.15rem; }}
-  .meta {{ margin-top:.4rem; display:flex; flex-wrap:wrap; gap:.4rem .55rem; align-items:center;
-    font-size:.72rem; }}
-  .if {{ font-weight:700; color:var(--brand-700); background:var(--brand-50);
-    border-radius:999px; padding:.12rem .5rem; }}
-  .rank {{ color:var(--muted); }}
+  .meta {{ margin-top:.45rem; display:flex; flex-wrap:wrap; gap:.35rem .85rem; align-items:center;
+    font-size:.75rem; }}
+  .meta a, .cite-btn {{ text-decoration:none; }}
+  .meta a:hover, .cite-btn:hover {{ text-decoration:underline; }}
+  .ft {{ font-weight:700; color:var(--brand-600); }}
+  .doi {{ color:var(--muted); }}
+  .doi:hover {{ color:var(--brand-600); }}
+  .cite-btn {{ font:inherit; font-size:.75rem; font-weight:700; color:var(--brand-600);
+    background:none; border:0; padding:0; cursor:pointer; }}
+  .cite-btn[disabled] {{ opacity:.5; cursor:default; text-decoration:none; }}
+  .oa {{ color:var(--accent); font-weight:600; }}
   .corr {{ font-weight:700; text-transform:uppercase; letter-spacing:.06em;
     color:var(--accent); }}
 
@@ -316,8 +377,10 @@ def build():
   </div>
   <p class="legend">
     <span class="dot"></span>A green rule and <span style="color:var(--accent);font-weight:700">Corresponding author</span> mark papers where Prof. Lai is corresponding author.
-    <span class="sep">&middot;</span>Impact factor and category ranking are as recorded in the CV at the time of publication.
-    <span class="sep">&middot;</span>Source: Scopus, updated August 2026.
+    <span class="sep">&middot;</span>Full text links to PubMed Central where the paper is open access, otherwise to the PubMed abstract.
+    <span class="sep">&middot;</span>Cite downloads a RIS file for EndNote, Zotero or Mendeley.
+    <span class="sep">&middot;</span>JCR opens the journal's impact factor (needs Web of Science access).
+    <span class="sep">&middot;</span>Publication metrics from Scopus, updated August 2026.
   </p>
 
   <div class="tools">
@@ -351,6 +414,27 @@ def build():
     empty.style.display = n ? 'none' : 'block';
   }}
   show(total);
+
+  // Cite: fetch RIS from Crossref on demand rather than embedding 204 records.
+  document.addEventListener('click', function (ev) {{
+    var b = ev.target.closest && ev.target.closest('.cite-btn');
+    if (!b) return;
+    var doi = b.getAttribute('data-doi'), label = b.textContent;
+    b.disabled = true; b.textContent = 'Fetching…';
+    fetch('https://api.crossref.org/works/' + encodeURIComponent(doi) +
+          '/transform/application/x-research-info-systems')
+      .then(function (r) {{ if (!r.ok) throw new Error(r.status); return r.text(); }})
+      .then(function (ris) {{
+        var url = URL.createObjectURL(new Blob([ris], {{ type: 'application/x-research-info-systems' }}));
+        var a = document.createElement('a');
+        a.href = url; a.download = doi.replace(/[^\\w.-]+/g, '-') + '.ris';
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(function () {{ URL.revokeObjectURL(url); }}, 1000);
+        b.textContent = label;
+      }})
+      .catch(function () {{ b.textContent = 'Unavailable'; }})
+      .then(function () {{ b.disabled = false; }});
+  }});
 
   var t;
   q.addEventListener('input', function () {{

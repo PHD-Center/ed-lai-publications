@@ -5,6 +5,11 @@
   "impactFactor": "4.0",
   "ranking": "PHARMACOLOGY & PHARMACY-SCIE, 109/356",
   "year": "2026",
+  "doi": "10.1007/s00210-026-05793-w",
+  "pmid": "42576020",
+  "pmcid": "",
+  "journalTitle": "Naunyn-Schmiedeberg's Archives of Pharmacology",
+  "jcr": "N-S ARCH PHARMACOL",
   "corresponding": true
  },
  {
@@ -13,6 +18,11 @@
   "impactFactor": "17.2",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 9/336",
   "year": "2026",
+  "doi": "10.7326/annals-25-04740",
+  "pmid": "42574730",
+  "pmcid": "",
+  "journalTitle": "Annals of Internal Medicine",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -21,6 +31,11 @@
   "impactFactor": "7.4",
   "ranking": "GERIATRICS & GERONTOLOGY-SCIE, 9/72",
   "year": "2026",
+  "doi": "10.1093/ageing/afag220",
+  "pmid": 42566699,
+  "pmcid": "PMC13450687",
+  "journalTitle": "Age and Ageing",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -29,6 +44,11 @@
   "impactFactor": "5.9",
   "ranking": "SUBSTANCE ABUSE-SCIE, SSCI, 2/61",
   "year": "2026",
+  "doi": "10.1111/add.70397",
+  "pmid": 41872026,
+  "pmcid": "PMC13357941",
+  "journalTitle": "Addiction",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -37,6 +57,11 @@
   "impactFactor": "8.3",
   "ranking": "TRANSPLANTATION-SCIE, 1/30",
   "year": "2026",
+  "doi": "10.1093/ndt/gfag028",
+  "pmid": "41665869",
+  "pmcid": "",
+  "journalTitle": "Nephrology Dialysis Transplantation",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -45,6 +70,11 @@
   "impactFactor": "4.4",
   "ranking": "OPHTHALMOLOGY-SCIE, 17/98",
   "year": "2026",
+  "doi": "10.1038/s41433-026-04459-4",
+  "pmid": 42020540,
+  "pmcid": "PMC13342618",
+  "journalTitle": "Eye",
+  "jcr": "EYE",
   "corresponding": true
  },
  {
@@ -53,6 +83,11 @@
   "impactFactor": "5.9",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 34/443",
   "year": "2026",
+  "doi": "10.1007/s40264-026-01687-1",
+  "pmid": "42360669",
+  "pmcid": "",
+  "journalTitle": "Drug Safety",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -61,6 +96,11 @@
   "impactFactor": "8.5",
   "ranking": "PSYCHIATRY-SCIE, SSCI, 12/293",
   "year": "2026",
+  "doi": "10.1192/bjp.2026.10700",
+  "pmid": "42343883",
+  "pmcid": "",
+  "journalTitle": "The British Journal of Psychiatry",
+  "jcr": "BRIT J PSYCHIAT",
   "corresponding": true
  },
  {
@@ -69,6 +109,11 @@
   "impactFactor": "5.9",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 34/443",
   "year": "2026",
+  "doi": "10.1007/s40264-026-01688-0",
+  "pmid": "42323503",
+  "pmcid": "",
+  "journalTitle": "Drug Safety",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -77,6 +122,11 @@
   "impactFactor": "4.6",
   "ranking": "PHARMACOLOGY & PHARMACY-SCIE, 88/356",
   "year": "2026",
+  "doi": "10.1016/j.etap.2026.105043",
+  "pmid": "42167389",
+  "pmcid": "",
+  "journalTitle": "Environmental Toxicology and Pharmacology",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -85,6 +135,11 @@
   "impactFactor": "9.9",
   "ranking": "RHEUMATOLOGY-SCIE, 4/58",
   "year": "2026",
+  "doi": "10.1002/art.70022",
+  "pmid": "41423344",
+  "pmcid": "",
+  "journalTitle": "Arthritis &amp; Rheumatology",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -93,6 +148,11 @@
   "impactFactor": "4.9",
   "ranking": "PHARMACOLOGY & PHARMACY-SCIE, 74/356",
   "year": "2026",
+  "doi": "10.1002/cpt.70027",
+  "pmid": 40820495,
+  "pmcid": "PMC13083378",
+  "journalTitle": "Clinical Pharmacology &amp; Therapeutics",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -101,6 +161,11 @@
   "impactFactor": "4.3",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 66/443",
   "year": "2026",
+  "doi": "10.2147/clep.s609824",
+  "pmid": 42088160,
+  "pmcid": "PMC13138278",
+  "journalTitle": "Clinical Epidemiology",
+  "jcr": "CLIN EPIDEMIOL",
   "corresponding": true
  },
  {
@@ -109,6 +174,11 @@
   "impactFactor": "11.7",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 12/336",
   "year": "2026",
+  "doi": "10.1001/jamanetworkopen.2026.5535",
+  "pmid": 41945344,
+  "pmcid": "PMC13058765",
+  "journalTitle": "JAMA Network Open",
+  "jcr": "JAMA NETW OPEN",
   "corresponding": false
  },
  {
@@ -117,6 +187,11 @@
   "impactFactor": "7.4",
   "ranking": "MEDICINE, RESEARCH & EXPERIMENTAL-ESCI, 31/191",
   "year": "2026",
+  "doi": "10.1038/s43856-026-01545-2",
+  "pmid": 41922723,
+  "pmcid": "PMC13243465",
+  "journalTitle": "Communications Medicine",
+  "jcr": "COMMUN MED-LONDON",
   "corresponding": false
  },
  {
@@ -125,6 +200,11 @@
   "impactFactor": "4.2",
   "ranking": "OPHTHALMOLOGY-SCIE, 18/98",
   "year": "2026",
+  "doi": "10.1007/s40123-026-01351-y",
+  "pmid": 41840162,
+  "pmcid": "PMC13046991",
+  "journalTitle": "Ophthalmology and Therapy",
+  "jcr": "OPHTHALMOL THER",
   "corresponding": false
  },
  {
@@ -133,6 +213,11 @@
   "impactFactor": "3.0",
   "ranking": "PHARMACOLOGY & PHARMACY-SCIE, 169/356",
   "year": "2026",
+  "doi": "10.1002/bcp.70373",
+  "pmid": "41316940",
+  "pmcid": "",
+  "journalTitle": "British Journal of Clinical Pharmacology",
+  "jcr": "BRIT J CLIN PHARMACO",
   "corresponding": false
  },
  {
@@ -141,6 +226,11 @@
   "impactFactor": "8.9",
   "ranking": "CLINICAL NEUROLOGY-SCIE, 13/296",
   "year": "2026",
+  "doi": "10.1212/wnl.0000000000214649",
+  "pmid": 41637680,
+  "pmcid": "PMC12893460",
+  "journalTitle": "Neurology",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -149,6 +239,11 @@
   "impactFactor": "5.7",
   "ranking": "PSYCHIATRY-SCIE, SSCI, 32/293",
   "year": "2026",
+  "doi": "10.1093/schbul/sbaf247",
+  "pmid": 41863374,
+  "pmcid": "PMC13005112",
+  "journalTitle": "Schizophrenia Bulletin",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -157,6 +252,11 @@
   "impactFactor": "9.9",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 16/336",
   "year": "2026",
+  "doi": "10.1371/journal.pmed.1004968",
+  "pmid": 41790761,
+  "pmcid": "PMC12987583",
+  "journalTitle": "PLOS Medicine",
+  "jcr": "PLOS MED",
   "corresponding": false
  },
  {
@@ -165,6 +265,11 @@
   "impactFactor": "5.4",
   "ranking": "PSYCHIATRY-SCIE, SSCI, 35/293",
   "year": "2026",
+  "doi": "10.1017/s2045796026100481",
+  "pmid": 41772820,
+  "pmcid": "PMC12964077",
+  "journalTitle": "Epidemiology and Psychiatric Sciences",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -173,6 +278,11 @@
   "impactFactor": "4.2",
   "ranking": "SUBSTANCE ABUSE-SSCI, 5/61",
   "year": "2026",
+  "doi": "10.1186/s12954-026-01427-9",
+  "pmid": 41772603,
+  "pmcid": "PMC13059312",
+  "journalTitle": "Harm Reduction Journal",
+  "jcr": "HARM REDUCT J",
   "corresponding": false
  },
  {
@@ -181,6 +291,11 @@
   "impactFactor": "4.2",
   "ranking": "OPHTHALMOLOGY-SCIE, 18/98",
   "year": "2026",
+  "doi": "10.1007/s40123-026-01327-y",
+  "pmid": 41636973,
+  "pmcid": "PMC12976240",
+  "journalTitle": "Ophthalmology and Therapy",
+  "jcr": "OPHTHALMOL THER",
   "corresponding": false
  },
  {
@@ -189,6 +304,11 @@
   "impactFactor": "4.0",
   "ranking": "PHARMACOLOGY & PHARMACY-SCIE, 109/356",
   "year": "2026",
+  "doi": "10.1007/s00210-025-04931-0",
+  "pmid": "41557066",
+  "pmcid": "",
+  "journalTitle": "Naunyn-Schmiedeberg's Archives of Pharmacology",
+  "jcr": "N-S ARCH PHARMACOL",
   "corresponding": true
  },
  {
@@ -197,6 +317,11 @@
   "impactFactor": "5.4",
   "ranking": "ENDOCRINOLOGY & METABOLISM-SCIE, 40/198",
   "year": "2026",
+  "doi": "10.1007/s00198-025-07676-x",
+  "pmid": 41353478,
+  "pmcid": "PMC13083457",
+  "journalTitle": "Osteoporosis International",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -205,6 +330,11 @@
   "impactFactor": "3.6",
   "ranking": "UROLOGY & NEPHROLOGY-ESCI, 28/134",
   "year": "2026",
+  "doi": "",
+  "pmid": "",
+  "pmcid": "",
+  "journalTitle": "",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -213,6 +343,11 @@
   "impactFactor": "26.3",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 7/336",
   "year": "2026",
+  "doi": "10.1001/jamainternmed.2025.6882",
+  "pmid": 41428288,
+  "pmcid": "PMC12723596",
+  "journalTitle": "JAMA Internal Medicine",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -221,6 +356,11 @@
   "impactFactor": "5.9",
   "ranking": "CLINICAL NEUROLOGY-SCIE, 28/296",
   "year": "2026",
+  "doi": "10.1111/pcn.13915",
+  "pmid": 41230727,
+  "pmcid": "PMC12866368",
+  "journalTitle": "Psychiatry and Clinical Neurosciences",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -229,6 +369,11 @@
   "impactFactor": "5.2",
   "ranking": "HEMATOLOGY-SCIE, 16/103",
   "year": "2026",
+  "doi": "10.1055/a-2785-8686",
+  "pmid": "41617148",
+  "pmcid": "",
+  "journalTitle": "Thrombosis and Haemostasis",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -237,6 +382,11 @@
   "impactFactor": "8.7",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 21/336",
   "year": "2026",
+  "doi": "10.1186/s12916-026-04629-x",
+  "pmid": 41526898,
+  "pmcid": "PMC12888456",
+  "journalTitle": "BMC Medicine",
+  "jcr": "BMC MED",
   "corresponding": false
  },
  {
@@ -245,6 +395,11 @@
   "impactFactor": "8.5",
   "ranking": "PSYCHIATRY-SCIE, SSCI, 12/293",
   "year": "2026",
+  "doi": "10.1192/bjp.2024.283",
+  "pmid": "40197402",
+  "pmcid": "",
+  "journalTitle": "The British Journal of Psychiatry",
+  "jcr": "BRIT J PSYCHIAT",
   "corresponding": true
  },
  {
@@ -253,6 +408,11 @@
   "impactFactor": "45.3",
   "ranking": "CARDIAC & CARDIOVASCULAR SYSTEMS-SCIE, 2/237",
   "year": "2025",
+  "doi": "10.1093/eurheartj/ehaf723",
+  "pmid": "40996095",
+  "pmcid": "",
+  "journalTitle": "European Heart Journal",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -261,6 +421,11 @@
   "impactFactor": "4.3",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 66/443",
   "year": "2025",
+  "doi": "10.2147/clep.s553894",
+  "pmid": 41321359,
+  "pmcid": "PMC12664420",
+  "journalTitle": "Clinical Epidemiology",
+  "jcr": "CLIN EPIDEMIOL",
   "corresponding": true
  },
  {
@@ -269,6 +434,11 @@
   "impactFactor": "9.4",
   "ranking": "HEALTH CARE SCIENCES & SERVICES-SCIE, 5/194",
   "year": "2025",
+  "doi": "",
+  "pmid": "",
+  "pmcid": "",
+  "journalTitle": "",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -277,6 +447,11 @@
   "impactFactor": "6.5",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 29/336",
   "year": "2025",
+  "doi": "10.1016/j.mayocp.2025.07.007",
+  "pmid": "40990878",
+  "pmcid": "",
+  "journalTitle": "Mayo Clinic Proceedings",
+  "jcr": "MAYO CLIN PROC",
   "corresponding": false
  },
  {
@@ -285,6 +460,11 @@
   "impactFactor": "7.0",
   "ranking": "PSYCHIATRY-SCIE, 22/293",
   "year": "2025",
+  "doi": "",
+  "pmid": "",
+  "pmcid": "",
+  "journalTitle": "",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -293,6 +473,11 @@
   "impactFactor": "11.7",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 12/336",
   "year": "2025",
+  "doi": "10.1001/jamanetworkopen.2025.36771",
+  "pmid": 41066120,
+  "pmcid": "PMC12511998",
+  "journalTitle": "JAMA Network Open",
+  "jcr": "JAMA NETW OPEN",
   "corresponding": true
  },
  {
@@ -301,6 +486,11 @@
   "impactFactor": "4.3",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 66/443",
   "year": "2025",
+  "doi": "10.2147/clep.s524645",
+  "pmid": 41050470,
+  "pmcid": "PMC12495931",
+  "journalTitle": "Clinical Epidemiology",
+  "jcr": "CLIN EPIDEMIOL",
   "corresponding": true
  },
  {
@@ -309,6 +499,11 @@
   "impactFactor": "2.6",
   "ranking": "HEALTH CARE SCIENCES & SERVICES-SCIE, 89/194",
   "year": "2025",
+  "doi": "10.2147/rmhp.s519367",
+  "pmid": 41000540,
+  "pmcid": "PMC12459616",
+  "journalTitle": "Risk Management and Healthcare Policy",
+  "jcr": "RISK MANAG HEALTHC P",
   "corresponding": false
  },
  {
@@ -317,6 +512,11 @@
   "impactFactor": "11.7",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 12/336",
   "year": "2025",
+  "doi": "10.1001/jamanetworkopen.2025.34485",
+  "pmid": 41021225,
+  "pmcid": "PMC12481227",
+  "journalTitle": "JAMA Network Open",
+  "jcr": "JAMA NETW OPEN",
   "corresponding": false
  },
  {
@@ -325,6 +525,11 @@
   "impactFactor": "5.0",
   "ranking": "DERMATOLOGY-SCIE, 10/99",
   "year": "2025",
+  "doi": "10.1111/ddg.15787",
+  "pmid": "40719449",
+  "pmcid": "",
+  "journalTitle": "JDDG: Journal der Deutschen Dermatologischen Gesellschaft",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -333,6 +538,11 @@
   "impactFactor": "2.4",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 193/443",
   "year": "2025",
+  "doi": "10.4178/epih.e2025054",
+  "pmid": 41035140,
+  "pmcid": "PMC12869141",
+  "journalTitle": "Epidemiology and Health",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -341,6 +551,11 @@
   "impactFactor": "4.7",
   "ranking": "RHEUMATOLOGY-SCIE, 12/58",
   "year": "2025",
+  "doi": "10.1093/rheumatology/keaf216",
+  "pmid": "40249107",
+  "pmcid": "",
+  "journalTitle": "Rheumatology",
+  "jcr": "RHEUMATOLOGY",
   "corresponding": true
  },
  {
@@ -349,6 +564,11 @@
   "impactFactor": "2.5",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 92/336",
   "year": "2025",
+  "doi": "10.1136/bmjopen-2024-092702",
+  "pmid": 40738626,
+  "pmcid": "PMC12315028",
+  "journalTitle": "BMJ Open",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -357,6 +577,11 @@
   "impactFactor": "4.4",
   "ranking": "INTEGRATIVE & COMPLEMENTARY MEDICINE-SCIE, 11/48",
   "year": "2025",
+  "doi": "10.1186/s12906-025-04945-4",
+  "pmid": 40604744,
+  "pmcid": "PMC12217369",
+  "journalTitle": "BMC Complementary Medicine and Therapies",
+  "jcr": "BMC COMPLEMENT MED",
   "corresponding": false
  },
  {
@@ -365,6 +590,11 @@
   "impactFactor": "8.3",
   "ranking": "ENDOCRINOLOGY & METABOLISM-SCIE, 15/198",
   "year": "2025",
+  "doi": "10.1002/dmrr.70051",
+  "pmid": "40478380",
+  "pmcid": "",
+  "journalTitle": "Diabetes/Metabolism Research and Reviews",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -373,6 +603,11 @@
   "impactFactor": "9.4",
   "ranking": "ANESTHESIOLOGY-SCIE, 2/72",
   "year": "2025",
+  "doi": "",
+  "pmid": "",
+  "pmcid": "",
+  "journalTitle": "",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -381,6 +616,11 @@
   "impactFactor": "8.2",
   "ranking": "DERMATOLOGY-SCIE, 6/99",
   "year": "2025",
+  "doi": "10.1093/bjd/ljaf101",
+  "pmid": "40112174",
+  "pmcid": "",
+  "journalTitle": "British Journal of Dermatology",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -389,6 +629,11 @@
   "impactFactor": "3.1",
   "ranking": "PHARMACOLOGY & PHARMACY-SCIE, 163/356",
   "year": "2025",
+  "doi": "10.1007/s40261-025-01448-5",
+  "pmid": "40388075",
+  "pmcid": "",
+  "journalTitle": "Clinical Drug Investigation",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -397,6 +642,11 @@
   "impactFactor": "5.3",
   "ranking": "UROLOGY & NEPHROLOGY-SCIE, 16/134",
   "year": "2025",
+  "doi": "10.1093/ckj/sfaf159",
+  "pmid": 40521288,
+  "pmcid": "PMC12166360",
+  "journalTitle": "Clinical Kidney Journal",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -405,6 +655,11 @@
   "impactFactor": "2.4",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 193/443",
   "year": "2025",
+  "doi": "10.4178/epih.e2025029",
+  "pmid": 40468725,
+  "pmcid": "PMC12425867",
+  "journalTitle": "Epidemiology and Health",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -413,6 +668,11 @@
   "impactFactor": "7.4",
   "ranking": "MEDICINE, RESEARCH & EXPERIMENTAL-ESCI, 31/191",
   "year": "2025",
+  "doi": "10.1038/s43856-025-00923-6",
+  "pmid": 40437158,
+  "pmcid": "PMC12120012",
+  "journalTitle": "Communications Medicine",
+  "jcr": "COMMUN MED-LONDON",
   "corresponding": false
  },
  {
@@ -421,6 +681,11 @@
   "impactFactor": "4.5",
   "ranking": "OPHTHALMOLOGY-SCIE, 15/98",
   "year": "2025",
+  "doi": "10.1136/bjo-2024-325509",
+  "pmid": "40147840",
+  "pmcid": "",
+  "journalTitle": "British Journal of Ophthalmology",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -429,6 +694,11 @@
   "impactFactor": "3.9",
   "ranking": "ONCOLOGY-SCIE, 120/333",
   "year": "2025",
+  "doi": "10.2147/jhc.s485171",
+  "pmid": 40356689,
+  "pmcid": "PMC12067648",
+  "journalTitle": "Journal of Hepatocellular Carcinoma",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -437,6 +707,11 @@
   "impactFactor": "11.7",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 12/336",
   "year": "2025",
+  "doi": "10.1001/jamanetworkopen.2025.9049",
+  "pmid": 40332932,
+  "pmcid": "PMC12059978",
+  "journalTitle": "JAMA Network Open",
+  "jcr": "JAMA NETW OPEN",
   "corresponding": false
  },
  {
@@ -445,6 +720,11 @@
   "impactFactor": "3.4",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, SSCI, 101/443",
   "year": "2025",
+  "doi": "10.1136/jech-2025-223903",
+  "pmid": "40268375",
+  "pmcid": "",
+  "journalTitle": "Journal of Epidemiology and Community Health",
+  "jcr": "J EPIDEMIOL COMMUN H",
   "corresponding": false
  },
  {
@@ -453,6 +733,11 @@
   "impactFactor": "12.8",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 10/336",
   "year": "2025",
+  "doi": "10.1016/j.eclinm.2025.103171",
+  "pmid": 40276143,
+  "pmcid": "PMC12018050",
+  "journalTitle": "eClinicalMedicine",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -461,6 +746,11 @@
   "impactFactor": "2.0",
   "ranking": "RHEUMATOLOGY-SCIE, 36/58",
   "year": "2025",
+  "doi": "",
+  "pmid": "",
+  "pmcid": "",
+  "journalTitle": "",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -469,6 +759,11 @@
   "impactFactor": "4.9",
   "ranking": "PHARMACOLOGY & PHARMACY-SCIE, 74/356",
   "year": "2025",
+  "doi": "10.1002/cpt.3563",
+  "pmid": 39807817,
+  "pmcid": "PMC11924150",
+  "journalTitle": "Clinical Pharmacology &amp; Therapeutics",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -477,6 +772,11 @@
   "impactFactor": "11.2",
   "ranking": "MEDICINE, RESEARCH & EXPERIMENTAL-SCIE, 19/191",
   "year": "2025",
+  "doi": "10.1016/j.ebiom.2025.105668",
+  "pmid": 40138887,
+  "pmcid": "PMC11986249",
+  "journalTitle": "eBioMedicine",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -485,6 +785,11 @@
   "impactFactor": "5.4",
   "ranking": "ENDOCRINOLOGY & METABOLISM-SCIE, 40/198",
   "year": "2025",
+  "doi": "10.1007/s00198-024-07381-1",
+  "pmid": 39777487,
+  "pmcid": "PMC11882658",
+  "journalTitle": "Osteoporosis International",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -493,6 +798,11 @@
   "impactFactor": "8.6",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 23/336",
   "year": "2025",
+  "doi": "10.1503/cmaj.240922",
+  "pmid": 39993818,
+  "pmcid": "PMC11867598",
+  "journalTitle": "Canadian Medical Association Journal",
+  "jcr": "CAN MED ASSOC J",
   "corresponding": false
  },
  {
@@ -501,6 +811,11 @@
   "impactFactor": "6.6",
   "ranking": "ENDOCRINOLOGY & METABOLISM-SCIE, 28/198",
   "year": "2025",
+  "doi": "",
+  "pmid": "",
+  "pmcid": "",
+  "journalTitle": "",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -509,6 +824,11 @@
   "impactFactor": "11.7",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 12/336",
   "year": "2024",
+  "doi": "",
+  "pmid": "",
+  "pmcid": "",
+  "journalTitle": "",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -517,6 +837,11 @@
   "impactFactor": "4.7",
   "ranking": "OPHTHALMOLOGY-SCIE, 14/98",
   "year": "2024",
+  "doi": "10.1016/j.ajo.2024.07.029",
+  "pmid": "39097255",
+  "pmcid": "",
+  "journalTitle": "American Journal of Ophthalmology",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -525,6 +850,11 @@
   "impactFactor": "2.8",
   "ranking": "CARDIAC & CARDIOVASCULAR SYSTEMS-ESCI, 101/237",
   "year": "2024",
+  "doi": "10.1016/j.hroo.2024.11.012",
+  "pmid": 40231086,
+  "pmcid": "PMC11993806",
+  "journalTitle": "Heart Rhythm O2",
+  "jcr": "HEART RHYTHM O2",
   "corresponding": false
  },
  {
@@ -533,6 +863,11 @@
   "impactFactor": "6.6",
   "ranking": "PSYCHIATRY-SCIE, 23/293",
   "year": "2024",
+  "doi": "10.1136/bmjment-2024-301165",
+  "pmid": 39557452,
+  "pmcid": "PMC11574478",
+  "journalTitle": "BMJ Mental Health",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -541,6 +876,11 @@
   "impactFactor": "2.6",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 173/443",
   "year": "2024",
+  "doi": "10.1002/pds.70027",
+  "pmid": "39444110",
+  "pmcid": "",
+  "journalTitle": "Pharmacoepidemiology and Drug Safety",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -549,6 +889,11 @@
   "impactFactor": "4.3",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 66/443",
   "year": "2024",
+  "doi": "10.2147/clep.s485953",
+  "pmid": 39445227,
+  "pmcid": "PMC11497080",
+  "journalTitle": "Clinical Epidemiology",
+  "jcr": "CLIN EPIDEMIOL",
   "corresponding": false
  },
  {
@@ -557,6 +902,11 @@
   "impactFactor": "8.7",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 21/336",
   "year": "2024",
+  "doi": "10.1186/s12916-024-03645-z",
+  "pmid": 39394165,
+  "pmcid": "PMC11470551",
+  "journalTitle": "BMC Medicine",
+  "jcr": "BMC MED",
   "corresponding": true
  },
  {
@@ -565,6 +915,11 @@
   "impactFactor": "4.2",
   "ranking": "EDUCATION & EDUCATIONAL RESEARCH-SSCI, 68/760",
   "year": "2024",
+  "doi": "10.1186/s12909-024-05998-8",
+  "pmid": 39334275,
+  "pmcid": "PMC11429828",
+  "journalTitle": "BMC Medical Education",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -573,6 +928,11 @@
   "impactFactor": "11.7",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 12/336",
   "year": "2024",
+  "doi": "10.1001/jamanetworkopen.2024.35535",
+  "pmid": 39186265,
+  "pmcid": "PMC12068830",
+  "journalTitle": "JAMA Network Open",
+  "jcr": "JAMA NETW OPEN",
   "corresponding": false
  },
  {
@@ -581,6 +941,11 @@
   "impactFactor": "7.4",
   "ranking": "GERIATRICS & GERONTOLOGY-SCIE, 9/72",
   "year": "2024",
+  "doi": "10.1093/ageing/afae155",
+  "pmid": "39046116",
+  "pmcid": "",
+  "journalTitle": "Age and Ageing",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -589,6 +954,11 @@
   "impactFactor": "5.8",
   "ranking": "ENDOCRINOLOGY & METABOLISM-SCIE, 34/198",
   "year": "2024",
+  "doi": "10.1016/j.diabet.2024.101545",
+  "pmid": "38777141",
+  "pmcid": "",
+  "journalTitle": "Diabetes &amp; Metabolism",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -597,6 +967,11 @@
   "impactFactor": "52.5",
   "ranking": "MEDICINE, RESEARCH & EXPERIMENTAL-SCIE, 1/191",
   "year": "2024",
+  "doi": "10.1038/s41591-024-02917-8",
+  "pmid": 38589601,
+  "pmcid": "PMC11108779",
+  "journalTitle": "Nature Medicine",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -605,6 +980,11 @@
   "impactFactor": "6.2",
   "ranking": "EDUCATION, SCIENTIFIC DISCIPLINES-SCIE, 4/89",
   "year": "2024",
+  "doi": "10.1111/medu.15340",
+  "pmid": "38351851",
+  "pmcid": "",
+  "journalTitle": "Medical Education",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -613,6 +993,11 @@
   "impactFactor": "5.8",
   "ranking": "ENDOCRINOLOGY & METABOLISM-SCIE, 34/198",
   "year": "2024",
+  "doi": "10.1016/j.diabet.2024.101522",
+  "pmid": "38341131",
+  "pmcid": "",
+  "journalTitle": "Diabetes &amp; Metabolism",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -621,6 +1006,11 @@
   "impactFactor": "6.3",
   "ranking": "MEDICINE, RESEARCH & EXPERIMENTAL-SCIE, 42/191",
   "year": "2024",
+  "doi": "10.1016/j.bj.2024.100704",
+  "pmid": 38417676,
+  "pmcid": "PMC10955639",
+  "journalTitle": "Biomedical Journal",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -629,6 +1019,11 @@
   "impactFactor": "7.5",
   "ranking": "CRITICAL CARE MEDICINE-SCIE, 8/66",
   "year": "2023",
+  "doi": "10.1097/ccm.0000000000006161",
+  "pmid": 38156911,
+  "pmcid": "PMC10930378",
+  "journalTitle": "Critical Care Medicine",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -637,6 +1032,11 @@
   "impactFactor": "11.7",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 12/336",
   "year": "2024",
+  "doi": "10.1001/jamanetworkopen.2024.0946",
+  "pmid": 38436955,
+  "pmcid": "PMC10912959",
+  "journalTitle": "JAMA Network Open",
+  "jcr": "JAMA NETW OPEN",
   "corresponding": false
  },
  {
@@ -645,6 +1045,11 @@
   "impactFactor": "5.7",
   "ranking": "CLINICAL NEUROLOGY-SCIE, 31/296",
   "year": "2024",
+  "doi": "10.1016/j.jad.2023.11.047",
+  "pmid": "37992772",
+  "pmcid": "",
+  "journalTitle": "Journal of Affective Disorders",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -653,6 +1058,11 @@
   "impactFactor": "7.0",
   "ranking": "IMMUNOLOGY-SCIE, 29/183",
   "year": "2024",
+  "doi": "10.3389/fimmu.2024.1272557",
+  "pmid": 38404587,
+  "pmcid": "PMC10884215",
+  "journalTitle": "Frontiers in Immunology",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -661,6 +1071,11 @@
   "impactFactor": "11.7",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 12/336",
   "year": "2024",
+  "doi": "10.1001/jamanetworkopen.2023.54734",
+  "pmid": 38335002,
+  "pmcid": "PMC10858399",
+  "journalTitle": "JAMA Network Open",
+  "jcr": "JAMA NETW OPEN",
   "corresponding": true
  },
  {
@@ -669,6 +1084,11 @@
   "impactFactor": "8.3",
   "ranking": "ENDOCRINOLOGY & METABOLISM-SCIE, 15/198",
   "year": "2024",
+  "doi": "10.1002/dmrr.3773",
+  "pmid": "38598767",
+  "pmcid": "",
+  "journalTitle": "Diabetes/Metabolism Research and Reviews",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -677,6 +1097,11 @@
   "impactFactor": "6.3",
   "ranking": "MEDICINE, RESEARCH & EXPERIMENTAL-SCIE, 42/191",
   "year": "2023",
+  "doi": "10.1016/j.bj.2023.100607",
+  "pmid": 37196877,
+  "pmcid": "PMC10826172",
+  "journalTitle": "Biomedical Journal",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -685,6 +1110,11 @@
   "impactFactor": "2.5",
   "ranking": "HEALTH CARE SCIENCES & SERVICES-SCIE, 94/194",
   "year": "2022",
+  "doi": "10.1136/bmjspcare-2021-003062",
+  "pmid": "35177433",
+  "pmcid": "",
+  "journalTitle": "BMJ Supportive &amp; Palliative Care",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -693,6 +1123,11 @@
   "impactFactor": "5.3",
   "ranking": "UROLOGY & NEPHROLOGY-SCIE, 16/134",
   "year": "2023",
+  "doi": "10.1093/ckj/sfad304",
+  "pmid": 38213491,
+  "pmcid": "PMC10783262",
+  "journalTitle": "Clinical Kidney Journal",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -701,6 +1136,11 @@
   "impactFactor": "26.3",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 7/336",
   "year": "2024",
+  "doi": "10.1001/jamainternmed.2023.6160",
+  "pmid": 37983035,
+  "pmcid": "PMC10660269",
+  "journalTitle": "JAMA Internal Medicine",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -709,6 +1149,11 @@
   "impactFactor": "4.3",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 66/443",
   "year": "2023",
+  "doi": "10.2147/clep.s426485",
+  "pmid": 38146486,
+  "pmcid": "PMC10749544",
+  "journalTitle": "Clinical Epidemiology",
+  "jcr": "CLIN EPIDEMIOL",
   "corresponding": true
  },
  {
@@ -717,6 +1162,11 @@
   "impactFactor": "12.8",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 10/336",
   "year": "2023",
+  "doi": "10.1016/j.eclinm.2023.102308",
+  "pmid": 38045802,
+  "pmcid": "PMC10690540",
+  "journalTitle": "eClinicalMedicine",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -725,6 +1175,11 @@
   "impactFactor": "6.3",
   "ranking": "MEDICINE, RESEARCH & EXPERIMENTAL-SCIE, 42/191",
   "year": "2023",
+  "doi": "10.1016/j.bj.2022.12.004",
+  "pmid": 36581249,
+  "pmcid": "PMC10749883",
+  "journalTitle": "Biomedical Journal",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -733,6 +1188,11 @@
   "impactFactor": "8.5",
   "ranking": "PHARMACOLOGY & PHARMACY-SCIE, 19/356",
   "year": "2023",
+  "doi": "10.1007/s40259-023-00621-6",
+  "pmid": "37676536",
+  "pmcid": "",
+  "journalTitle": "BioDrugs",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -741,6 +1201,11 @@
   "impactFactor": "55.1",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 5/336",
   "year": "2023",
+  "doi": "10.1136/bmj.p2136",
+  "pmid": "37758283",
+  "pmcid": "",
+  "journalTitle": "BMJ",
+  "jcr": "BMJ-BRIT MED J",
   "corresponding": true
  },
  {
@@ -749,6 +1214,11 @@
   "impactFactor": "55.1",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 5/336",
   "year": "2023",
+  "doi": "10.1136/bmj-2023-076045",
+  "pmid": 37758279,
+  "pmcid": "PMC10523277",
+  "journalTitle": "BMJ",
+  "jcr": "BMJ-BRIT MED J",
   "corresponding": true
  },
  {
@@ -757,6 +1227,11 @@
   "impactFactor": "2.3",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 99/336",
   "year": "2023",
+  "doi": "10.2147/ijgm.s418741",
+  "pmid": 37692881,
+  "pmcid": "PMC10492549",
+  "journalTitle": "International Journal of General Medicine",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -765,6 +1240,11 @@
   "impactFactor": "7.6",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 26/336",
   "year": "2023",
+  "doi": "10.1111/joim.13681",
+  "pmid": "37282790",
+  "pmcid": "",
+  "journalTitle": "Journal of Internal Medicine",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -773,6 +1253,11 @@
   "impactFactor": "6.5",
   "ranking": "ENDOCRINOLOGY & METABOLISM-SCIE, 29/198",
   "year": "2023",
+  "doi": "10.1002/jbmr.4821/v1/review2",
+  "pmid": "",
+  "pmcid": "",
+  "journalTitle": "",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -781,6 +1266,11 @@
   "impactFactor": "4.1",
   "ranking": "ONCOLOGY-SCIE, 111/333",
   "year": "2023",
+  "doi": "10.1186/s12885-023-11037-4",
+  "pmid": 37316803,
+  "pmcid": "PMC10265868",
+  "journalTitle": "BMC Cancer",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -789,6 +1279,11 @@
   "impactFactor": "4.9",
   "ranking": "MULTIDISCIPLINARY SCIENCES-SCIE, 21/140",
   "year": "2023",
+  "doi": "10.1038/s41598-023-35308-z",
+  "pmid": 37225727,
+  "pmcid": "PMC10209178",
+  "journalTitle": "Scientific Reports",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -797,6 +1292,11 @@
   "impactFactor": "8.5",
   "ranking": "PHARMACOLOGY & PHARMACY-SCIE, 19/356",
   "year": "2023",
+  "doi": "10.1007/s40259-023-00589-3",
+  "pmid": 36952213,
+  "pmcid": "PMC10195719",
+  "journalTitle": "BioDrugs",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -805,6 +1305,11 @@
   "impactFactor": "8.2",
   "ranking": "ENDOCRINOLOGY & METABOLISM-SCIE, 16/198",
   "year": "2023",
+  "doi": "",
+  "pmid": "",
+  "pmcid": "",
+  "journalTitle": "",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -813,6 +1318,11 @@
   "impactFactor": "4.9",
   "ranking": "PSYCHIATRY-SCIE, 44/293",
   "year": "2023",
+  "doi": "10.1016/j.ajp.2023.103533",
+  "pmid": "36863305",
+  "pmcid": "",
+  "journalTitle": "Asian Journal of Psychiatry",
+  "jcr": "ASIAN J PSYCHIATR",
   "corresponding": true
  },
  {
@@ -821,6 +1331,11 @@
   "impactFactor": "11.4",
   "ranking": "CRITICAL CARE MEDICINE-SCIE, 4/66",
   "year": "2023",
+  "doi": "10.1186/s13054-023-04401-0",
+  "pmid": 36949459,
+  "pmcid": "PMC10035244",
+  "journalTitle": "Critical Care",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -829,6 +1344,11 @@
   "impactFactor": "4.9",
   "ranking": "ONCOLOGY-SCIE, 89/333",
   "year": "2023",
+  "doi": "10.1002/ijc.34348",
+  "pmid": "36346116",
+  "pmcid": "",
+  "journalTitle": "International Journal of Cancer",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -837,6 +1357,11 @@
   "impactFactor": "3.3",
   "ranking": "GERONTOLOGY-SSCI, 12/49",
   "year": "2023",
+  "doi": "10.1002/gps.5892",
+  "pmid": "36802350",
+  "pmcid": "",
+  "journalTitle": "International Journal of Geriatric Psychiatry",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -845,6 +1370,11 @@
   "impactFactor": "7.4",
   "ranking": "GERIATRICS & GERONTOLOGY-SCIE, 9/72",
   "year": "2023",
+  "doi": "10.1093/ageing/afad014",
+  "pmid": "36821644",
+  "pmcid": "",
+  "journalTitle": "Age and Ageing",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -853,6 +1383,11 @@
   "impactFactor": "4.3",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 66/443",
   "year": "2023",
+  "doi": "10.2147/clep.s395922",
+  "pmid": 36699647,
+  "pmcid": "PMC9868282",
+  "journalTitle": "Clinical Epidemiology",
+  "jcr": "CLIN EPIDEMIOL",
   "corresponding": true
  },
  {
@@ -861,6 +1396,11 @@
   "impactFactor": "15.6",
   "ranking": "CARDIAC & CARDIOVASCULAR SYSTEMS-SCIE, 7/237",
   "year": "2023",
+  "doi": "10.1186/s12933-022-01688-1",
+  "pmid": 36609317,
+  "pmcid": "PMC9824984",
+  "journalTitle": "Cardiovascular Diabetology",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -869,6 +1409,11 @@
   "impactFactor": "4.3",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 66/443",
   "year": "2022",
+  "doi": "10.2147/clep.s391753",
+  "pmid": 36536898,
+  "pmcid": "PMC9759011",
+  "journalTitle": "Clinical Epidemiology",
+  "jcr": "CLIN EPIDEMIOL",
   "corresponding": true
  },
  {
@@ -877,6 +1422,11 @@
   "impactFactor": "12.8",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 10/336",
   "year": "2022",
+  "doi": "10.1016/j.eclinm.2022.101678",
+  "pmid": 36193173,
+  "pmcid": "PMC9526172",
+  "journalTitle": "eClinicalMedicine",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -885,6 +1435,11 @@
   "impactFactor": "7.0",
   "ranking": "OPHTHALMOLOGY-SCIE, 4/98",
   "year": "2022",
+  "doi": "10.1097/apo.0000000000000571",
+  "pmid": "36417674",
+  "pmcid": "",
+  "journalTitle": "Asia-Pacific Journal of Ophthalmology",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -893,6 +1448,11 @@
   "impactFactor": "3.6",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 64/336",
   "year": "2022",
+  "doi": "10.3389/fmed.2022.1021941",
+  "pmid": 36250089,
+  "pmcid": "PMC9554630",
+  "journalTitle": "Frontiers in Medicine",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -901,6 +1461,11 @@
   "impactFactor": "11.7",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 12/336",
   "year": "2022",
+  "doi": "10.1001/jamanetworkopen.2022.32584",
+  "pmid": 36136333,
+  "pmcid": "PMC9500553",
+  "journalTitle": "JAMA Network Open",
+  "jcr": "JAMA NETW OPEN",
   "corresponding": false
  },
  {
@@ -909,6 +1474,11 @@
   "impactFactor": "9.4",
   "ranking": "HEALTH CARE SCIENCES & SERVICES-SCIE, 5/194",
   "year": "2022",
+  "doi": "10.1016/j.lanwpc.2022.100506",
+  "pmid": 35789824,
+  "pmcid": "PMC9249810",
+  "journalTitle": "The Lancet Regional Health - Western Pacific",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -917,6 +1487,11 @@
   "impactFactor": "3.0",
   "ranking": "CARDIAC & CARDIOVASCULAR SYSTEMS-SCIE, 93/237",
   "year": "2022",
+  "doi": "10.3389/fcvm.2022.929304",
+  "pmid": 35935644,
+  "pmcid": "PMC9354040",
+  "journalTitle": "Frontiers in Cardiovascular Medicine",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -925,6 +1500,11 @@
   "impactFactor": "8.7",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 21/336",
   "year": "2022",
+  "doi": "10.1186/s12916-022-02419-9",
+  "pmid": 35794547,
+  "pmcid": "PMC9260996",
+  "journalTitle": "BMC Medicine",
+  "jcr": "BMC MED",
   "corresponding": false
  },
  {
@@ -933,6 +1513,11 @@
   "impactFactor": "5.4",
   "ranking": "ENDOCRINOLOGY & METABOLISM-SCIE, 40/198",
   "year": "2022",
+  "doi": "10.1007/s00198-021-06291-w",
+  "pmid": 35032187,
+  "pmcid": "PMC9007768",
+  "journalTitle": "Osteoporosis International",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -941,6 +1526,11 @@
   "impactFactor": "8.5",
   "ranking": "PHARMACOLOGY & PHARMACY-SCIE, 19/356",
   "year": "2022",
+  "doi": "10.1007/s40259-022-00528-8",
+  "pmid": "35412221",
+  "pmcid": "",
+  "journalTitle": "BioDrugs",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -949,6 +1539,11 @@
   "impactFactor": "17.2",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 9/336",
   "year": "2022",
+  "doi": "10.21203/rs.3.rs-1753308/v1",
+  "pmid": "36284789",
+  "pmcid": "",
+  "journalTitle": "",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -957,6 +1552,11 @@
   "impactFactor": "3.3",
   "ranking": "CLINICAL NEUROLOGY-SCIE, 107/296",
   "year": "2022",
+  "doi": "10.3389/fneur.2022.765969",
+  "pmid": 35309553,
+  "pmcid": "PMC8930196",
+  "journalTitle": "Frontiers in Neurology",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -965,6 +1565,11 @@
   "impactFactor": "8.5",
   "ranking": "PHARMACOLOGY & PHARMACY-SCIE, 19/356",
   "year": "2022",
+  "doi": "10.1007/s40259-022-00516-y",
+  "pmid": "35230656",
+  "pmcid": "",
+  "journalTitle": "BioDrugs",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -973,6 +1578,11 @@
   "impactFactor": "4.9",
   "ranking": "MULTIDISCIPLINARY SCIENCES-SCIE, 21/140",
   "year": "2022",
+  "doi": "10.1038/s41598-021-04014-z",
+  "pmid": 34997053,
+  "pmcid": "PMC8741962",
+  "journalTitle": "Scientific Reports",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -981,6 +1591,11 @@
   "impactFactor": "4.3",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 66/443",
   "year": "2022",
+  "doi": "10.2147/clep.s335517",
+  "pmid": 35018122,
+  "pmcid": "PMC8740620",
+  "journalTitle": "Clinical Epidemiology",
+  "jcr": "CLIN EPIDEMIOL",
   "corresponding": false
  },
  {
@@ -989,6 +1604,11 @@
   "impactFactor": "5.3",
   "ranking": "RHEUMATOLOGY-SCIE, 9/58",
   "year": "2022",
+  "doi": "10.1136/rmdopen-2021-001993",
+  "pmid": 35064093,
+  "pmcid": "PMC8785203",
+  "journalTitle": "RMD Open",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -997,6 +1617,11 @@
   "impactFactor": "5.8",
   "ranking": "ENDOCRINOLOGY & METABOLISM-SCIE, 34/198",
   "year": "2022",
+  "doi": "10.1016/j.diabet.2022.101318",
+  "pmid": "35017100",
+  "pmcid": "",
+  "journalTitle": "Diabetes &amp; Metabolism",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1005,6 +1630,11 @@
   "impactFactor": "4.4",
   "ranking": "PEDIATRICS-SCIE, 9/190",
   "year": "2022",
+  "doi": "10.1007/s00787-020-01674-6",
+  "pmid": "33185773",
+  "pmcid": "",
+  "journalTitle": "European Child &amp; Adolescent Psychiatry",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1013,6 +1643,11 @@
   "impactFactor": "4.9",
   "ranking": "PHARMACOLOGY & PHARMACY-SCIE, 74/356",
   "year": "2021",
+  "doi": "10.1002/cpt.2415",
+  "pmid": "34496051",
+  "pmcid": "",
+  "journalTitle": "Clinical Pharmacology &amp; Therapeutics",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1021,6 +1656,11 @@
   "impactFactor": "15.6",
   "ranking": "CARDIAC & CARDIOVASCULAR SYSTEMS-SCIE, 7/237",
   "year": "2021",
+  "doi": "10.1186/s12933-021-01406-3",
+  "pmid": 34688282,
+  "pmcid": "PMC8542324",
+  "journalTitle": "Cardiovascular Diabetology",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1029,6 +1669,11 @@
   "impactFactor": "5.4",
   "ranking": "PSYCHIATRY-SCIE, SSCI, 35/293",
   "year": "2021",
+  "doi": "10.1017/s2045796021000494",
+  "pmid": 34751642,
+  "pmcid": "PMC8546502",
+  "journalTitle": "Epidemiology and Psychiatric Sciences",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1037,6 +1682,11 @@
   "impactFactor": "4.9",
   "ranking": "MULTIDISCIPLINARY SCIENCES-SCIE, 21/140",
   "year": "2021",
+  "doi": "10.1038/s41598-021-99382-x",
+  "pmid": 34642380,
+  "pmcid": "PMC8511037",
+  "journalTitle": "Scientific Reports",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1045,6 +1695,11 @@
   "impactFactor": "2.7",
   "ranking": "ORTHOPEDICS-SCIE, 39/147",
   "year": "2021",
+  "doi": "10.1007/s11657-021-01020-6",
+  "pmid": 34636982,
+  "pmcid": "PMC8510899",
+  "journalTitle": "Archives of Osteoporosis",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1053,6 +1708,11 @@
   "impactFactor": "2.6",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 173/443",
   "year": "2021",
+  "doi": "10.1002/pds.5322",
+  "pmid": "34216049",
+  "pmcid": "",
+  "journalTitle": "Pharmacoepidemiology and Drug Safety",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1061,6 +1721,11 @@
   "impactFactor": "4.9",
   "ranking": "MULTIDISCIPLINARY SCIENCES-SCIE, 21/140",
   "year": "2021",
+  "doi": "10.1038/s41598-021-97444-8",
+  "pmid": 34504225,
+  "pmcid": "PMC8429453",
+  "journalTitle": "Scientific Reports",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1069,6 +1734,11 @@
   "impactFactor": "55.1",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 5/336",
   "year": "2021",
+  "doi": "10.1136/bmj.n1925",
+  "pmid": 34503972,
+  "pmcid": "PMC8427404",
+  "journalTitle": "BMJ",
+  "jcr": "BMJ-BRIT MED J",
   "corresponding": true
  },
  {
@@ -1077,6 +1747,11 @@
   "impactFactor": "8.5",
   "ranking": "PHARMACOLOGY & PHARMACY-SCIE, 19/356",
   "year": "2021",
+  "doi": "10.1007/s40259-021-00497-4",
+  "pmid": "34495526",
+  "pmcid": "",
+  "journalTitle": "BioDrugs",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1085,6 +1760,11 @@
   "impactFactor": "6.1",
   "ranking": "ENDOCRINOLOGY & METABOLISM-SCIE, 32/198",
   "year": "2021",
+  "doi": "10.1111/dom.14445/v1/review1",
+  "pmid": "",
+  "pmcid": "",
+  "journalTitle": "",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1093,6 +1773,11 @@
   "impactFactor": "4.8",
   "ranking": "ONCOLOGY-SCIE, 92/333",
   "year": "2021",
+  "doi": "10.3390/cancers13153861",
+  "pmid": 34359762,
+  "pmcid": "PMC8345520",
+  "journalTitle": "Cancers",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1101,6 +1786,11 @@
   "impactFactor": "2.5",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 92/336",
   "year": "2021",
+  "doi": "10.1136/bmjopen-2020-047258",
+  "pmid": 34321298,
+  "pmcid": "PMC8319985",
+  "journalTitle": "BMJ Open",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1109,6 +1799,11 @@
   "impactFactor": "3.6",
   "ranking": "PSYCHIATRY-SCIE, SSCI, 84/293",
   "year": "2021",
+  "doi": "10.1016/j.jpsychires.2021.05.025",
+  "pmid": "34062292",
+  "pmcid": "",
+  "journalTitle": "Journal of Psychiatric Research",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1117,6 +1812,11 @@
   "impactFactor": "2.6",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 173/443",
   "year": "2021",
+  "doi": "10.1002/pds.5214",
+  "pmid": "33634545",
+  "pmcid": "",
+  "journalTitle": "Pharmacoepidemiology and Drug Safety",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1125,6 +1825,11 @@
   "impactFactor": "2.3",
   "ranking": "DERMATOLOGY-SCIE, 48/99",
   "year": "2021",
+  "doi": "10.1111/1346-8138.15737",
+  "pmid": "33458884",
+  "pmcid": "",
+  "journalTitle": "The Journal of Dermatology",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1133,6 +1838,11 @@
   "impactFactor": "2.6",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 173/443",
   "year": "2021",
+  "doi": "10.1002/pds.5208",
+  "pmid": "33611792",
+  "pmcid": "",
+  "journalTitle": "Pharmacoepidemiology and Drug Safety",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1141,6 +1851,11 @@
   "impactFactor": "4.4",
   "ranking": "PEDIATRICS-SCIE, 9/190",
   "year": "2021",
+  "doi": "10.1007/s00787-020-01560-1",
+  "pmid": "32472205",
+  "pmcid": "",
+  "journalTitle": "European Child &amp; Adolescent Psychiatry",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1149,6 +1864,11 @@
   "impactFactor": "3.0",
   "ranking": "HEMATOLOGY-SCIE, 39/103",
   "year": "2021",
+  "doi": "10.1111/hae.14250",
+  "pmid": "33550710",
+  "pmcid": "",
+  "journalTitle": "Haemophilia",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1157,6 +1877,11 @@
   "impactFactor": "1.9",
   "ranking": "HEALTH CARE SCIENCES & SERVICES-SCIE, 128/194",
   "year": "2020",
+  "doi": "10.1097/pts.0000000000000795",
+  "pmid": 33074933,
+  "pmcid": "PMC7787064",
+  "journalTitle": "Journal of Patient Safety",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1165,6 +1890,11 @@
   "impactFactor": "2.8",
   "ranking": "MULTIDISCIPLINARY SCIENCES-SCIE, 48/140",
   "year": "2020",
+  "doi": "10.1371/journal.pone.0244620",
+  "pmid": 33373425,
+  "pmcid": "PMC7771674",
+  "journalTitle": "PLOS ONE",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1173,6 +1903,11 @@
   "impactFactor": "4.4",
   "ranking": "ENDOCRINOLOGY & METABOLISM-SCIE, 59/198",
   "year": "2020",
+  "doi": "10.1136/bmjdrc-2020-001956",
+  "pmid": 33268450,
+  "pmcid": "PMC7712399",
+  "journalTitle": "BMJ Open Diabetes Research &amp; Care",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1181,6 +1916,11 @@
   "impactFactor": "3.6",
   "ranking": "PSYCHIATRY-SCIE, SSCI, 84/293",
   "year": "2020",
+  "doi": "10.1016/j.jpsychires.2020.08.025",
+  "pmid": "32947205",
+  "pmcid": "",
+  "journalTitle": "Journal of Psychiatric Research",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1189,6 +1929,11 @@
   "impactFactor": "3.5",
   "ranking": "SUBSTANCE ABUSE-SCIE, SSCI, 9/61",
   "year": "2020",
+  "doi": "10.1016/j.drugalcdep.2020.108268",
+  "pmid": 32932161,
+  "pmcid": "PMC7467015",
+  "journalTitle": "Drug and Alcohol Dependence",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1197,6 +1942,11 @@
   "impactFactor": "7.0",
   "ranking": "PSYCHIATRY-SCIE, 22/293",
   "year": "2020",
+  "doi": "10.1007/s40263-020-00742-4",
+  "pmid": 32572794,
+  "pmcid": "PMC7306570",
+  "journalTitle": "CNS Drugs",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1205,6 +1955,11 @@
   "impactFactor": "11.4",
   "ranking": "CRITICAL CARE MEDICINE-SCIE, 4/66",
   "year": "2020",
+  "doi": "10.1186/s13054-020-03134-8",
+  "pmid": 32677972,
+  "pmcid": "PMC7364133",
+  "journalTitle": "Critical Care",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1213,6 +1968,11 @@
   "impactFactor": "2.8",
   "ranking": "MULTIDISCIPLINARY SCIENCES-SCIE, 48/140",
   "year": "2020",
+  "doi": "10.1371/journal.pone.0231482",
+  "pmid": 32315319,
+  "pmcid": "PMC7173874",
+  "journalTitle": "PLOS ONE",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1221,6 +1981,11 @@
   "impactFactor": "5.9",
   "ranking": "PSYCHIATRY-SCIE, SSCI, 28/293",
   "year": "2020",
+  "doi": "10.1097/yco.0000000000000579",
+  "pmid": "31972590",
+  "pmcid": "",
+  "journalTitle": "Current Opinion in Psychiatry",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1229,6 +1994,11 @@
   "impactFactor": "2.8",
   "ranking": "OBSTETRICS & GYNECOLOGY-SCIE, 39/143",
   "year": "2020",
+  "doi": "10.1007/s43032-019-00088-3",
+  "pmid": "32046434",
+  "pmcid": "",
+  "journalTitle": "Reproductive Sciences",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1237,6 +2007,11 @@
   "impactFactor": "15.6",
   "ranking": "CARDIAC & CARDIOVASCULAR SYSTEMS-SCIE, 7/237",
   "year": "2020",
+  "doi": "10.1186/s12933-020-0990-2",
+  "pmid": 32050968,
+  "pmcid": "PMC7014757",
+  "journalTitle": "Cardiovascular Diabetology",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1245,6 +2020,11 @@
   "impactFactor": "4.5",
   "ranking": "MULTIDISCIPLINARY SCIENCES-SCIE, 24/140",
   "year": "2020",
+  "doi": "10.1111/nyas.14216",
+  "pmid": "31495960",
+  "pmcid": "",
+  "journalTitle": "Annals of the New York Academy of Sciences",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1253,6 +2033,11 @@
   "impactFactor": "6.1",
   "ranking": "ENDOCRINOLOGY & METABOLISM-SCIE, 32/198",
   "year": "2020",
+  "doi": "10.1111/dom.13875",
+  "pmid": "31486260",
+  "pmcid": "",
+  "journalTitle": "Diabetes, Obesity and Metabolism",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1261,6 +2046,11 @@
   "impactFactor": "4.4",
   "ranking": "ENDOCRINOLOGY & METABOLISM-SCIE, 59/198",
   "year": "2019",
+  "doi": "10.1136/bmjdrc-2019-000742",
+  "pmid": 32043472,
+  "pmcid": "PMC6954814",
+  "journalTitle": "BMJ Open Diabetes Research &amp; Care",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1269,6 +2059,11 @@
   "impactFactor": "7.8",
   "ranking": "ONCOLOGY-SCIE, 48/333",
   "year": "2019",
+  "doi": "10.1038/s41416-019-0613-4",
+  "pmid": 31673105,
+  "pmcid": "PMC6889460",
+  "journalTitle": "British Journal of Cancer",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1277,6 +2072,11 @@
   "impactFactor": "4.7",
   "ranking": "RHEUMATOLOGY-SCIE, 12/58",
   "year": "2019",
+  "doi": "10.1093/rheumatology/kez076",
+  "pmid": "30903193",
+  "pmcid": "",
+  "journalTitle": "Rheumatology",
+  "jcr": "RHEUMATOLOGY",
   "corresponding": false
  },
  {
@@ -1285,6 +2085,11 @@
   "impactFactor": "15.6",
   "ranking": "CARDIAC & CARDIOVASCULAR SYSTEMS-SCIE, 7/237",
   "year": "2019",
+  "doi": "10.1186/s12933-019-0919-9",
+  "pmid": 31551068,
+  "pmcid": "PMC6760106",
+  "journalTitle": "Cardiovascular Diabetology",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1293,6 +2098,11 @@
   "impactFactor": "6.8",
   "ranking": "PHARMACOLOGY & PHARMACY-SCIE, 37/356",
   "year": "2019",
+  "doi": "10.1111/apt.15303",
+  "pmid": "31184385",
+  "pmcid": "",
+  "journalTitle": "Alimentary Pharmacology &amp; Therapeutics",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1301,6 +2111,11 @@
   "impactFactor": "4.3",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 66/443",
   "year": "2019",
+  "doi": "",
+  "pmid": "",
+  "pmcid": "",
+  "journalTitle": "",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1309,6 +2124,11 @@
   "impactFactor": "2.6",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 173/443",
   "year": "2019",
+  "doi": "10.1002/pds.4713",
+  "pmid": "30648314",
+  "pmcid": "",
+  "journalTitle": "Pharmacoepidemiology and Drug Safety",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1317,6 +2137,11 @@
   "impactFactor": "55.1",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 5/336",
   "year": "2019",
+  "doi": "10.1136/bmj.l1204",
+  "pmid": 30971393,
+  "pmcid": "PMC6456811",
+  "journalTitle": "BMJ",
+  "jcr": "BMJ-BRIT MED J",
   "corresponding": false
  },
  {
@@ -1325,6 +2150,11 @@
   "impactFactor": "2.8",
   "ranking": "MULTIDISCIPLINARY SCIENCES-SCIE, 48/140",
   "year": "2018",
+  "doi": "10.1371/journal.pone.0208796",
+  "pmid": 30540837,
+  "pmcid": "PMC6291148",
+  "journalTitle": "PLOS ONE",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1333,6 +2163,11 @@
   "impactFactor": "2.6",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 173/443",
   "year": "2018",
+  "doi": "10.1002/pds.4663",
+  "pmid": "30232832",
+  "pmcid": "",
+  "journalTitle": "Pharmacoepidemiology and Drug Safety",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1341,6 +2176,11 @@
   "impactFactor": "21.1",
   "ranking": "PSYCHIATRY-SCIE, SSCI, 2/293",
   "year": "2018",
+  "doi": "",
+  "pmid": "",
+  "pmcid": "",
+  "journalTitle": "",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1349,6 +2189,11 @@
   "impactFactor": "2.8",
   "ranking": "MULTIDISCIPLINARY SCIENCES-SCIE, 48/140",
   "year": "2018",
+  "doi": "10.1371/journal.pone.0204206",
+  "pmid": 30240449,
+  "pmcid": "PMC6150502",
+  "journalTitle": "PLOS ONE",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1357,6 +2202,11 @@
   "impactFactor": "1.9",
   "ranking": "HEALTH CARE SCIENCES & SERVICES-SCIE, 128/194",
   "year": "2018",
+  "doi": "10.1097/pts.0000000000000526",
+  "pmid": "30124578",
+  "pmcid": "",
+  "journalTitle": "Journal of Patient Safety",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1365,6 +2215,11 @@
   "impactFactor": "1.9",
   "ranking": "HEALTH CARE SCIENCES & SERVICES-SCIE, 128/194",
   "year": "2018",
+  "doi": "10.1097/pts.0000000000000506",
+  "pmid": "29894438",
+  "pmcid": "",
+  "journalTitle": "Journal of Patient Safety",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1373,6 +2228,11 @@
   "impactFactor": "4.3",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 66/443",
   "year": "2018",
+  "doi": "10.2147/clep.s149961",
+  "pmid": 30100761,
+  "pmcid": "PMC6067778",
+  "journalTitle": "Clinical Epidemiology",
+  "jcr": "CLIN EPIDEMIOL",
   "corresponding": false
  },
  {
@@ -1381,6 +2241,11 @@
   "impactFactor": "4.8",
   "ranking": "SURGERY-SCIE, 24/321",
   "year": "2018",
+  "doi": "",
+  "pmid": "",
+  "pmcid": "",
+  "journalTitle": "",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1389,6 +2254,11 @@
   "impactFactor": "3.6",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 64/336",
   "year": "2018",
+  "doi": "10.5114/aoms.2016.58844",
+  "pmid": 29593825,
+  "pmcid": "PMC5868656",
+  "journalTitle": "Archives of Medical Science",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1397,6 +2267,11 @@
   "impactFactor": "2.6",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 173/443",
   "year": "2017",
+  "doi": "10.1002/pds.4250",
+  "pmid": "28691203",
+  "pmcid": "",
+  "journalTitle": "Pharmacoepidemiology and Drug Safety",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1405,6 +2280,11 @@
   "impactFactor": "6.6",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 27/443",
   "year": "2017",
+  "doi": "10.1007/s10654-017-0281-8",
+  "pmid": "28698923",
+  "pmcid": "",
+  "journalTitle": "European Journal of Epidemiology",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1413,6 +2293,11 @@
   "impactFactor": "3.1",
   "ranking": "CARDIAC & CARDIOVASCULAR SYSTEMS-ESCI, 91/237",
   "year": "2017",
+  "doi": "10.1136/openhrt-2016-000417",
+  "pmid": 28761670,
+  "pmcid": "PMC5515136",
+  "journalTitle": "Open Heart",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1421,6 +2306,11 @@
   "impactFactor": "3.0",
   "ranking": "PHARMACOLOGY & PHARMACY-SCIE, 169/356",
   "year": "2016",
+  "doi": "10.1080/14740338.2016.1238071",
+  "pmid": "27645304",
+  "pmcid": "",
+  "journalTitle": "Expert Opinion on Drug Safety",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1429,6 +2319,11 @@
   "impactFactor": "2.1",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 231/443",
   "year": "2016",
+  "doi": "10.1002/sim.7019",
+  "pmid": "27350312",
+  "pmcid": "",
+  "journalTitle": "Statistics in Medicine",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1437,6 +2332,11 @@
   "impactFactor": "2.7",
   "ranking": "GERONTOLOGY-SSCI, 15/49",
   "year": "2016",
+  "doi": "10.1111/ggi.12683",
+  "pmid": "27758061",
+  "pmcid": "",
+  "journalTitle": "Geriatrics &amp; Gerontology International",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1445,6 +2345,11 @@
   "impactFactor": "2.0",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 113/336",
   "year": "2016",
+  "doi": "",
+  "pmid": "",
+  "pmcid": "",
+  "journalTitle": "",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1453,6 +2358,11 @@
   "impactFactor": "2.6",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 173/443",
   "year": "2016",
+  "doi": "10.1002/pds.3944",
+  "pmid": "26696591",
+  "pmcid": "",
+  "journalTitle": "Pharmacoepidemiology and Drug Safety",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1461,6 +2371,11 @@
   "impactFactor": "2.6",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 173/443",
   "year": "2016",
+  "doi": "10.1002/pds.3903",
+  "pmid": "26549190",
+  "pmcid": "",
+  "journalTitle": "Pharmacoepidemiology and Drug Safety",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1469,6 +2384,11 @@
   "impactFactor": "3.2",
   "ranking": "PHARMACOLOGY & PHARMACY-SCIE, 156/356",
   "year": "2016",
+  "doi": "10.1007/s11096-015-0210-4",
+  "pmid": "26499503",
+  "pmcid": "",
+  "journalTitle": "International Journal of Clinical Pharmacy",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1477,6 +2397,11 @@
   "impactFactor": "4.6",
   "ranking": "GERONTOLOGY-SSCI, 4/49",
   "year": "2016",
+  "doi": "10.1111/jgs.13916",
+  "pmid": 26782900,
+  "pmcid": "PMC4758509",
+  "journalTitle": "Journal of the American Geriatrics Society",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1485,6 +2410,11 @@
   "impactFactor": "3.8",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 87/443",
   "year": "2015",
+  "doi": "10.1007/s40471-015-0059-z",
+  "pmid": "",
+  "pmcid": "",
+  "journalTitle": "Current Epidemiology Reports",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1493,6 +2423,11 @@
   "impactFactor": "4.4",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, SSCI, 60/443",
   "year": "2015",
+  "doi": "",
+  "pmid": "",
+  "pmcid": "",
+  "journalTitle": "",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1501,6 +2436,11 @@
   "impactFactor": "5.9",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 34/443",
   "year": "2015",
+  "doi": "10.1007/s40264-015-0318-4",
+  "pmid": 26216600,
+  "pmcid": "PMC4561996",
+  "journalTitle": "Drug Safety",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1509,6 +2449,11 @@
   "impactFactor": "2.6",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 173/443",
   "year": "2015",
+  "doi": "10.1002/pds.3780",
+  "pmid": 25907076,
+  "pmcid": "PMC4690514",
+  "journalTitle": "Pharmacoepidemiology and Drug Safety",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1517,6 +2462,11 @@
   "impactFactor": "3.3",
   "ranking": "ONCOLOGY-SCIE, 158/333",
   "year": "2015",
+  "doi": "10.1007/s10549-015-3455-7",
+  "pmid": "26070268",
+  "pmcid": "",
+  "journalTitle": "Breast Cancer Research and Treatment",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1525,6 +2475,11 @@
   "impactFactor": "4.6",
   "ranking": "GERONTOLOGY-SSCI, 4/49",
   "year": "2015",
+  "doi": "10.1111/jgs.13380",
+  "pmid": 25912671,
+  "pmcid": "PMC5569896",
+  "journalTitle": "Journal of the American Geriatrics Society",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1533,6 +2488,11 @@
   "impactFactor": "2.1",
   "ranking": "PERIPHERAL VASCULAR DISEASE-SCIE, 57/100",
   "year": "2015",
+  "doi": "10.1016/j.jstrokecerebrovasdis.2014.11.006",
+  "pmid": "25577428",
+  "pmcid": "",
+  "journalTitle": "Journal of Stroke and Cerebrovascular Diseases",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1541,6 +2501,11 @@
   "impactFactor": "6.6",
   "ranking": "PSYCHIATRY-SCIE, 23/293",
   "year": "2015",
+  "doi": "10.1136/eb-2014-101801",
+  "pmid": 25239248,
+  "pmcid": "PMC11235031",
+  "journalTitle": "Evidence Based Mental Health",
+  "jcr": "",
   "corresponding": true
  },
  {
@@ -1549,6 +2514,11 @@
   "impactFactor": "6.9",
   "ranking": "CLINICAL NEUROLOGY-SCIE, 26/296",
   "year": "2015",
+  "doi": "10.1111/ijs.12380",
+  "pmid": "25491551",
+  "pmcid": "",
+  "journalTitle": "International Journal of Stroke",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1557,6 +2527,11 @@
   "impactFactor": "2.8",
   "ranking": "MEDICINE, GENERAL & INTERNAL-SCIE, 80/336",
   "year": "2014",
+  "doi": "10.1016/j.jfma.2013.11.012",
+  "pmid": "24412584",
+  "pmcid": "",
+  "journalTitle": "Journal of the Formosan Medical Association",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1565,6 +2540,11 @@
   "impactFactor": "54.6",
   "ranking": "CLINICAL NEUROLOGY-SCIE, 1/296",
   "year": "2014",
+  "doi": "10.1016/s1474-4422(14)70199-1",
+  "pmid": "25316010",
+  "pmcid": "",
+  "journalTitle": "The Lancet Neurology",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1573,6 +2553,11 @@
   "impactFactor": "2.2",
   "ranking": "UROLOGY & NEPHROLOGY-SCIE, 66/134",
   "year": "2014",
+  "doi": "10.1007/s11255-013-0625-6",
+  "pmid": "24346963",
+  "pmcid": "",
+  "journalTitle": "International Urology and Nephrology",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1581,6 +2566,11 @@
   "impactFactor": "2.8",
   "ranking": "MULTIDISCIPLINARY SCIENCES-SCIE, 48/140",
   "year": "2014",
+  "doi": "10.1371/journal.pone.0089795",
+  "pmid": 24587038,
+  "pmcid": "PMC3937342",
+  "journalTitle": "PLoS ONE",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1589,6 +2579,11 @@
   "impactFactor": "1.8",
   "ranking": "CLINICAL NEUROLOGY-SCIE, 213/296",
   "year": "2014",
+  "doi": "",
+  "pmid": "",
+  "pmcid": "",
+  "journalTitle": "",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1597,6 +2592,11 @@
   "impactFactor": "2.6",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 173/443",
   "year": "2013",
+  "doi": "10.1002/pds.3498",
+  "pmid": "23946049",
+  "pmcid": "",
+  "journalTitle": "Pharmacoepidemiology and Drug Safety",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1605,6 +2605,11 @@
   "impactFactor": "2.6",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 173/443",
   "year": "2013",
+  "doi": "10.1002/pds.3440",
+  "pmid": "23696036",
+  "pmcid": "",
+  "journalTitle": "Pharmacoepidemiology and Drug Safety",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1613,6 +2618,11 @@
   "impactFactor": "2.6",
   "ranking": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH-SCIE, 173/443",
   "year": "2013",
+  "doi": "10.1002/pds.3439",
+  "pmid": "23653370",
+  "pmcid": "",
+  "journalTitle": "Pharmacoepidemiology and Drug Safety",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1621,6 +2631,11 @@
   "impactFactor": "5.7",
   "ranking": "PSYCHIATRY-SCIE, SSCI, 32/293",
   "year": "2013",
+  "doi": "10.1093/schbul/sbs002",
+  "pmid": 22315480,
+  "pmcid": "PMC3627763",
+  "journalTitle": "Schizophrenia Bulletin",
+  "jcr": "",
   "corresponding": false
  },
  {
@@ -1629,6 +2644,11 @@
   "impactFactor": "",
   "ranking": "",
   "year": "2026",
+  "doi": "10.1111/j.1528-1167.2012.03693.x",
+  "pmid": "23030457",
+  "pmcid": "",
+  "journalTitle": "Epilepsia",
+  "jcr": "",
   "corresponding": false
  }
 ]

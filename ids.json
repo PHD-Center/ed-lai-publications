@@ -1,0 +1,1634 @@
+{
+ "1": {
+  "doi": "10.1007/s00210-026-05793-w",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Real-world safety of aflibercept 8 mg in neovascular age-related macular degeneration",
+  "journal": "Naunyn Schmiedebergs Arch Pharmacol",
+  "pmid": "42576020",
+  "pmcid": ""
+ },
+ "2": {
+  "doi": "10.7326/annals-25-04740",
+  "why": "sim 0.92, lai=True, journal=False",
+  "title": "Real-World Effectiveness and Safety of Direct Oral Anticoagulants Versus Warfarin in Patients With Atrial Fibrillation and Mitral Stenosis : A Target Trial Emulation",
+  "journal": "Ann Intern Med",
+  "pmid": "42574730",
+  "pmcid": ""
+ },
+ "3": {
+  "doi": "10.1093/ageing/afag220",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Secondary prevention of myocardial infarction in people with dementia: a multi-jurisdictional retrospective cohort study in Asia, Europe and the USA",
+  "journal": "Age Ageing",
+  "pmid": 42566699,
+  "pmcid": "PMC13450687"
+ },
+ "4": {
+  "doi": "10.1111/add.70397",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "All-cause and cause-specific mortality in gambling disorder: Evidence from a nation-wide matched and sibling cohort study in Taiwan",
+  "journal": "Addiction",
+  "pmid": 41872026,
+  "pmcid": "PMC13357941"
+ },
+ "5": {
+  "doi": "10.1093/ndt/gfag028",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Renal and urothelial cancer risks with SGLT2 inhibitors vs GLP-1 receptor agonists in type 2 diabetes: a target trial emulation",
+  "journal": "Nephrol Dial Transplant",
+  "pmid": "41665869",
+  "pmcid": ""
+ },
+ "6": {
+  "doi": "10.1038/s41433-026-04459-4",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Comparison of adverse renal events between ranibizumab and aflibercept in patients with diabetic macular oedema: A global network study",
+  "journal": "Eye (Lond)",
+  "pmid": 42020540,
+  "pmcid": "PMC13342618"
+ },
+ "7": {
+  "doi": "10.1007/s40264-026-01687-1",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Safety of Biologic and Targeted Synthetic Disease-Modifying Antirheumatic Drugs in Rheumatoid Arthritis: A Longitudinal Analysis",
+  "journal": "Drug Saf",
+  "pmid": "42360669",
+  "pmcid": ""
+ },
+ "8": {
+  "doi": "10.1192/bjp.2026.10700",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Methodological considerations of suicide risk following antipsychotic therapy in treatment-resistant depression",
+  "journal": "Br J Psychiatry",
+  "pmid": "42343883",
+  "pmcid": ""
+ },
+ "9": {
+  "doi": "10.1007/s40264-026-01688-0",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Developing a Hierarchical Algorithm to Identify Pregnancies and Determine Gestational Age from Nationwide Linked Health Data in Taiwan",
+  "journal": "Drug Saf",
+  "pmid": "42323503",
+  "pmcid": ""
+ },
+ "10": {
+  "doi": "10.1016/j.etap.2026.105043",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Risk of skin cancer from hydrochlorothiazide and other diuretics across races: A global cohort study",
+  "journal": "Environ Toxicol Pharmacol",
+  "pmid": "42167389",
+  "pmcid": ""
+ },
+ "11": {
+  "doi": "10.1002/art.70022",
+  "why": "sim 0.90, lai=True, journal=False",
+  "title": "Weighing dose-related benefits and risks of hydroxychloroquine treatment in systemic lupus erythematosus patients",
+  "journal": "Arthritis Rheumatol",
+  "pmid": "41423344",
+  "pmcid": ""
+ },
+ "12": {
+  "doi": "10.1002/cpt.70027",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Emulating Six Cardiovascular Outcome Trials of Antidiabetic Drugs in Individuals with Type 2 Diabetes: Analyses Based on Real-World Databases from Korea and Taiwan",
+  "journal": "Clin Pharmacol Ther",
+  "pmid": 40820495,
+  "pmcid": "PMC13083378"
+ },
+ "13": {
+  "doi": "10.2147/clep.s609824",
+  "why": "sim 0.94, lai=True, journal=False",
+  "title": "Association Between Pneumonia Risk and Anticholinergic Burden Among Patients with Different Frailty Levels [Response to Letter] Clin Epidemiol",
+  "journal": "",
+  "pmid": 42088160,
+  "pmcid": "PMC13138278"
+ },
+ "14": {
+  "doi": "10.1001/jamanetworkopen.2026.5535",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "All-Cause and Cause-Specific Mortality in Patients With Bipolar II Disorder",
+  "journal": "JAMA Netw Open",
+  "pmid": 41945344,
+  "pmcid": "PMC13058765"
+ },
+ "15": {
+  "doi": "10.1038/s43856-026-01545-2",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Hyperuricemia risk in bempedoic acid-treated hyperlipidemic patients",
+  "journal": "Commun Med (Lond)",
+  "pmid": 41922723,
+  "pmcid": "PMC13243465"
+ },
+ "16": {
+  "doi": "10.1007/s40123-026-01351-y",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Comparative Effectiveness of Timolol-Based Fixed-Combination Regimens for Glaucoma: a Retrospective Cohort Study Using Target Trial Emulation Framework",
+  "journal": "Ophthalmol Ther",
+  "pmid": 41840162,
+  "pmcid": "PMC13046991"
+ },
+ "17": {
+  "doi": "10.1002/bcp.70373",
+  "why": "sim 0.95, lai=True, journal=False",
+  "title": "Comparative Effectiveness of Clopidogrel vs. Potent P2Y12 Inhibitors in CYP2C19 Normal Metabolizers Following Percutaneous Coronary Intervention: A Real-World Cohort Study",
+  "journal": "Br J Clin Pharmacol",
+  "pmid": "41316940",
+  "pmcid": ""
+ },
+ "18": {
+  "doi": "10.1212/wnl.0000000000214649",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Association of a Cancer Diagnosis and Mortality After Ischemic and Hemorrhagic Stroke and Myocardial Infarction",
+  "journal": "Neurology",
+  "pmid": 41637680,
+  "pmcid": "PMC12893460"
+ },
+ "19": {
+  "doi": "10.1093/schbul/sbaf247",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "All-Cause and Cause-Specific Mortality in Drug-Induced Dystonia and Dyskinesia: Evidence from a Population-Based Cohort",
+  "journal": "Schizophr Bull",
+  "pmid": 41863374,
+  "pmcid": "PMC13005112"
+ },
+ "20": {
+  "doi": "10.1371/journal.pmed.1004968",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "SGLT2 inhibitors, GLP-1 RAs, and DPP4 inhibitors and the risk of hypomagnesemia in type 2 diabetes: A target trial emulation",
+  "journal": "PLoS Med",
+  "pmid": 41790761,
+  "pmcid": "PMC12987583"
+ },
+ "21": {
+  "doi": "10.1017/s2045796026100481",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Post-traumatic stress disorder and risk of all-cause and cause-specific mortality: a nationwide population and sibling-controlled cohort study in Taiwan",
+  "journal": "Epidemiol Psychiatr Sci",
+  "pmid": 41772820,
+  "pmcid": "PMC12964077"
+ },
+ "22": {
+  "doi": "10.1186/s12954-026-01427-9",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Association between venlafaxine use and the risk of withdrawal from nonopioid substances: a nationwide, population-based study",
+  "journal": "Harm Reduct J",
+  "pmid": 41772603,
+  "pmcid": "PMC13059312"
+ },
+ "23": {
+  "doi": "10.1007/s40123-026-01327-y",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Trends in First-Line Glaucoma Treatment from 2013 to 2024: A Multi-institutional and Multinational Cohort Study",
+  "journal": "Ophthalmol Ther",
+  "pmid": 41636973,
+  "pmcid": "PMC12976240"
+ },
+ "24": {
+  "doi": "10.1007/s00210-025-04931-0",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Intraocular inflammation incidence and real-world safety of intravitreal faricimab treatment across retinal indications",
+  "journal": "Naunyn Schmiedebergs Arch Pharmacol",
+  "pmid": "41557066",
+  "pmcid": ""
+ },
+ "25": {
+  "doi": "10.1007/s00198-025-07676-x",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "The effectiveness of bisphosphonates vs denosumab in people with dementia or frailty post hip fracture: a multi-database cohort study",
+  "journal": "Osteoporos Int",
+  "pmid": 41353478,
+  "pmcid": "PMC13083457"
+ },
+ "26": {
+  "doi": "",
+  "why": "title similarity 0.80 below 0.9",
+  "title": "Sodium-Glucose Cotransporter 2 Inhibitors Prevent Nephrolithiasis in Patients with Diabetes: A TriNetX-Based Real-World Global Comparison",
+  "journal": "Kidney360",
+  "pmid": "",
+  "pmcid": ""
+ },
+ "27": {
+  "doi": "10.1001/jamainternmed.2025.6882",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Benzodiazepine Use in Pregnancy and the Risk of Pregnancy Outcomes",
+  "journal": "JAMA Intern Med",
+  "pmid": 41428288,
+  "pmcid": "PMC12723596"
+ },
+ "28": {
+  "doi": "10.1111/pcn.13915",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Catatonia and elevated mortality: A population-wide cohort study with healthy, sibling, and schizophrenia spectrum controls",
+  "journal": "Psychiatry Clin Neurosci",
+  "pmid": 41230727,
+  "pmcid": "PMC12866368"
+ },
+ "29": {
+  "doi": "10.1055/a-2785-8686",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Switching Cancer-associated Venous Thromboembolism Treatment from Continuous LMWH to DOACs: An Evaluation",
+  "journal": "Thromb Haemost",
+  "pmid": "41617148",
+  "pmcid": ""
+ },
+ "30": {
+  "doi": "10.1186/s12916-026-04629-x",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "SGLT-2 Inhibitor use and liver-related and mortality outcomes in patients with type 2 diabetes and compensated cirrhosis",
+  "journal": "BMC Med",
+  "pmid": 41526898,
+  "pmcid": "PMC12888456"
+ },
+ "31": {
+  "doi": "10.1192/bjp.2024.283",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Antipsychotic therapy and suicide risk in patients with treatment-resistant depression: target trial emulation framework study",
+  "journal": "Br J Psychiatry",
+  "pmid": "40197402",
+  "pmcid": ""
+ },
+ "32": {
+  "doi": "10.1093/eurheartj/ehaf723",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Transient anticholinergic burden and out-of-hospital cardiac arrest: a case-crossover study",
+  "journal": "Eur Heart J",
+  "pmid": "40996095",
+  "pmcid": ""
+ },
+ "33": {
+  "doi": "10.2147/clep.s553894",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Taiwan's National Health Insurance Research Database (NHIRD): in the Era of Artificial Intelligence, Causal Inference, and Data Security",
+  "journal": "Clin Epidemiol",
+  "pmid": 41321359,
+  "pmcid": "PMC12664420"
+ },
+ "34": {
+  "doi": "",
+  "why": "title matched (1.00) but neither author nor journal corroborates",
+  "title": "Mortality among transgender persons: a Taiwan matched-population and sibling-comparison cohort study",
+  "journal": "Lancet Reg Health West Pac",
+  "pmid": "",
+  "pmcid": ""
+ },
+ "35": {
+  "doi": "10.1016/j.mayocp.2025.07.007",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Association Between Sodium-Glucose Cotransporter 2 Inhibitors and Risk of Inflammatory Bowel Disease in Patients With Type 2 Diabetes Mellitus",
+  "journal": "Mayo Clin Proc",
+  "pmid": "40990878",
+  "pmcid": ""
+ },
+ "36": {
+  "doi": "",
+  "why": "title similarity 0.79 below 0.9",
+  "title": "International Trends in Opioid Prescribing by Age and Sex from 2001 to 2019: An Observational Study Using Population-Based",
+  "journal": "Databases from 18 Countries and One Special Administrative Region",
+  "pmid": "",
+  "pmcid": ""
+ },
+ "37": {
+  "doi": "10.1001/jamanetworkopen.2025.36771",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "All-Cause and Cause-Specific Mortality Among Patients With Narcolepsy",
+  "journal": "JAMA Netw Open",
+  "pmid": 41066120,
+  "pmcid": "PMC12511998"
+ },
+ "38": {
+  "doi": "10.2147/clep.s524645",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Association Between Pneumonia Risk and Anticholinergic Burden Among Patients with Different Frailty Levels",
+  "journal": "Clin Epidemiol",
+  "pmid": 41050470,
+  "pmcid": "PMC12495931"
+ },
+ "39": {
+  "doi": "10.2147/rmhp.s519367",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Epidemiology and Burden of Illness of Lennox-Gastaut Syndrome in Taiwan: A Retrospective Cohort Study",
+  "journal": "Risk Manag Healthc Policy",
+  "pmid": 41000540,
+  "pmcid": "PMC12459616"
+ },
+ "40": {
+  "doi": "10.1001/jamanetworkopen.2025.34485",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "SGLT2 Inhibitors and External Genital Infection in Male Patients With Type 2 Diabetes",
+  "journal": "JAMA Netw Open",
+  "pmid": 41021225,
+  "pmcid": "PMC12481227"
+ },
+ "41": {
+  "doi": "10.1111/ddg.15787",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Optimizing biologics for chronic plaque psoriasis: insights on non-medical interruptions of IL-17, IL-12/23, and IL-23 inhibitors",
+  "journal": "J Dtsch Dermatol Ges",
+  "pmid": "40719449",
+  "pmcid": ""
+ },
+ "42": {
+  "doi": "10.4178/epih.e2025054",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Authors' Reply: Safety of combination therapy of azilsartan medoxomil and amlodipine: a population-based cohort study",
+  "journal": "Epidemiol Health",
+  "pmid": 41035140,
+  "pmcid": "PMC12869141"
+ },
+ "43": {
+  "doi": "10.1093/rheumatology/keaf216",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Effectiveness of JAK inhibitors in biologics-naïve patients with RA: a population-based study",
+  "journal": "Rheumatology (Oxford)",
+  "pmid": "40249107",
+  "pmcid": ""
+ },
+ "44": {
+  "doi": "10.1136/bmjopen-2024-092702",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Characterisation of a clinical trial-like population of high cardiovascular risk patients prior to myocardial infarction or stroke in the real world: design and protocol for a multidatabase retrospective cohort study",
+  "journal": "BMJ Open",
+  "pmid": 40738626,
+  "pmcid": "PMC12315028"
+ },
+ "45": {
+  "doi": "10.1186/s12906-025-04945-4",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Prescription patterns of traditional Chinese medications and potential consequences in patients with new-onset cardiac or vascular-related diseases: a nationwide cohort study",
+  "journal": "BMC Complement Med Ther",
+  "pmid": 40604744,
+  "pmcid": "PMC12217369"
+ },
+ "46": {
+  "doi": "10.1002/dmrr.70051",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Comparison of Sodium-Glucose Cotransporter 2 Inhibitors Versus Glucagon-Like Peptide-1 Receptor Agonists and Risks of Osteoarthritis and Arthroplasty in Patients With Type 2 Diabetes Mellitus: A Propensity Score-Matched Cohorts Retrospective Study",
+  "journal": "Diabetes Metab Res Rev",
+  "pmid": "40478380",
+  "pmcid": ""
+ },
+ "47": {
+  "doi": "",
+  "why": "title similarity 0.63 below 0.9",
+  "title": "Global Trends in Analgesic Opioid Use in Pregnancy: A Retrospective Cohort Study",
+  "journal": "Anesthesiology",
+  "pmid": "",
+  "pmcid": ""
+ },
+ "48": {
+  "doi": "10.1093/bjd/ljaf101",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Risk of herpes zoster and postherpetic neuralgia in patients with psoriasis treated with biologics: a nationwide study using a target trial emulation framework",
+  "journal": "Br J Dermatol",
+  "pmid": "40112174",
+  "pmcid": ""
+ },
+ "49": {
+  "doi": "10.1007/s40261-025-01448-5",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Risk of Osteoarthritis and Arthroplasty Between Baclofen and Tizanidine: A Target Trial Emulation Study",
+  "journal": "Clin Drug Investig",
+  "pmid": "40388075",
+  "pmcid": ""
+ },
+ "50": {
+  "doi": "10.1093/ckj/sfaf159",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Risk of intradialytic hypotension among different antihypertensives in haemodialysis patients",
+  "journal": "Clin Kidney J",
+  "pmid": 40521288,
+  "pmcid": "PMC12166360"
+ },
+ "51": {
+  "doi": "10.4178/epih.e2025029",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Safety of combination therapy of azilsartan medoxomil and amlodipine: a population-based cohort study",
+  "journal": "Epidemiol Health",
+  "pmid": 40468725,
+  "pmcid": "PMC12425867"
+ },
+ "52": {
+  "doi": "10.1038/s43856-025-00923-6",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "A multinational cohort study of trends in survival following dementia diagnosis",
+  "journal": "Commun Med (Lond)",
+  "pmid": 40437158,
+  "pmcid": "PMC12120012"
+ },
+ "53": {
+  "doi": "10.1136/bjo-2024-325509",
+  "why": "sim 0.95, lai=True, journal=False",
+  "title": "Adverse renal events between ranibizumab and aflibercept in patients with diabetic macular oedema in Taiwan: a comparative",
+  "journal": "cohort study Br J Ophthalmol",
+  "pmid": "40147840",
+  "pmcid": ""
+ },
+ "54": {
+  "doi": "10.2147/jhc.s485171",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Effectiveness of Minimally Invasive Hepatectomy in Patients with Early or Intermediate-Stage Hepatocellular Carcinoma: A Multi-Institutional Cohort Study in an Asian Population",
+  "journal": "J Hepatocell Carcinoma",
+  "pmid": 40356689,
+  "pmcid": "PMC12067648"
+ },
+ "55": {
+  "doi": "10.1001/jamanetworkopen.2025.9049",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Neoadjuvant Radiotherapy vs Up-Front Surgery for Resectable Locally Advanced Rectal Cancer",
+  "journal": "JAMA Netw Open",
+  "pmid": 40332932,
+  "pmcid": "PMC12059978"
+ },
+ "56": {
+  "doi": "10.1136/jech-2025-223903",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Detection of hidden populations using illicit substances",
+  "journal": "J Epidemiol Community Health",
+  "pmid": "40268375",
+  "pmcid": ""
+ },
+ "57": {
+  "doi": "10.1016/j.eclinm.2025.103171",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Interaction between influenza vaccine and statins affecting the risk of rhabdomyolysis in Taiwan: a nationwide case-centred analysis",
+  "journal": "EClinicalMedicine",
+  "pmid": 40276143,
+  "pmcid": "PMC12018050"
+ },
+ "58": {
+  "doi": "",
+  "why": "title similarity 0.89 below 0.9",
+  "title": "NHIRD and TriNetX in Rheumatology: Opportunities and Challenges",
+  "journal": "Int J Rheum Dis",
+  "pmid": "",
+  "pmcid": ""
+ },
+ "59": {
+  "doi": "10.1002/cpt.3563",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Advancing Principled Pharmacoepidemiologic Research to Support Regulatory and Healthcare Decision Making: The Era of Real-World Evidence",
+  "journal": "Clin Pharmacol Ther",
+  "pmid": 39807817,
+  "pmcid": "PMC11924150"
+ },
+ "60": {
+  "doi": "10.1016/j.ebiom.2025.105668",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Sodium glucose co-transporter 2 inhibitor prevents nephrolithiasis in non-diabetes by restoring impaired autophagic flux",
+  "journal": "EBioMedicine",
+  "pmid": 40138887,
+  "pmcid": "PMC11986249"
+ },
+ "61": {
+  "doi": "10.1007/s00198-024-07381-1",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Denosumab and clinical outcomes among men with osteoporosis: a retrospective cohort study",
+  "journal": "Osteoporos Int",
+  "pmid": 39777487,
+  "pmcid": "PMC11882658"
+ },
+ "62": {
+  "doi": "10.1503/cmaj.240922",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Sodium-glucose cotransporter 2 (SGLT2) inhibitors and risk of chronic kidney disease-mineral and bone disorders in patients with type 2 diabetes mellitus and stage 1-3 chronic kidney disease",
+  "journal": "CMAJ",
+  "pmid": 39993818,
+  "pmcid": "PMC11867598"
+ },
+ "63": {
+  "doi": "",
+  "why": "title similarity 0.53 below 0.9",
+  "title": "Glucagon-Like Peptide 1 Receptor Agonists and Risk of Thyroid Cancer: An International Multisite Cohort Study",
+  "journal": "Thyroid",
+  "pmid": "",
+  "pmcid": ""
+ },
+ "64": {
+  "doi": "",
+  "why": "title similarity 0.51 below 0.9",
+  "title": "Lithium Use During Pregnancy in 14 Countries",
+  "journal": "JAMA Netw Open",
+  "pmid": "",
+  "pmcid": ""
+ },
+ "65": {
+  "doi": "10.1016/j.ajo.2024.07.029",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Cataract Surgery and Incidence of Retinal Vascular Occlusion: Population-Based Cohort Study Using a Target Trial Emulation Framework",
+  "journal": "Am J Ophthalmol",
+  "pmid": "39097255",
+  "pmcid": ""
+ },
+ "66": {
+  "doi": "10.1016/j.hroo.2024.11.012",
+  "why": "sim 1.00, lai=False, journal=True",
+  "title": "Association between dementia and left atrial appendage occlusion in patients with atrial fibrillation: A TriNetX-based retrospective cohort study with target trial emulation",
+  "journal": "Heart Rhythm O2",
+  "pmid": 40231086,
+  "pmcid": "PMC11993806"
+ },
+ "67": {
+  "doi": "10.1136/bmjment-2024-301165",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Efficacy and acceptability of lurasidone for bipolar depression: a systematic review and dose-response meta-analysis",
+  "journal": "BMJ Ment Health",
+  "pmid": 39557452,
+  "pmcid": "PMC11574478"
+ },
+ "68": {
+  "doi": "10.1002/pds.70027",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Hydrochlorothiazide Use and Risk of Skin Cancer: A Population-Based Retrospective Cohort Study",
+  "journal": "Pharmacoepidemiol Drug Saf",
+  "pmid": "39444110",
+  "pmcid": ""
+ },
+ "69": {
+  "doi": "10.2147/clep.s485953",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Validating ICD-10 Diagnosis Codes for Guillain-Barré Syndrome in Taiwan's National Health Insurance Claims Database",
+  "journal": "Clin Epidemiol",
+  "pmid": 39445227,
+  "pmcid": "PMC11497080"
+ },
+ "70": {
+  "doi": "10.1186/s12916-024-03645-z",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Risk of suicide in patients with atrial fibrillation receiving different oral anticoagulants: a nationwide analysis using target trial emulation framework",
+  "journal": "BMC Med",
+  "pmid": 39394165,
+  "pmcid": "PMC11470551"
+ },
+ "71": {
+  "doi": "10.1186/s12909-024-05998-8",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Augmented reality visualization for ultrasound-guided interventions: a pilot randomized crossover trial to assess trainee performance and cognitive load",
+  "journal": "BMC Med Educ",
+  "pmid": 39334275,
+  "pmcid": "PMC11429828"
+ },
+ "72": {
+  "doi": "10.1001/jamanetworkopen.2024.35535",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Injurious Fall Risk Differences Among Older Adults With First-Line Depression Treatments",
+  "journal": "JAMA Netw Open",
+  "pmid": 39186265,
+  "pmcid": "PMC12068830"
+ },
+ "73": {
+  "doi": "10.1093/ageing/afae155",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Risk of age-related macular degeneration in men receiving 5?-reductase inhibitors: a population-based cohort study",
+  "journal": "Age Ageing",
+  "pmid": "39046116",
+  "pmcid": ""
+ },
+ "74": {
+  "doi": "10.1016/j.diabet.2024.101545",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Risks of carpal tunnel syndrome and carpal tunnel release surgery in users of sodium-glucose cotransporter 2 inhibitors and glucagon-like peptide-1 receptor agonists: A target trial emulation study",
+  "journal": "Diabetes Metab",
+  "pmid": "38777141",
+  "pmcid": ""
+ },
+ "75": {
+  "doi": "10.1038/s41591-024-02917-8",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Maternal diabetes and risk of attention-deficit/hyperactivity disorder in offspring in a multinational cohort of 3.6 million mother-child pairs",
+  "journal": "Nature Medicine",
+  "pmid": 38589601,
+  "pmcid": "PMC11108779"
+ },
+ "76": {
+  "doi": "10.1111/medu.15340",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Augmented reality enhances medical education and improves efficiency",
+  "journal": "MEDICAL EDUCATION",
+  "pmid": "38351851",
+  "pmcid": ""
+ },
+ "77": {
+  "doi": "10.1016/j.diabet.2024.101522",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Risk of rotator cuff tear and rotator cuff repair surgery comparison between sodium-glucose cotransporter 2 inhibitors and glucagon like peptide-1 receptor agonists: A real-world study",
+  "journal": "Diabetes Metab",
+  "pmid": "38341131",
+  "pmcid": ""
+ },
+ "78": {
+  "doi": "10.1016/j.bj.2024.100704",
+  "why": "sim 1.00, lai=False, journal=True",
+  "title": "Response to \"letter to editor\" from Nicolini et al. Regarding \"Autonomic modulation and the risk of dementia in a middle-aged cohort: A 17-year follow-up study\"",
+  "journal": "Biomedical Journal",
+  "pmid": 38417676,
+  "pmcid": "PMC10955639"
+ },
+ "79": {
+  "doi": "10.1097/ccm.0000000000006161",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Do We Need to Administer Fludrocortisone in Addition to Hydrocortisone in Adult Patients With Septic Shock? An Updated Systematic Review With Bayesian Network Meta-Analysis of Randomized Controlled Trials and an Observational Study With Target Trial Emulation",
+  "journal": "Critical Care Medicine",
+  "pmid": 38156911,
+  "pmcid": "PMC10930378"
+ },
+ "80": {
+  "doi": "10.1001/jamanetworkopen.2024.0946",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Use of SGLT2 Inhibitors vs GLP-1 RAs and Anemia in Patients With Diabetes and CKD",
+  "journal": "JAMA Netw Open",
+  "pmid": 38436955,
+  "pmcid": "PMC10912959"
+ },
+ "81": {
+  "doi": "10.1016/j.jad.2023.11.047",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Valproic acid monitoring: Serum prediction using a machine learning framework from multicenter real-world data",
+  "journal": "JOURNAL OF AFFECTIVE DISORDERS",
+  "pmid": "37992772",
+  "pmcid": ""
+ },
+ "82": {
+  "doi": "10.3389/fimmu.2024.1272557",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Evaluating the risk of ischemic stroke at a young age in patients with autoimmune inflammatory rheumatic diseases: a population-based cohort study in Taiwan",
+  "journal": "Frontiers in Immunology",
+  "pmid": 38404587,
+  "pmcid": "PMC10884215"
+ },
+ "83": {
+  "doi": "10.1001/jamanetworkopen.2023.54734",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Denosumab and the Risk of Diabetes in Patients Treated for Osteoporosis",
+  "journal": "JAMA Netw Open",
+  "pmid": 38335002,
+  "pmcid": "PMC10858399"
+ },
+ "84": {
+  "doi": "10.1002/dmrr.3773",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Association of sodium-glucose cotransporter-2 inhibitors and the risk of retinal vascular occlusion: A real-world retrospective cohort study in Taiwan",
+  "journal": "DIABETES-METABOLISM RESEARCH AND REVIEWS",
+  "pmid": "38598767",
+  "pmcid": ""
+ },
+ "85": {
+  "doi": "10.1016/j.bj.2023.100607",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Real-World Effectiveness of Intravitreal Dexamethasone Implants - Comparison between Eyes Eligible and Ineligible for Clinical Trials and Their Associated Outcomes",
+  "journal": "Biomedical Journal",
+  "pmid": 37196877,
+  "pmcid": "PMC10826172"
+ },
+ "86": {
+  "doi": "10.1136/bmjspcare-2021-003062",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Bone-targeting agents in major solid tumour metastases: a multinational cohort study",
+  "journal": "BMJ Supportive & Palliative Care",
+  "pmid": "35177433",
+  "pmcid": ""
+ },
+ "87": {
+  "doi": "10.1093/ckj/sfad304",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Ambient temperature and the occurrence of intradialytic hypotension in patients receiving hemodialysis",
+  "journal": "Clin Kidney J",
+  "pmid": 38213491,
+  "pmcid": "PMC10783262"
+ },
+ "88": {
+  "doi": "10.1001/jamainternmed.2023.6160",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Risk of Bleeding Following Non-Vitamin K Antagonist Oral Anticoagulant Use in Patients With Acute Ischemic Stroke Treated With Alteplase",
+  "journal": "JAMA Internal Medicine",
+  "pmid": 37983035,
+  "pmcid": "PMC10660269"
+ },
+ "89": {
+  "doi": "10.2147/clep.s426485",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Cross-Regional Data Initiative for the Assessment and Development of Treatment for Neurological and Mental Disorders",
+  "journal": "Clinical Epidemiology",
+  "pmid": 38146486,
+  "pmcid": "PMC10749544"
+ },
+ "90": {
+  "doi": "10.1016/j.eclinm.2023.102308",
+  "why": "sim 1.00, lai=False, journal=True",
+  "title": "Efficacy and safety of zuranolone in major depressive disorder: a meta-analysis of factor effect and dose-response analyses",
+  "journal": "EClinicalMedicine",
+  "pmid": 38045802,
+  "pmcid": "PMC10690540"
+ },
+ "91": {
+  "doi": "10.1016/j.bj.2022.12.004",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Autonomic Modulation and the Risk of Dementia in a Middle-aged Cohort: a 17-year Follow-up Study",
+  "journal": "Biomedical Journal",
+  "pmid": 36581249,
+  "pmcid": "PMC10749883"
+ },
+ "92": {
+  "doi": "10.1007/s40259-023-00621-6",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Acute Kidney Injury from Intravitreal Anti-vascular Endothelial Growth Factor Drugs: A Systematic Review and Meta-analysis of Randomized Controlled Trials",
+  "journal": "BioDrugs",
+  "pmid": "37676536",
+  "pmcid": ""
+ },
+ "93": {
+  "doi": "10.1136/bmj.p2136",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Future-case control crossover analysis for adjusting bias in case crossover studies",
+  "journal": "BMJ-British Medical Journal",
+  "pmid": "37758283",
+  "pmcid": ""
+ },
+ "94": {
+  "doi": "10.1136/bmj-2023-076045",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Association between recently raised anticholinergic burden and risk of acute cardiovascular events: nationwide case-case-time-control study",
+  "journal": "BMJ-British Medical Journal",
+  "pmid": 37758279,
+  "pmcid": "PMC10523277"
+ },
+ "95": {
+  "doi": "10.2147/ijgm.s418741",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Risk of Thrombosis Following the First Dose of ChAdOx1 nCoV-19 Vaccine in Patients Undergoing Maintenance Hemodialysis: A Self-Controlled Case Series Study",
+  "journal": "Int J Gen Med",
+  "pmid": 37692881,
+  "pmcid": "PMC10492549"
+ },
+ "96": {
+  "doi": "10.1111/joim.13681",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Cardiovascular risk in rheumatoid arthritis patients treated with targeted synthetic and biological disease-modifying antirheumatic drugs: A multi-centre cohort study",
+  "journal": "J Intern Med",
+  "pmid": "37282790",
+  "pmcid": ""
+ },
+ "97": {
+  "doi": "10.1002/jbmr.4821/v1/review2",
+  "why": "sim 0.96, lai=False, journal=True",
+  "title": "Global epidemiology of hip fractures: secular trends in incidence rate, post-fracture treatment, and all-cause mortality",
+  "journal": "J Bone Miner Res",
+  "pmid": "",
+  "pmcid": ""
+ },
+ "98": {
+  "doi": "10.1186/s12885-023-11037-4",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Risk of retinal vein occlusion in colorectal cancer patients receiving anti-vascular endothelial growth factors - a population-based cohort study",
+  "journal": "BMC Cancer",
+  "pmid": 37316803,
+  "pmcid": "PMC10265868"
+ },
+ "99": {
+  "doi": "10.1038/s41598-023-35308-z",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Long-term use of denosumab and its association with skeletal-related events and osteonecrosis of the jaw",
+  "journal": "Sci Rep",
+  "pmid": 37225727,
+  "pmcid": "PMC10209178"
+ },
+ "100": {
+  "doi": "10.1007/s40259-023-00589-3",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Impact of Introducing Infliximab Biosimilars on Total Infliximab Consumption and Originator Infliximab Prices in Eight Regions: An Interrupted Time-Series Analysis",
+  "journal": "BioDrugs",
+  "pmid": 36952213,
+  "pmcid": "PMC10195719"
+ },
+ "101": {
+  "doi": "",
+  "why": "title similarity 0.88 below 0.9",
+  "title": "Risk of Diabetic Retinopathy between Sodium-Glucose Cotransporter-2 Inhibitors and Glucagon-Like Peptide-1 Receptor Agonists",
+  "journal": "Diabetes & Metabolism Journal",
+  "pmid": "",
+  "pmcid": ""
+ },
+ "102": {
+  "doi": "10.1016/j.ajp.2023.103533",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Post-discharge use of antipsychotics in patients with hospital-acquired delirium and associated risk of mortality - A population-based nested case-control study",
+  "journal": "Asian Journal of Psychiatry",
+  "pmid": "36863305",
+  "pmcid": ""
+ },
+ "103": {
+  "doi": "10.1186/s13054-023-04401-0",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Comparison of clinical outcomes between aggressive and non-aggressive intravenous hydration for acute pancreatitis: a systematic review and meta-analysis",
+  "journal": "CRITICAL CARE",
+  "pmid": 36949459,
+  "pmcid": "PMC10035244"
+ },
+ "104": {
+  "doi": "10.1002/ijc.34348",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Long-term use and risk of major adverse cardiac events: Comparing enzalutamide and abiraterone in chemotherapy-naïve patients with metastatic castration-resistant prostate cancer",
+  "journal": "INTERNATIONAL JOURNAL OF CANCER",
+  "pmid": "36346116",
+  "pmcid": ""
+ },
+ "105": {
+  "doi": "10.1002/gps.5892",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Incidence, prescription patterns and risk factors of antipsychotic initiation in elderly stroke survivors",
+  "journal": "International Journal of Geriatric Psychiatry",
+  "pmid": "36802350",
+  "pmcid": ""
+ },
+ "106": {
+  "doi": "10.1093/ageing/afad014",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Trends of polypharmacy among older people in Asia, Australia and the United Kingdom: a multinational population-based stud",
+  "journal": "Age and Ageing",
+  "pmid": "36821644",
+  "pmcid": ""
+ },
+ "107": {
+  "doi": "10.2147/clep.s395922",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "A New Drug Safety Signal Detection and Triage System Integrating Sequence Symmetry Analysis and Tree-Based Scan Statistics with Longitudinal Data",
+  "journal": "Clinical Epidemiology",
+  "pmid": 36699647,
+  "pmcid": "PMC9868282"
+ },
+ "108": {
+  "doi": "10.1186/s12933-022-01688-1",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Risk of heart failure in elderly patients with atrial fibrillation and diabetes taking different oral anticoagulants: a nationwide cohort study",
+  "journal": "Cardiovascular Diabetology",
+  "pmid": 36609317,
+  "pmcid": "PMC9824984"
+ },
+ "109": {
+  "doi": "10.2147/clep.s391753",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Effectiveness of Prophylactic Coagulation Factor Replacement Therapy in Patients with Severe Hemophilia A in Taiwan - A Population-Based Study",
+  "journal": "Clinical Epidemiology",
+  "pmid": 36536898,
+  "pmcid": "PMC9759011"
+ },
+ "110": {
+  "doi": "10.1016/j.eclinm.2022.101678",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Comparative effectiveness of valproic acid in different serum concentrations for maintenance treatment of bipolar disorder: A retrospective cohort study using target trial emulation framework",
+  "journal": "EClinicalMedicine",
+  "pmid": 36193173,
+  "pmcid": "PMC9526172"
+ },
+ "111": {
+  "doi": "10.1097/apo.0000000000000571",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Diabetic Patients With Rosacea Increase the Risks of Diabetic Macular Edema, Dry Eye Disease, Glaucoma, and Cataract",
+  "journal": "Asia-Pacific Journal of Ophthalmology.Asia Pac J Ophthalmol (Phila)",
+  "pmid": "36417674",
+  "pmcid": ""
+ },
+ "112": {
+  "doi": "10.3389/fmed.2022.1021941",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Comparative anatomical outcomes of high-flow vs. low-flow phacoemulsification cataract surgery: A systematic review and meta-analysis",
+  "journal": "Frontiers in Medicine (Lausanne)",
+  "pmid": 36250089,
+  "pmcid": "PMC9554630"
+ },
+ "113": {
+  "doi": "10.1001/jamanetworkopen.2022.32584",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Comparison of Sodium-Glucose Cotransporter 2 Inhibitors vs Glucagonlike Peptide-1 Receptor Agonists and Incidence of Dry Eye Disease in Patients With Type 2 Diabetes in Taiwan",
+  "journal": "JAMA Netw Open",
+  "pmid": 36136333,
+  "pmcid": "PMC9500553"
+ },
+ "114": {
+  "doi": "10.1016/j.lanwpc.2022.100506",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Monoclonal antibodies and Fc-fusion protein biologic medicines: A multinational cross-sectional investigation of accessibility and affordability in Asia Pacific regions between 2010 and 2020",
+  "journal": "Lancet Regional Health-Western Pacific",
+  "pmid": 35789824,
+  "pmcid": "PMC9249810"
+ },
+ "115": {
+  "doi": "10.3389/fcvm.2022.929304",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Oral anticoagulant decreases stroke recurrence in patients with atrial fibrillation detected after stroke",
+  "journal": "Front Cardiovasc Med",
+  "pmid": 35935644,
+  "pmcid": "PMC9354040"
+ },
+ "116": {
+  "doi": "10.1186/s12916-022-02419-9",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Associations of thiazide use with skin cancers: a systematic review and meta-analysis",
+  "journal": "BMC Medicine",
+  "pmid": 35794547,
+  "pmcid": "PMC9260996"
+ },
+ "117": {
+  "doi": "10.1007/s00198-021-06291-w",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Effectiveness of denosumab for fracture prevention in real-world postmenopausal women with osteoporosis: a retrospective cohort study",
+  "journal": "OSTEOPOROSIS INTERNATIONAL",
+  "pmid": 35032187,
+  "pmcid": "PMC9007768"
+ },
+ "118": {
+  "doi": "10.1007/s40259-022-00528-8",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Comparative Treatment Persistence with Bone-Targeting Agents Among Asian Patients with Bone Metastases from Solid Tumors: A Multinational Retrospective Cohort Study",
+  "journal": "BioDrugs",
+  "pmid": "35412221",
+  "pmcid": ""
+ },
+ "119": {
+  "doi": "10.21203/rs.3.rs-1753308/v1",
+  "why": "sim 0.92, lai=False, journal=True",
+  "title": "Diabetes-Related Complications and Mortality in Patients With Atrial Fibrillation Receiving Different Oral Anticoagulants : A Nationwide Analysis",
+  "journal": "ANNALS OF INTERNAL MEDICINE",
+  "pmid": "36284789",
+  "pmcid": ""
+ },
+ "120": {
+  "doi": "10.3389/fneur.2022.765969",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Risk of Incident Epilepsy After a Middle Cerebral Artery Territory Infarction",
+  "journal": "Frontiers in Neurology",
+  "pmid": 35309553,
+  "pmcid": "PMC8930196"
+ },
+ "121": {
+  "doi": "10.1007/s40259-022-00516-y",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Effect Modification by Indication to the Risks of Major Thromboembolic Adverse Events in Patients Receiving Intravitreal Anti-Vascular Endothelial Growth Factor Treatment: A Population-Based Retrospective Cohort Study",
+  "journal": "BioDrugs",
+  "pmid": "35230656",
+  "pmcid": ""
+ },
+ "122": {
+  "doi": "10.1038/s41598-021-04014-z",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Three-step matching algorithm to enhance between-group comparability and minimize confounding in comparative effectiveness studies",
+  "journal": "Scientific Reports",
+  "pmid": 34997053,
+  "pmcid": "PMC8741962"
+ },
+ "123": {
+  "doi": "10.2147/clep.s335517",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Positive Predictive Value of ICD-10 Codes for Cerebral Venous Sinus Thrombosis in Taiwan's National Health Insurance Claims Database",
+  "journal": "Clinical Epidemiology",
+  "pmid": 35018122,
+  "pmcid": "PMC8740620"
+ },
+ "124": {
+  "doi": "10.1136/rmdopen-2021-001993",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Premature coronary artery disease in patients with immune-mediated inflammatory disease: a population-based study",
+  "journal": "RMD Open",
+  "pmid": 35064093,
+  "pmcid": "PMC8785203"
+ },
+ "125": {
+  "doi": "10.1016/j.diabet.2022.101318",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Association between sodium glucose co-transporter 2 inhibitors and incident glaucoma in patients with type 2 diabetes: A multi-institutional cohort study in Taiwan",
+  "journal": "Diabetes & Metabolism",
+  "pmid": "35017100",
+  "pmcid": ""
+ },
+ "126": {
+  "doi": "10.1007/s00787-020-01674-6",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Metabolic events associated with the use of antipsychotics in children, adolescents and young adults: a multinational sequence symmetry study",
+  "journal": "European Child and Adolescent Psychiatry",
+  "pmid": "33185773",
+  "pmcid": ""
+ },
+ "127": {
+  "doi": "10.1002/cpt.2415",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Risk of Heart Failure in Rheumatoid Arthritis Patients Treated with Tumor Necrosis Factor-? Inhibitors",
+  "journal": "Clinical Pharmacology & Therapeutics",
+  "pmid": "34496051",
+  "pmcid": ""
+ },
+ "128": {
+  "doi": "10.1186/s12933-021-01406-3",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Differences in outcomes of hospitalizations for heart failure after SGLT2 inhibitor treatment: effect modification by atherosclerotic cardiovascular disease",
+  "journal": "Cardiovascular Diabetology",
+  "pmid": 34688282,
+  "pmcid": "PMC8542324"
+ },
+ "129": {
+  "doi": "10.1017/s2045796021000494",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Cardiovascular and metabolic risk of antipsychotics in children and young adults: a multinational self-controlled case series study",
+  "journal": "Epidemiology and Psychiatric Sciences",
+  "pmid": 34751642,
+  "pmcid": "PMC8546502"
+ },
+ "130": {
+  "doi": "10.1038/s41598-021-99382-x",
+  "why": "sim 1.00, lai=True, journal=False",
+  "title": "Publisher Correction: Association between 9-month isoniazid prophylaxis of latent tuberculosis and severe hepatitis in patients treated with TNF inhibitors",
+  "journal": "Sci Rep",
+  "pmid": 34642380,
+  "pmcid": "PMC8511037"
+ },
+ "131": {
+  "doi": "10.1007/s11657-021-01020-6",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Real-world cost-effectiveness of denosumab for the treatment of postmenopausal osteoporosis in Taiwan",
+  "journal": "Archives of Osteoporosis",
+  "pmid": 34636982,
+  "pmcid": "PMC8510899"
+ },
+ "132": {
+  "doi": "10.1002/pds.5322",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Association between methylphenidate and risk of myocardial infarction: A multinational self-controlled case series study",
+  "journal": "Pharmacoepidemiology and Drug Safety",
+  "pmid": "34216049",
+  "pmcid": ""
+ },
+ "133": {
+  "doi": "10.1038/s41598-021-97444-8",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Association between 9-month isoniazid prophylaxis of latent tuberculosis and severe hepatitis in patients treated with TNF inhibitors",
+  "journal": "Scientific Reports",
+  "pmid": 34504225,
+  "pmcid": "PMC8429453"
+ },
+ "134": {
+  "doi": "10.1136/bmj.n1925",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Use of antipsychotic drugs and cholinesterase inhibitors and risk of falls and fractures: self-controlled case series",
+  "journal": "BMJ-British Medical Journal",
+  "pmid": 34503972,
+  "pmcid": "PMC8427404"
+ },
+ "135": {
+  "doi": "10.1007/s40259-021-00497-4",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Comparative Risk of Arterial Thromboembolic Events Between Aflibercept and Ranibizumab in Patients with Maculopathy: A Population-Based Retrospective Cohort Study",
+  "journal": "BioDrugs",
+  "pmid": "34495526",
+  "pmcid": ""
+ },
+ "136": {
+  "doi": "10.1111/dom.14445/v1/review1",
+  "why": "sim 0.96, lai=False, journal=True",
+  "title": "Risk of diabetic macular oedema with sodium-glucose cotransporter-2 inhibitors in type 2 diabetes patients: A multi-institutional cohort study in Taiwan",
+  "journal": "DIABETES OBESITY & METABOLISM",
+  "pmid": "",
+  "pmcid": ""
+ },
+ "137": {
+  "doi": "10.3390/cancers13153861",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Association between Androgen Deprivation Therapy and Risk of Dementia in Men with Prostate Cancer",
+  "journal": "Cancers(Basel)",
+  "pmid": 34359762,
+  "pmcid": "PMC8345520"
+ },
+ "138": {
+  "doi": "10.1136/bmjopen-2020-047258",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Global epidemiology of hip fractures: a study protocol using a common analytical platform among multiple countries",
+  "journal": "BMJ Open",
+  "pmid": 34321298,
+  "pmcid": "PMC8319985"
+ },
+ "139": {
+  "doi": "10.1016/j.jpsychires.2021.05.025",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Comparative safety of antipsychotic medications in elderly stroke survivors: A nationwide claim data and stroke registry linkage cohort study",
+  "journal": "Journal of Psychiatric Research",
+  "pmid": "34062292",
+  "pmcid": ""
+ },
+ "140": {
+  "doi": "10.1002/pds.5214",
+  "why": "sim 0.96, lai=True, journal=True",
+  "title": "Suitability of databases in the Asia-Pacific for collaborative monitoring of vaccine safety",
+  "journal": "Pharmacoepidemiology and Drug Safety",
+  "pmid": "33634545",
+  "pmcid": ""
+ },
+ "141": {
+  "doi": "10.1111/1346-8138.15737",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Psoriasis in the geriatric population: A retrospective study in Asians",
+  "journal": "Journal of Dermatology",
+  "pmid": "33458884",
+  "pmcid": ""
+ },
+ "142": {
+  "doi": "10.1002/pds.5208",
+  "why": "sim 0.97, lai=True, journal=True",
+  "title": "The Chang Gung Research Database: Multi-institutional real-world data source for traditional Chinese medicine in Taiwan",
+  "journal": "Pharmacoepidemiology and Drug Safety",
+  "pmid": "33611792",
+  "pmcid": ""
+ },
+ "143": {
+  "doi": "10.1007/s00787-020-01560-1",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Comparative cardiometabolic risk of antipsychotics in children, adolescents and young adults",
+  "journal": "European Child and Adolescent Psychiatry",
+  "pmid": "32472205",
+  "pmcid": ""
+ },
+ "144": {
+  "doi": "10.1111/hae.14250",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Trends in coagulation factor replacement therapy and medical costs in patients with haemophilia in Taiwan: A population-based, 15-year analysis",
+  "journal": "Haemophilia",
+  "pmid": "33550710",
+  "pmcid": ""
+ },
+ "145": {
+  "doi": "10.1097/pts.0000000000000795",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Management of Irrational Self-Purchase of Hydroxychloroquine During the COVID-19 Pandemic: Experiences From the Largest Healthcare System in Taiwan",
+  "journal": "Journal of Patient Safety",
+  "pmid": 33074933,
+  "pmcid": "PMC7787064"
+ },
+ "146": {
+  "doi": "10.1371/journal.pone.0244620",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Real-world efficacy of biological agents in moderate-to-severe plaque psoriasis: An analysis of 75 patients in Taiwan",
+  "journal": "PLoS One",
+  "pmid": 33373425,
+  "pmcid": "PMC7771674"
+ },
+ "147": {
+  "doi": "10.1136/bmjdrc-2020-001956",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "SGLT2 inhibitors in patients with type 2 diabetes with non-alcoholic fatty liver diseases: an umbrella review of systematic reviews",
+  "journal": "BMJ Open Diabetes Research & Care",
+  "pmid": 33268450,
+  "pmcid": "PMC7712399"
+ },
+ "148": {
+  "doi": "10.1016/j.jpsychires.2020.08.025",
+  "why": "sim 1.00, lai=False, journal=True",
+  "title": "Incidence, prevalence and prescription patterns of antipsychotic medications use in Asia and US: A cross-nation comparison with common data model",
+  "journal": "Journal of Psychiatric Research",
+  "pmid": "32947205",
+  "pmcid": ""
+ },
+ "149": {
+  "doi": "10.1016/j.drugalcdep.2020.108268",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Strategies to maintain persistence of opioid agonist therapy during the novel coronavirus pandemic in Taiwan",
+  "journal": "Drug and Alcohol Dependence",
+  "pmid": 32932161,
+  "pmcid": "PMC7467015"
+ },
+ "150": {
+  "doi": "10.1007/s40263-020-00742-4",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Application of Healthcare 'Big Data' in CNS Drug Research: The Example of the Neurological and mental health Global Epidemiology Network (NeuroGEN)",
+  "journal": "CNS Drugs",
+  "pmid": 32572794,
+  "pmcid": "PMC7306570"
+ },
+ "151": {
+  "doi": "10.1186/s13054-020-03134-8",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Mortality rate of acute kidney injury in SARS, MERS, and COVID-19 infection: a systematic review and meta-analysis",
+  "journal": "Critical Care",
+  "pmid": 32677972,
+  "pmcid": "PMC7364133"
+ },
+ "152": {
+  "doi": "10.1371/journal.pone.0231482",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Workload of pharmacists and the performance of pharmacy services",
+  "journal": "PLoS One",
+  "pmid": 32315319,
+  "pmcid": "PMC7173874"
+ },
+ "153": {
+  "doi": "10.1097/yco.0000000000000579",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Using clinical registries, administrative data and electronic medical records to improve medication safety and effectiveness in dementia",
+  "journal": "Current Opinion in Psychiatry",
+  "pmid": "31972590",
+  "pmcid": ""
+ },
+ "154": {
+  "doi": "10.1007/s43032-019-00088-3",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Atosiban and Pregnancy Outcomes Following In Vitro Fertilization Treatment for Infertile Women Requiring One, Two, or More Embryo Transfer Cycles: A Longitudinal Cohort Study",
+  "journal": "Reproductive Sciences",
+  "pmid": "32046434",
+  "pmcid": ""
+ },
+ "155": {
+  "doi": "10.1186/s12933-020-0990-2",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Favorable Pleiotropic Effects of Sodium Glucose Cotransporter 2 Inhibitors: Head-to-Head Comparisons with Dipeptidyl Peptidase-4 Inhibitors in Type 2 Diabetes Patients",
+  "journal": "Cardiovascular Diabetology",
+  "pmid": 32050968,
+  "pmcid": "PMC7014757"
+ },
+ "156": {
+  "doi": "10.1111/nyas.14216",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Interactions between psychiatric and physical disorders and their effects on the risks of suicide: a nested case-control study",
+  "journal": "Annals of the New York Academy of Sciences",
+  "pmid": "31495960",
+  "pmcid": ""
+ },
+ "157": {
+  "doi": "10.1111/dom.13875",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Effects of Sodium-Glucose co-transporter-2 Inhibitors on Serum Alanine Aminotransferase Levels in People With Type 2 Diabetes: A Multi-Institutional Cohort Study",
+  "journal": "Diabetes Obesity & Metabolism",
+  "pmid": "31486260",
+  "pmcid": ""
+ },
+ "158": {
+  "doi": "10.1136/bmjdrc-2019-000742",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Sodium Glucose Co-transporter 2 Inhibitors and Cardiovascular Event Protections: How applicable are clinical trials and observational studies to real-world patients",
+  "journal": "BMJ Open Diabetes Research & Care",
+  "pmid": 32043472,
+  "pmcid": "PMC6954814"
+ },
+ "159": {
+  "doi": "10.1038/s41416-019-0613-4",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Use of hydrochlorothiazide and risk of skin cancer: A nationwide Taiwanese case-control study",
+  "journal": "British Journal of Cancer",
+  "pmid": 31673105,
+  "pmcid": "PMC6889460"
+ },
+ "160": {
+  "doi": "10.1093/rheumatology/kez076",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Increased risk of coronary heart disease among patients with idiopathic inflammatory myositis: a nationwide population study in Taiwan",
+  "journal": "Rheumatology",
+  "pmid": "30903193",
+  "pmcid": ""
+ },
+ "161": {
+  "doi": "10.1186/s12933-019-0919-9",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Comparative risk evaluation for cardiovascular events associated with dapagliflozin vs. empagliflozin in real-world type 2 diabetes patients: a multi-institutional cohort study",
+  "journal": "Cardiovascular Diabetology",
+  "pmid": 31551068,
+  "pmcid": "PMC6760106"
+ },
+ "162": {
+  "doi": "10.1111/apt.15303",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Letter: contraindicated drug-drug interactions before and after initiation of direct-acting anti-viral agents in chronic hepatitis C patients in Taiwan",
+  "journal": "Alimentary Pharmacology & Therapeutics",
+  "pmid": "31184385",
+  "pmcid": ""
+ },
+ "163": {
+  "doi": "",
+  "why": "title similarity 0.89 below 0.9",
+  "title": "Taiwan's National Health Insurance Research Database: past and future",
+  "journal": "Clinical Epidemiology",
+  "pmid": "",
+  "pmcid": ""
+ },
+ "164": {
+  "doi": "10.1002/pds.4713",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "The Chang Gung Research Database - a Multi-Institutional Electronic Medical Records Database for Real-World Epidemiological Studies in Taiwan",
+  "journal": "Pharmacoepidemiology and Drug Safety",
+  "pmid": "30648314",
+  "pmcid": ""
+ },
+ "165": {
+  "doi": "10.1136/bmj.l1204",
+  "why": "sim 0.97, lai=True, journal=True",
+  "title": "Incidence of type 2 diabetes mellitus in men receiving steroid 5 alpha-reductase inhibitors: population based cohort study",
+  "journal": "BMJ-British Medical Journal",
+  "pmid": 30971393,
+  "pmcid": "PMC6456811"
+ },
+ "166": {
+  "doi": "10.1371/journal.pone.0208796",
+  "why": "sim 1.00, lai=False, journal=True",
+  "title": "Penetration of new antidiabetic medications in East Asian countries and the United States: A cross-national comparative study",
+  "journal": "PLoS One",
+  "pmid": 30540837,
+  "pmcid": "PMC6291148"
+ },
+ "167": {
+  "doi": "10.1002/pds.4663",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Comparative safety of NSAIDs for gastrointestinal events in Asia-Pacific populations: A multi-database, international cohort study",
+  "journal": "Pharmacoepidemiology and Drug Safety",
+  "pmid": "30232832",
+  "pmcid": ""
+ },
+ "168": {
+  "doi": "",
+  "why": "title similarity 0.68 below 0.9",
+  "title": "Trends in attention-deficit hyperactivity disorder medication use: a retrospective observational study using population-based databases",
+  "journal": "Lancet Psychiatry",
+  "pmid": "",
+  "pmcid": ""
+ },
+ "169": {
+  "doi": "10.1371/journal.pone.0204206",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Disease and economic burden for rare diseases in Taiwan: A longitudinal study using Taiwan's National Health Insurance Research Database",
+  "journal": "PLoS One",
+  "pmid": 30240449,
+  "pmcid": "PMC6150502"
+ },
+ "170": {
+  "doi": "10.1097/pts.0000000000000526",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Therapeutic Duplication of Long-Acting Injectable Drugs",
+  "journal": "Journal of Patient Safety",
+  "pmid": "30124578",
+  "pmcid": ""
+ },
+ "171": {
+  "doi": "10.1097/pts.0000000000000506",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Look-Alike Medication Packages and Patient Safety",
+  "journal": "Journal of Patient Safety",
+  "pmid": "29894438",
+  "pmcid": ""
+ },
+ "172": {
+  "doi": "10.2147/clep.s149961",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Applying a common data model to Asian databases for multinational pharmacoepidemiologic studies: opportunities and challenges",
+  "journal": "Clinical Epidemiology",
+  "pmid": 30100761,
+  "pmcid": "PMC6067778"
+ },
+ "173": {
+  "doi": "",
+  "why": "title similarity 0.78 below 0.9",
+  "title": "Fractures and the Increased Risk of Suicide: A Population-Based Case-Control Study",
+  "journal": "Bone and Joint Journal",
+  "pmid": "",
+  "pmcid": ""
+ },
+ "174": {
+  "doi": "10.5114/aoms.2016.58844",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Methotrexate-induced pancytopenia in a patient with ectopic pregnancy",
+  "journal": "Archives of Medical Science",
+  "pmid": 29593825,
+  "pmcid": "PMC5868656"
+ },
+ "175": {
+  "doi": "10.1002/pds.4250",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Previously undiagnosed risk factors and medication nonadherence are prevalent in young adults with first-ever stroke",
+  "journal": "Pharmacoepidemiology and Drug Safety",
+  "pmid": "28691203",
+  "pmcid": ""
+ },
+ "176": {
+  "doi": "10.1007/s10654-017-0281-8",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Sequence symmetry analysis in pharmacovigilance and pharmacoepidemiologic studies",
+  "journal": "European Journal of Epidemiology",
+  "pmid": "28698923",
+  "pmcid": ""
+ },
+ "177": {
+  "doi": "10.1136/openhrt-2016-000417",
+  "why": "sim 1.00, lai=False, journal=True",
+  "title": "Potential contribution of lifestyle and socioeconomic factors to healthy user bias in antihypertensives and lipid-lowering drugs",
+  "journal": "Open Heart",
+  "pmid": 28761670,
+  "pmcid": "PMC5515136"
+ },
+ "178": {
+  "doi": "10.1080/14740338.2016.1238071",
+  "why": "sim 0.98, lai=True, journal=True",
+  "title": "Proton pump inhibitors and risk of Clostridium difficile infection: a multi-country study using sequence symmetry analysis",
+  "journal": "Expert Opinion On Drug Safety",
+  "pmid": "27645304",
+  "pmcid": ""
+ },
+ "179": {
+  "doi": "10.1002/sim.7019",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Use of the landmark method to address immortal person-time bias in comparative effectiveness research: a simulation study",
+  "journal": "Statistics in Medicine",
+  "pmid": "27350312",
+  "pmcid": ""
+ },
+ "180": {
+  "doi": "10.1111/ggi.12683",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Quetiapine-induced absence seizures in a dementia patient",
+  "journal": "Geriatrics & Gerontology International",
+  "pmid": "27758061",
+  "pmcid": ""
+ },
+ "181": {
+  "doi": "",
+  "why": "title similarity 0.76 below 0.9",
+  "title": "Comparative persistence of antiepileptic drugs in patients with epilepsy: A STROBE-compliant retrospective cohort study",
+  "journal": "Medicine (Baltimore)",
+  "pmid": "",
+  "pmcid": ""
+ },
+ "182": {
+  "doi": "10.1002/pds.3944",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "A comparison of stroke severity proxy measures for claims data research: a population-based cohort study",
+  "journal": "Pharmacoepidemiology and drug safety",
+  "pmid": "26696591",
+  "pmcid": ""
+ },
+ "183": {
+  "doi": "10.1002/pds.3903",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Comparative risk of oral ulcerations among antipsychotics users - population-based retrospective cohort study",
+  "journal": "Pharmacoepidemiology and drug safety",
+  "pmid": "26549190",
+  "pmcid": ""
+ },
+ "184": {
+  "doi": "10.1007/s11096-015-0210-4",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Pharmaceutical care of elderly patients with poorly controlled type 2 diabetes mellitus: a randomized controlled trial",
+  "journal": "International Journal of Clinical Pharmacy",
+  "pmid": "26499503",
+  "pmcid": ""
+ },
+ "185": {
+  "doi": "10.1111/jgs.13916",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Response to Iraqi and Hughes",
+  "journal": "JOURNAL OF THE AMERICAN GERIATRICS SOCIETY",
+  "pmid": 26782900,
+  "pmcid": "PMC4758509"
+ },
+ "186": {
+  "doi": "10.1007/s40471-015-0059-z",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "International Multi-database Pharmacoepidemiology: Potentials and Pitfalls",
+  "journal": "Current Epidemiology Reports",
+  "pmid": "",
+  "pmcid": ""
+ },
+ "187": {
+  "doi": "",
+  "why": "title similarity 0.48 below 0.9",
+  "title": "Brief Report: Databases in the Asia-Pacific Region: The Potential for a Distributed Network Approach",
+  "journal": "Epidemiology",
+  "pmid": "",
+  "pmcid": ""
+ },
+ "188": {
+  "doi": "10.1007/s40264-015-0318-4",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Variation in association between thiazolidinediones and heart failure across ethnic groups: Retrospective analysis of large healthcare claims databases in six countries",
+  "journal": "Drug Safety",
+  "pmid": 26216600,
+  "pmcid": "PMC4561996"
+ },
+ "189": {
+  "doi": "10.1002/pds.3780",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Prescription sequence symmetry analysis: assessing risk, temporality, and consistency for adverse drug reactions across datasets in five countries",
+  "journal": "Pharmacoepidemiology and Drug Safety",
+  "pmid": 25907076,
+  "pmcid": "PMC4690514"
+ },
+ "190": {
+  "doi": "10.1007/s10549-015-3455-7",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Comparative adherence to oral hormonal agents in older women with breast cancer",
+  "journal": "Breast Cancer Research and Treatment",
+  "pmid": "26070268",
+  "pmcid": ""
+ },
+ "191": {
+  "doi": "10.1111/jgs.13380",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Risk of pneumonia in new users of cholinesterase inhibitors for dementia",
+  "journal": "JOURNAL OF THE AMERICAN GERIATRICS SOCIETY",
+  "pmid": 25912671,
+  "pmcid": "PMC5569896"
+ },
+ "192": {
+  "doi": "10.1016/j.jstrokecerebrovasdis.2014.11.006",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Does Renal Dysfunction Modify the Effect of Intravenous Thrombolysis for Acute Ischemic Stroke within 4.5 Hours of Onset? A Multicenter Observational Study",
+  "journal": "Journal of Stroke and Cerebrovascular Diseases",
+  "pmid": "25577428",
+  "pmcid": ""
+ },
+ "193": {
+  "doi": "10.1136/eb-2014-101801",
+  "why": "sim 0.98, lai=True, journal=True",
+  "title": "No better solution for antipsychotic treatment with regard to the long-term safety and effectiveness",
+  "journal": "Evidence-Based Mental Health",
+  "pmid": 25239248,
+  "pmcid": "PMC11235031"
+ },
+ "194": {
+  "doi": "10.1111/ijs.12380",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Identifying renal dysfunction in stroke patients using diagnostic codes in the Taiwan National Health Insurance Research Database",
+  "journal": "International Journal of Stroke",
+  "pmid": "25491551",
+  "pmcid": ""
+ },
+ "195": {
+  "doi": "10.1016/j.jfma.2013.11.012",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Efforts to Reduce the Door-to-Needle Time of Thrombolysis in Acute Ischemic Stroke: Video-Assisted Therapeutic Risk Communication",
+  "journal": "Journal of the Formosan Medical Association",
+  "pmid": "24412584",
+  "pmcid": ""
+ },
+ "196": {
+  "doi": "10.1016/s1474-4422(14)70199-1",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Chronic kidney disease and stroke",
+  "journal": "LANCET NEUROLOGY",
+  "pmid": "25316010",
+  "pmcid": ""
+ },
+ "197": {
+  "doi": "10.1007/s11255-013-0625-6",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Complication rate of Neurogenic Lower Urinary Tract Dysfunction after Spinal Cord Injury in Taiwan",
+  "journal": "International Urology and Nephrology",
+  "pmid": "24346963",
+  "pmcid": ""
+ },
+ "198": {
+  "doi": "10.1371/journal.pone.0089795",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Detecting Potential Adverse Reactions of Sulpiride in Schizophrenic Patients by Prescription Sequence Symmetry Analysis",
+  "journal": "PLoS One",
+  "pmid": 24587038,
+  "pmcid": "PMC3937342"
+ },
+ "199": {
+  "doi": "",
+  "why": "title similarity 0.87 below 0.9",
+  "title": "Is renal dysfunction associated with adverse stroke outcome after thrombolytic therapy? CEREBROVASCULAR DISEASES",
+  "journal": "",
+  "pmid": "",
+  "pmcid": ""
+ },
+ "200": {
+  "doi": "10.1002/pds.3498",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Use of antiepileptic drugs and risk of hypothyroidism",
+  "journal": "Pharmacoepidemiology and drug safety",
+  "pmid": "23946049",
+  "pmcid": ""
+ },
+ "201": {
+  "doi": "10.1002/pds.3440",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Multi-country rapid adverse drug event assessment: the Asian Pharmacoepidemiology Network (AsPEN) antipsychotic and acute hyperglycaemia study",
+  "journal": "Pharmacoepidemiology and Drug Safety",
+  "pmid": "23696036",
+  "pmcid": ""
+ },
+ "202": {
+  "doi": "10.1002/pds.3439",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "The Asian Pharmacoepidemiology Network (AsPEN): promoting multi-national collaboration for pharmacoepidemiologic research in Asia",
+  "journal": "Pharmacoepidemiology and Drug Safety",
+  "pmid": "23653370",
+  "pmcid": ""
+ },
+ "203": {
+  "doi": "10.1093/schbul/sbs002",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Effectiveness of Sulpiride in Adult Patients with Schizophrenia",
+  "journal": "Schizophrenia Bulletin",
+  "pmid": 22315480,
+  "pmcid": "PMC3627763"
+ },
+ "204": {
+  "doi": "10.1111/j.1528-1167.2012.03693.x",
+  "why": "sim 1.00, lai=True, journal=True",
+  "title": "Comparative stroke risk of antiepileptic drugs in patients with epilepsy",
+  "journal": "Epilepsia",
+  "pmid": "23030457",
+  "pmcid": ""
+ }
+}
