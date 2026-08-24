@@ -252,7 +252,6 @@ PROFILE = {
     ],
     "awards": [
         ("2025", "The 21st Tien Te Lee Biomedical Award"),
-        ("2025", "ISPE Spotlight Poster Award"),
         ("2024", "National Science and Technology Council Outstanding Research Award"),
         ("2024", "Cheng Hsing Outstanding Paper Award"),
         ("2024", "National Cheng Kung University Medical College Distinguished Teacher Award"),
@@ -273,6 +272,7 @@ PROFILE = {
     "trainee_awards": [
         ("2026", "42nd ISPE Stanley A. Edlavitch 3rd Place Award", "Daniel Hsiang-Te Tsai"),
         ("2026", "NCKU–UOsaka Joint Research Day Poster Competition, Outstanding Poster Award", "Kevin Yi-Chen Liao"),
+        ("2025", "ISPE Spotlight Poster Award", "Daniel Hsiang-Te Tsai"),
         ("2025", "Foundation for the Advancement of Outstanding Scholarship — Scholarship for Postdoctoral Researchers Conducting Overseas Research on Sustainable Development", "Miyuki Hsing-Chun Hsieh"),
         ("2025", "National Cheng Kung University Research Day Oral Competition, 1st Prize", "Daniel Hsiang-Te Tsai"),
         ("2025", "National Cheng Kung University Research Day Oral Competition, 2nd Prize", "Chris Tzu-Ting Su"),
