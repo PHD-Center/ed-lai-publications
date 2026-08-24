@@ -22,7 +22,7 @@
   "pmid": "42574730",
   "pmcid": "",
   "journalTitle": "Annals of Internal Medicine",
-  "jcr": "",
+  "jcr": "ANN INTERN MED",
   "corresponding": true
  },
  {
@@ -35,7 +35,7 @@
   "pmid": 42566699,
   "pmcid": "PMC13450687",
   "journalTitle": "Age and Ageing",
-  "jcr": "",
+  "jcr": "AGE AGEING",
   "corresponding": false
  },
  {
@@ -48,7 +48,7 @@
   "pmid": 41872026,
   "pmcid": "PMC13357941",
   "journalTitle": "Addiction",
-  "jcr": "",
+  "jcr": "ADDICTION",
   "corresponding": false
  },
  {
@@ -61,7 +61,7 @@
   "pmid": "41665869",
   "pmcid": "",
   "journalTitle": "Nephrology Dialysis Transplantation",
-  "jcr": "",
+  "jcr": "NEPHROL DIAL TRANSPL",
   "corresponding": false
  },
  {
@@ -87,7 +87,7 @@
   "pmid": "42360669",
   "pmcid": "",
   "journalTitle": "Drug Safety",
-  "jcr": "",
+  "jcr": "DRUG SAFETY",
   "corresponding": false
  },
  {
@@ -113,7 +113,7 @@
   "pmid": "42323503",
   "pmcid": "",
   "journalTitle": "Drug Safety",
-  "jcr": "",
+  "jcr": "DRUG SAFETY",
   "corresponding": false
  },
  {
@@ -126,7 +126,7 @@
   "pmid": "42167389",
   "pmcid": "",
   "journalTitle": "Environmental Toxicology and Pharmacology",
-  "jcr": "",
+  "jcr": "ENVIRON TOXICOL PHAR",
   "corresponding": false
  },
  {
@@ -138,8 +138,8 @@
   "doi": "10.1002/art.70022",
   "pmid": "41423344",
   "pmcid": "",
-  "journalTitle": "Arthritis &amp; Rheumatology",
-  "jcr": "",
+  "journalTitle": "Arthritis & Rheumatology",
+  "jcr": "ARTHRITIS RHEUMATOL",
   "corresponding": false
  },
  {
@@ -151,8 +151,8 @@
   "doi": "10.1002/cpt.70027",
   "pmid": 40820495,
   "pmcid": "PMC13083378",
-  "journalTitle": "Clinical Pharmacology &amp; Therapeutics",
-  "jcr": "",
+  "journalTitle": "Clinical Pharmacology & Therapeutics",
+  "jcr": "CLIN PHARMACOL THER",
   "corresponding": false
  },
  {
@@ -230,7 +230,7 @@
   "pmid": 41637680,
   "pmcid": "PMC12893460",
   "journalTitle": "Neurology",
-  "jcr": "",
+  "jcr": "NEUROLOGY",
   "corresponding": false
  },
  {
@@ -243,7 +243,7 @@
   "pmid": 41863374,
   "pmcid": "PMC13005112",
   "journalTitle": "Schizophrenia Bulletin",
-  "jcr": "",
+  "jcr": "SCHIZOPHRENIA BULL",
   "corresponding": false
  },
  {
@@ -269,7 +269,7 @@
   "pmid": 41772820,
   "pmcid": "PMC12964077",
   "journalTitle": "Epidemiology and Psychiatric Sciences",
-  "jcr": "",
+  "jcr": "EPIDEMIOL PSYCH SCI",
   "corresponding": false
  },
  {
@@ -321,7 +321,7 @@
   "pmid": 41353478,
   "pmcid": "PMC13083457",
   "journalTitle": "Osteoporosis International",
-  "jcr": "",
+  "jcr": "OSTEOPOROSIS INT",
   "corresponding": false
  },
  {
@@ -347,7 +347,7 @@
   "pmid": 41428288,
   "pmcid": "PMC12723596",
   "journalTitle": "JAMA Internal Medicine",
-  "jcr": "",
+  "jcr": "JAMA INTERN MED",
   "corresponding": true
  },
  {
@@ -360,7 +360,7 @@
   "pmid": 41230727,
   "pmcid": "PMC12866368",
   "journalTitle": "Psychiatry and Clinical Neurosciences",
-  "jcr": "",
+  "jcr": "PSYCHIAT CLIN NEUROS",
   "corresponding": false
  },
  {
@@ -373,7 +373,7 @@
   "pmid": "41617148",
   "pmcid": "",
   "journalTitle": "Thrombosis and Haemostasis",
-  "jcr": "",
+  "jcr": "THROMB HAEMOSTASIS",
   "corresponding": false
  },
  {
@@ -412,7 +412,7 @@
   "pmid": "40996095",
   "pmcid": "",
   "journalTitle": "European Heart Journal",
-  "jcr": "",
+  "jcr": "EUR HEART J",
   "corresponding": true
  },
  {
@@ -529,7 +529,7 @@
   "pmid": "40719449",
   "pmcid": "",
   "journalTitle": "JDDG: Journal der Deutschen Dermatologischen Gesellschaft",
-  "jcr": "",
+  "jcr": "J DTSCH DERMATOL GES",
   "corresponding": false
  },
  {
@@ -542,7 +542,7 @@
   "pmid": 41035140,
   "pmcid": "PMC12869141",
   "journalTitle": "Epidemiology and Health",
-  "jcr": "",
+  "jcr": "EPIDEMIOL HEALTH",
   "corresponding": false
  },
  {
@@ -568,7 +568,7 @@
   "pmid": 40738626,
   "pmcid": "PMC12315028",
   "journalTitle": "BMJ Open",
-  "jcr": "",
+  "jcr": "BMJ OPEN",
   "corresponding": false
  },
  {
@@ -594,7 +594,7 @@
   "pmid": "40478380",
   "pmcid": "",
   "journalTitle": "Diabetes/Metabolism Research and Reviews",
-  "jcr": "",
+  "jcr": "DIABETES-METAB RES",
   "corresponding": false
  },
  {
@@ -620,7 +620,7 @@
   "pmid": "40112174",
   "pmcid": "",
   "journalTitle": "British Journal of Dermatology",
-  "jcr": "",
+  "jcr": "BRIT J DERMATOL",
   "corresponding": true
  },
  {
@@ -633,7 +633,7 @@
   "pmid": "40388075",
   "pmcid": "",
   "journalTitle": "Clinical Drug Investigation",
-  "jcr": "",
+  "jcr": "CLIN DRUG INVEST",
   "corresponding": false
  },
  {
@@ -646,7 +646,7 @@
   "pmid": 40521288,
   "pmcid": "PMC12166360",
   "journalTitle": "Clinical Kidney Journal",
-  "jcr": "",
+  "jcr": "CLIN KIDNEY J",
   "corresponding": false
  },
  {
@@ -659,7 +659,7 @@
   "pmid": 40468725,
   "pmcid": "PMC12425867",
   "journalTitle": "Epidemiology and Health",
-  "jcr": "",
+  "jcr": "EPIDEMIOL HEALTH",
   "corresponding": false
  },
  {
@@ -685,7 +685,7 @@
   "pmid": "40147840",
   "pmcid": "",
   "journalTitle": "British Journal of Ophthalmology",
-  "jcr": "",
+  "jcr": "BRIT J OPHTHALMOL",
   "corresponding": true
  },
  {
@@ -698,7 +698,7 @@
   "pmid": 40356689,
   "pmcid": "PMC12067648",
   "journalTitle": "Journal of Hepatocellular Carcinoma",
-  "jcr": "",
+  "jcr": "J HEPATOCELL CARCINO",
   "corresponding": false
  },
  {
@@ -737,7 +737,7 @@
   "pmid": 40276143,
   "pmcid": "PMC12018050",
   "journalTitle": "eClinicalMedicine",
-  "jcr": "",
+  "jcr": "ECLINICALMEDICINE",
   "corresponding": true
  },
  {
@@ -762,8 +762,8 @@
   "doi": "10.1002/cpt.3563",
   "pmid": 39807817,
   "pmcid": "PMC11924150",
-  "journalTitle": "Clinical Pharmacology &amp; Therapeutics",
-  "jcr": "",
+  "journalTitle": "Clinical Pharmacology & Therapeutics",
+  "jcr": "CLIN PHARMACOL THER",
   "corresponding": false
  },
  {
@@ -776,7 +776,7 @@
   "pmid": 40138887,
   "pmcid": "PMC11986249",
   "journalTitle": "eBioMedicine",
-  "jcr": "",
+  "jcr": "EBIOMEDICINE",
   "corresponding": true
  },
  {
@@ -789,7 +789,7 @@
   "pmid": 39777487,
   "pmcid": "PMC11882658",
   "journalTitle": "Osteoporosis International",
-  "jcr": "",
+  "jcr": "OSTEOPOROSIS INT",
   "corresponding": true
  },
  {
@@ -841,7 +841,7 @@
   "pmid": "39097255",
   "pmcid": "",
   "journalTitle": "American Journal of Ophthalmology",
-  "jcr": "",
+  "jcr": "AM J OPHTHALMOL",
   "corresponding": true
  },
  {
@@ -867,7 +867,7 @@
   "pmid": 39557452,
   "pmcid": "PMC11574478",
   "journalTitle": "BMJ Mental Health",
-  "jcr": "",
+  "jcr": "BMJ MENTAL HEALTH",
   "corresponding": false
  },
  {
@@ -880,7 +880,7 @@
   "pmid": "39444110",
   "pmcid": "",
   "journalTitle": "Pharmacoepidemiology and Drug Safety",
-  "jcr": "",
+  "jcr": "PHARMACOEPIDEM DR S",
   "corresponding": true
  },
  {
@@ -919,7 +919,7 @@
   "pmid": 39334275,
   "pmcid": "PMC11429828",
   "journalTitle": "BMC Medical Education",
-  "jcr": "",
+  "jcr": "BMC MED EDUC",
   "corresponding": true
  },
  {
@@ -945,7 +945,7 @@
   "pmid": "39046116",
   "pmcid": "",
   "journalTitle": "Age and Ageing",
-  "jcr": "",
+  "jcr": "AGE AGEING",
   "corresponding": true
  },
  {
@@ -957,8 +957,8 @@
   "doi": "10.1016/j.diabet.2024.101545",
   "pmid": "38777141",
   "pmcid": "",
-  "journalTitle": "Diabetes &amp; Metabolism",
-  "jcr": "",
+  "journalTitle": "Diabetes & Metabolism",
+  "jcr": "DIABETES METAB",
   "corresponding": false
  },
  {
@@ -971,7 +971,7 @@
   "pmid": 38589601,
   "pmcid": "PMC11108779",
   "journalTitle": "Nature Medicine",
-  "jcr": "",
+  "jcr": "NAT MED",
   "corresponding": true
  },
  {
@@ -984,7 +984,7 @@
   "pmid": "38351851",
   "pmcid": "",
   "journalTitle": "Medical Education",
-  "jcr": "",
+  "jcr": "MED EDUC",
   "corresponding": true
  },
  {
@@ -996,8 +996,8 @@
   "doi": "10.1016/j.diabet.2024.101522",
   "pmid": "38341131",
   "pmcid": "",
-  "journalTitle": "Diabetes &amp; Metabolism",
-  "jcr": "",
+  "journalTitle": "Diabetes & Metabolism",
+  "jcr": "DIABETES METAB",
   "corresponding": false
  },
  {
@@ -1010,7 +1010,7 @@
   "pmid": 38417676,
   "pmcid": "PMC10955639",
   "journalTitle": "Biomedical Journal",
-  "jcr": "",
+  "jcr": "BIOMED J",
   "corresponding": true
  },
  {
@@ -1023,7 +1023,7 @@
   "pmid": 38156911,
   "pmcid": "PMC10930378",
   "journalTitle": "Critical Care Medicine",
-  "jcr": "",
+  "jcr": "CRIT CARE MED",
   "corresponding": false
  },
  {
@@ -1049,7 +1049,7 @@
   "pmid": "37992772",
   "pmcid": "",
   "journalTitle": "Journal of Affective Disorders",
-  "jcr": "",
+  "jcr": "J AFFECT DISORDERS",
   "corresponding": false
  },
  {
@@ -1062,7 +1062,7 @@
   "pmid": 38404587,
   "pmcid": "PMC10884215",
   "journalTitle": "Frontiers in Immunology",
-  "jcr": "",
+  "jcr": "FRONT IMMUNOL",
   "corresponding": false
  },
  {
@@ -1088,7 +1088,7 @@
   "pmid": "38598767",
   "pmcid": "",
   "journalTitle": "Diabetes/Metabolism Research and Reviews",
-  "jcr": "",
+  "jcr": "DIABETES-METAB RES",
   "corresponding": false
  },
  {
@@ -1101,7 +1101,7 @@
   "pmid": 37196877,
   "pmcid": "PMC10826172",
   "journalTitle": "Biomedical Journal",
-  "jcr": "",
+  "jcr": "BIOMED J",
   "corresponding": false
  },
  {
@@ -1113,8 +1113,8 @@
   "doi": "10.1136/bmjspcare-2021-003062",
   "pmid": "35177433",
   "pmcid": "",
-  "journalTitle": "BMJ Supportive &amp; Palliative Care",
-  "jcr": "",
+  "journalTitle": "BMJ Supportive & Palliative Care",
+  "jcr": "BMJ SUPPORT PALLIAT",
   "corresponding": true
  },
  {
@@ -1127,7 +1127,7 @@
   "pmid": 38213491,
   "pmcid": "PMC10783262",
   "journalTitle": "Clinical Kidney Journal",
-  "jcr": "",
+  "jcr": "CLIN KIDNEY J",
   "corresponding": false
  },
  {
@@ -1140,7 +1140,7 @@
   "pmid": 37983035,
   "pmcid": "PMC10660269",
   "journalTitle": "JAMA Internal Medicine",
-  "jcr": "",
+  "jcr": "JAMA INTERN MED",
   "corresponding": false
  },
  {
@@ -1166,7 +1166,7 @@
   "pmid": 38045802,
   "pmcid": "PMC10690540",
   "journalTitle": "eClinicalMedicine",
-  "jcr": "",
+  "jcr": "ECLINICALMEDICINE",
   "corresponding": false
  },
  {
@@ -1179,7 +1179,7 @@
   "pmid": 36581249,
   "pmcid": "PMC10749883",
   "journalTitle": "Biomedical Journal",
-  "jcr": "",
+  "jcr": "BIOMED J",
   "corresponding": true
  },
  {
@@ -1192,7 +1192,7 @@
   "pmid": "37676536",
   "pmcid": "",
   "journalTitle": "BioDrugs",
-  "jcr": "",
+  "jcr": "BIODRUGS",
   "corresponding": false
  },
  {
@@ -1231,7 +1231,7 @@
   "pmid": 37692881,
   "pmcid": "PMC10492549",
   "journalTitle": "International Journal of General Medicine",
-  "jcr": "",
+  "jcr": "INT J GEN MED",
   "corresponding": false
  },
  {
@@ -1244,7 +1244,7 @@
   "pmid": "37282790",
   "pmcid": "",
   "journalTitle": "Journal of Internal Medicine",
-  "jcr": "",
+  "jcr": "J INTERN MED",
   "corresponding": false
  },
  {
@@ -1270,7 +1270,7 @@
   "pmid": 37316803,
   "pmcid": "PMC10265868",
   "journalTitle": "BMC Cancer",
-  "jcr": "",
+  "jcr": "BMC CANCER",
   "corresponding": false
  },
  {
@@ -1283,7 +1283,7 @@
   "pmid": 37225727,
   "pmcid": "PMC10209178",
   "journalTitle": "Scientific Reports",
-  "jcr": "",
+  "jcr": "SCI REP-UK",
   "corresponding": false
  },
  {
@@ -1296,7 +1296,7 @@
   "pmid": 36952213,
   "pmcid": "PMC10195719",
   "journalTitle": "BioDrugs",
-  "jcr": "",
+  "jcr": "BIODRUGS",
   "corresponding": false
  },
  {
@@ -1335,7 +1335,7 @@
   "pmid": 36949459,
   "pmcid": "PMC10035244",
   "journalTitle": "Critical Care",
-  "jcr": "",
+  "jcr": "CRIT CARE",
   "corresponding": false
  },
  {
@@ -1348,7 +1348,7 @@
   "pmid": "36346116",
   "pmcid": "",
   "journalTitle": "International Journal of Cancer",
-  "jcr": "",
+  "jcr": "INT J CANCER",
   "corresponding": false
  },
  {
@@ -1361,7 +1361,7 @@
   "pmid": "36802350",
   "pmcid": "",
   "journalTitle": "International Journal of Geriatric Psychiatry",
-  "jcr": "",
+  "jcr": "INT J GERIATR PSYCH",
   "corresponding": false
  },
  {
@@ -1374,7 +1374,7 @@
   "pmid": "36821644",
   "pmcid": "",
   "journalTitle": "Age and Ageing",
-  "jcr": "",
+  "jcr": "AGE AGEING",
   "corresponding": false
  },
  {
@@ -1400,7 +1400,7 @@
   "pmid": 36609317,
   "pmcid": "PMC9824984",
   "journalTitle": "Cardiovascular Diabetology",
-  "jcr": "",
+  "jcr": "CARDIOVASC DIABETOL",
   "corresponding": false
  },
  {
@@ -1426,7 +1426,7 @@
   "pmid": 36193173,
   "pmcid": "PMC9526172",
   "journalTitle": "eClinicalMedicine",
-  "jcr": "",
+  "jcr": "ECLINICALMEDICINE",
   "corresponding": false
  },
  {
@@ -1439,7 +1439,7 @@
   "pmid": "36417674",
   "pmcid": "",
   "journalTitle": "Asia-Pacific Journal of Ophthalmology",
-  "jcr": "",
+  "jcr": "ASIA-PAC J OPHTHALMO",
   "corresponding": false
  },
  {
@@ -1452,7 +1452,7 @@
   "pmid": 36250089,
   "pmcid": "PMC9554630",
   "journalTitle": "Frontiers in Medicine",
-  "jcr": "",
+  "jcr": "FRONT MED-LAUSANNE",
   "corresponding": false
  },
  {
@@ -1478,7 +1478,7 @@
   "pmid": 35789824,
   "pmcid": "PMC9249810",
   "journalTitle": "The Lancet Regional Health - Western Pacific",
-  "jcr": "",
+  "jcr": "LANCET REG HEALTH-W",
   "corresponding": false
  },
  {
@@ -1491,7 +1491,7 @@
   "pmid": 35935644,
   "pmcid": "PMC9354040",
   "journalTitle": "Frontiers in Cardiovascular Medicine",
-  "jcr": "",
+  "jcr": "FRONT CARDIOVASC MED",
   "corresponding": false
  },
  {
@@ -1517,7 +1517,7 @@
   "pmid": 35032187,
   "pmcid": "PMC9007768",
   "journalTitle": "Osteoporosis International",
-  "jcr": "",
+  "jcr": "OSTEOPOROSIS INT",
   "corresponding": false
  },
  {
@@ -1530,7 +1530,7 @@
   "pmid": "35412221",
   "pmcid": "",
   "journalTitle": "BioDrugs",
-  "jcr": "",
+  "jcr": "BIODRUGS",
   "corresponding": true
  },
  {
@@ -1556,7 +1556,7 @@
   "pmid": 35309553,
   "pmcid": "PMC8930196",
   "journalTitle": "Frontiers in Neurology",
-  "jcr": "",
+  "jcr": "FRONT NEUROL",
   "corresponding": false
  },
  {
@@ -1569,7 +1569,7 @@
   "pmid": "35230656",
   "pmcid": "",
   "journalTitle": "BioDrugs",
-  "jcr": "",
+  "jcr": "BIODRUGS",
   "corresponding": true
  },
  {
@@ -1582,7 +1582,7 @@
   "pmid": 34997053,
   "pmcid": "PMC8741962",
   "journalTitle": "Scientific Reports",
-  "jcr": "",
+  "jcr": "SCI REP-UK",
   "corresponding": false
  },
  {
@@ -1608,7 +1608,7 @@
   "pmid": 35064093,
   "pmcid": "PMC8785203",
   "journalTitle": "RMD Open",
-  "jcr": "",
+  "jcr": "RMD OPEN",
   "corresponding": false
  },
  {
@@ -1620,8 +1620,8 @@
   "doi": "10.1016/j.diabet.2022.101318",
   "pmid": "35017100",
   "pmcid": "",
-  "journalTitle": "Diabetes &amp; Metabolism",
-  "jcr": "",
+  "journalTitle": "Diabetes & Metabolism",
+  "jcr": "DIABETES METAB",
   "corresponding": false
  },
  {
@@ -1633,8 +1633,8 @@
   "doi": "10.1007/s00787-020-01674-6",
   "pmid": "33185773",
   "pmcid": "",
-  "journalTitle": "European Child &amp; Adolescent Psychiatry",
-  "jcr": "",
+  "journalTitle": "European Child & Adolescent Psychiatry",
+  "jcr": "EUR CHILD ADOLES PSY",
   "corresponding": true
  },
  {
@@ -1646,8 +1646,8 @@
   "doi": "10.1002/cpt.2415",
   "pmid": "34496051",
   "pmcid": "",
-  "journalTitle": "Clinical Pharmacology &amp; Therapeutics",
-  "jcr": "",
+  "journalTitle": "Clinical Pharmacology & Therapeutics",
+  "jcr": "CLIN PHARMACOL THER",
   "corresponding": true
  },
  {
@@ -1660,7 +1660,7 @@
   "pmid": 34688282,
   "pmcid": "PMC8542324",
   "journalTitle": "Cardiovascular Diabetology",
-  "jcr": "",
+  "jcr": "CARDIOVASC DIABETOL",
   "corresponding": true
  },
  {
@@ -1673,7 +1673,7 @@
   "pmid": 34751642,
   "pmcid": "PMC8546502",
   "journalTitle": "Epidemiology and Psychiatric Sciences",
-  "jcr": "",
+  "jcr": "EPIDEMIOL PSYCH SCI",
   "corresponding": true
  },
  {
@@ -1686,7 +1686,7 @@
   "pmid": 34642380,
   "pmcid": "PMC8511037",
   "journalTitle": "Scientific Reports",
-  "jcr": "",
+  "jcr": "SCI REP-UK",
   "corresponding": false
  },
  {
@@ -1699,7 +1699,7 @@
   "pmid": 34636982,
   "pmcid": "PMC8510899",
   "journalTitle": "Archives of Osteoporosis",
-  "jcr": "",
+  "jcr": "ARCH OSTEOPOROS",
   "corresponding": false
  },
  {
@@ -1712,7 +1712,7 @@
   "pmid": "34216049",
   "pmcid": "",
   "journalTitle": "Pharmacoepidemiology and Drug Safety",
-  "jcr": "",
+  "jcr": "PHARMACOEPIDEM DR S",
   "corresponding": false
  },
  {
@@ -1725,7 +1725,7 @@
   "pmid": 34504225,
   "pmcid": "PMC8429453",
   "journalTitle": "Scientific Reports",
-  "jcr": "",
+  "jcr": "SCI REP-UK",
   "corresponding": false
  },
  {
@@ -1751,7 +1751,7 @@
   "pmid": "34495526",
   "pmcid": "",
   "journalTitle": "BioDrugs",
-  "jcr": "",
+  "jcr": "BIODRUGS",
   "corresponding": true
  },
  {
@@ -1777,7 +1777,7 @@
   "pmid": 34359762,
   "pmcid": "PMC8345520",
   "journalTitle": "Cancers",
-  "jcr": "",
+  "jcr": "CANCERS",
   "corresponding": true
  },
  {
@@ -1790,7 +1790,7 @@
   "pmid": 34321298,
   "pmcid": "PMC8319985",
   "journalTitle": "BMJ Open",
-  "jcr": "",
+  "jcr": "BMJ OPEN",
   "corresponding": false
  },
  {
@@ -1803,7 +1803,7 @@
   "pmid": "34062292",
   "pmcid": "",
   "journalTitle": "Journal of Psychiatric Research",
-  "jcr": "",
+  "jcr": "J PSYCHIATR RES",
   "corresponding": false
  },
  {
@@ -1816,7 +1816,7 @@
   "pmid": "33634545",
   "pmcid": "",
   "journalTitle": "Pharmacoepidemiology and Drug Safety",
-  "jcr": "",
+  "jcr": "PHARMACOEPIDEM DR S",
   "corresponding": false
  },
  {
@@ -1829,7 +1829,7 @@
   "pmid": "33458884",
   "pmcid": "",
   "journalTitle": "The Journal of Dermatology",
-  "jcr": "",
+  "jcr": "J DERMATOL",
   "corresponding": false
  },
  {
@@ -1842,7 +1842,7 @@
   "pmid": "33611792",
   "pmcid": "",
   "journalTitle": "Pharmacoepidemiology and Drug Safety",
-  "jcr": "",
+  "jcr": "PHARMACOEPIDEM DR S",
   "corresponding": true
  },
  {
@@ -1854,8 +1854,8 @@
   "doi": "10.1007/s00787-020-01560-1",
   "pmid": "32472205",
   "pmcid": "",
-  "journalTitle": "European Child &amp; Adolescent Psychiatry",
-  "jcr": "",
+  "journalTitle": "European Child & Adolescent Psychiatry",
+  "jcr": "EUR CHILD ADOLES PSY",
   "corresponding": true
  },
  {
@@ -1868,7 +1868,7 @@
   "pmid": "33550710",
   "pmcid": "",
   "journalTitle": "Haemophilia",
-  "jcr": "",
+  "jcr": "HAEMOPHILIA",
   "corresponding": true
  },
  {
@@ -1881,7 +1881,7 @@
   "pmid": 33074933,
   "pmcid": "PMC7787064",
   "journalTitle": "Journal of Patient Safety",
-  "jcr": "",
+  "jcr": "J PATIENT SAF",
   "corresponding": false
  },
  {
@@ -1894,7 +1894,7 @@
   "pmid": 33373425,
   "pmcid": "PMC7771674",
   "journalTitle": "PLOS ONE",
-  "jcr": "",
+  "jcr": "PLOS ONE",
   "corresponding": false
  },
  {
@@ -1906,8 +1906,8 @@
   "doi": "10.1136/bmjdrc-2020-001956",
   "pmid": 33268450,
   "pmcid": "PMC7712399",
-  "journalTitle": "BMJ Open Diabetes Research &amp; Care",
-  "jcr": "",
+  "journalTitle": "BMJ Open Diabetes Research & Care",
+  "jcr": "BMJ OPEN DIAB RES CA",
   "corresponding": true
  },
  {
@@ -1920,7 +1920,7 @@
   "pmid": "32947205",
   "pmcid": "",
   "journalTitle": "Journal of Psychiatric Research",
-  "jcr": "",
+  "jcr": "J PSYCHIATR RES",
   "corresponding": false
  },
  {
@@ -1933,7 +1933,7 @@
   "pmid": 32932161,
   "pmcid": "PMC7467015",
   "journalTitle": "Drug and Alcohol Dependence",
-  "jcr": "",
+  "jcr": "DRUG ALCOHOL DEPEN",
   "corresponding": true
  },
  {
@@ -1946,7 +1946,7 @@
   "pmid": 32572794,
   "pmcid": "PMC7306570",
   "journalTitle": "CNS Drugs",
-  "jcr": "",
+  "jcr": "CNS DRUGS",
   "corresponding": false
  },
  {
@@ -1959,7 +1959,7 @@
   "pmid": 32677972,
   "pmcid": "PMC7364133",
   "journalTitle": "Critical Care",
-  "jcr": "",
+  "jcr": "CRIT CARE",
   "corresponding": false
  },
  {
@@ -1972,7 +1972,7 @@
   "pmid": 32315319,
   "pmcid": "PMC7173874",
   "journalTitle": "PLOS ONE",
-  "jcr": "",
+  "jcr": "PLOS ONE",
   "corresponding": true
  },
  {
@@ -1985,7 +1985,7 @@
   "pmid": "31972590",
   "pmcid": "",
   "journalTitle": "Current Opinion in Psychiatry",
-  "jcr": "",
+  "jcr": "CURR OPIN PSYCHIATR",
   "corresponding": false
  },
  {
@@ -1998,7 +1998,7 @@
   "pmid": "32046434",
   "pmcid": "",
   "journalTitle": "Reproductive Sciences",
-  "jcr": "",
+  "jcr": "REPROD SCI",
   "corresponding": false
  },
  {
@@ -2011,7 +2011,7 @@
   "pmid": 32050968,
   "pmcid": "PMC7014757",
   "journalTitle": "Cardiovascular Diabetology",
-  "jcr": "",
+  "jcr": "CARDIOVASC DIABETOL",
   "corresponding": true
  },
  {
@@ -2024,7 +2024,7 @@
   "pmid": "31495960",
   "pmcid": "",
   "journalTitle": "Annals of the New York Academy of Sciences",
-  "jcr": "",
+  "jcr": "ANN NY ACAD SCI",
   "corresponding": true
  },
  {
@@ -2037,7 +2037,7 @@
   "pmid": "31486260",
   "pmcid": "",
   "journalTitle": "Diabetes, Obesity and Metabolism",
-  "jcr": "",
+  "jcr": "DIABETES OBES METAB",
   "corresponding": true
  },
  {
@@ -2049,8 +2049,8 @@
   "doi": "10.1136/bmjdrc-2019-000742",
   "pmid": 32043472,
   "pmcid": "PMC6954814",
-  "journalTitle": "BMJ Open Diabetes Research &amp; Care",
-  "jcr": "",
+  "journalTitle": "BMJ Open Diabetes Research & Care",
+  "jcr": "BMJ OPEN DIAB RES CA",
   "corresponding": true
  },
  {
@@ -2063,7 +2063,7 @@
   "pmid": 31673105,
   "pmcid": "PMC6889460",
   "journalTitle": "British Journal of Cancer",
-  "jcr": "",
+  "jcr": "BRIT J CANCER",
   "corresponding": true
  },
  {
@@ -2089,7 +2089,7 @@
   "pmid": 31551068,
   "pmcid": "PMC6760106",
   "journalTitle": "Cardiovascular Diabetology",
-  "jcr": "",
+  "jcr": "CARDIOVASC DIABETOL",
   "corresponding": true
  },
  {
@@ -2101,8 +2101,8 @@
   "doi": "10.1111/apt.15303",
   "pmid": "31184385",
   "pmcid": "",
-  "journalTitle": "Alimentary Pharmacology &amp; Therapeutics",
-  "jcr": "",
+  "journalTitle": "Alimentary Pharmacology & Therapeutics",
+  "jcr": "ALIMENT PHARM THER",
   "corresponding": false
  },
  {
@@ -2128,7 +2128,7 @@
   "pmid": "30648314",
   "pmcid": "",
   "journalTitle": "Pharmacoepidemiology and Drug Safety",
-  "jcr": "",
+  "jcr": "PHARMACOEPIDEM DR S",
   "corresponding": true
  },
  {
@@ -2154,7 +2154,7 @@
   "pmid": 30540837,
   "pmcid": "PMC6291148",
   "journalTitle": "PLOS ONE",
-  "jcr": "",
+  "jcr": "PLOS ONE",
   "corresponding": false
  },
  {
@@ -2167,7 +2167,7 @@
   "pmid": "30232832",
   "pmcid": "",
   "journalTitle": "Pharmacoepidemiology and Drug Safety",
-  "jcr": "",
+  "jcr": "PHARMACOEPIDEM DR S",
   "corresponding": false
  },
  {
@@ -2193,7 +2193,7 @@
   "pmid": 30240449,
   "pmcid": "PMC6150502",
   "journalTitle": "PLOS ONE",
-  "jcr": "",
+  "jcr": "PLOS ONE",
   "corresponding": false
  },
  {
@@ -2206,7 +2206,7 @@
   "pmid": "30124578",
   "pmcid": "",
   "journalTitle": "Journal of Patient Safety",
-  "jcr": "",
+  "jcr": "J PATIENT SAF",
   "corresponding": false
  },
  {
@@ -2219,7 +2219,7 @@
   "pmid": "29894438",
   "pmcid": "",
   "journalTitle": "Journal of Patient Safety",
-  "jcr": "",
+  "jcr": "J PATIENT SAF",
   "corresponding": false
  },
  {
@@ -2258,7 +2258,7 @@
   "pmid": 29593825,
   "pmcid": "PMC5868656",
   "journalTitle": "Archives of Medical Science",
-  "jcr": "",
+  "jcr": "ARCH MED SCI",
   "corresponding": true
  },
  {
@@ -2271,7 +2271,7 @@
   "pmid": "28691203",
   "pmcid": "",
   "journalTitle": "Pharmacoepidemiology and Drug Safety",
-  "jcr": "",
+  "jcr": "PHARMACOEPIDEM DR S",
   "corresponding": false
  },
  {
@@ -2284,7 +2284,7 @@
   "pmid": "28698923",
   "pmcid": "",
   "journalTitle": "European Journal of Epidemiology",
-  "jcr": "",
+  "jcr": "EUR J EPIDEMIOL",
   "corresponding": false
  },
  {
@@ -2297,7 +2297,7 @@
   "pmid": 28761670,
   "pmcid": "PMC5515136",
   "journalTitle": "Open Heart",
-  "jcr": "",
+  "jcr": "OPEN HEART",
   "corresponding": false
  },
  {
@@ -2310,7 +2310,7 @@
   "pmid": "27645304",
   "pmcid": "",
   "journalTitle": "Expert Opinion on Drug Safety",
-  "jcr": "",
+  "jcr": "EXPERT OPIN DRUG SAF",
   "corresponding": false
  },
  {
@@ -2323,7 +2323,7 @@
   "pmid": "27350312",
   "pmcid": "",
   "journalTitle": "Statistics in Medicine",
-  "jcr": "",
+  "jcr": "STAT MED",
   "corresponding": false
  },
  {
@@ -2335,8 +2335,8 @@
   "doi": "10.1111/ggi.12683",
   "pmid": "27758061",
   "pmcid": "",
-  "journalTitle": "Geriatrics &amp; Gerontology International",
-  "jcr": "",
+  "journalTitle": "Geriatrics & Gerontology International",
+  "jcr": "GERIATR GERONTOL INT",
   "corresponding": true
  },
  {
@@ -2362,7 +2362,7 @@
   "pmid": "26696591",
   "pmcid": "",
   "journalTitle": "Pharmacoepidemiology and Drug Safety",
-  "jcr": "",
+  "jcr": "PHARMACOEPIDEM DR S",
   "corresponding": false
  },
  {
@@ -2375,7 +2375,7 @@
   "pmid": "26549190",
   "pmcid": "",
   "journalTitle": "Pharmacoepidemiology and Drug Safety",
-  "jcr": "",
+  "jcr": "PHARMACOEPIDEM DR S",
   "corresponding": false
  },
  {
@@ -2388,7 +2388,7 @@
   "pmid": "26499503",
   "pmcid": "",
   "journalTitle": "International Journal of Clinical Pharmacy",
-  "jcr": "",
+  "jcr": "INT J CLIN PHARM-NET",
   "corresponding": false
  },
  {
@@ -2401,7 +2401,7 @@
   "pmid": 26782900,
   "pmcid": "PMC4758509",
   "journalTitle": "Journal of the American Geriatrics Society",
-  "jcr": "",
+  "jcr": "J AM GERIATR SOC",
   "corresponding": false
  },
  {
@@ -2414,7 +2414,7 @@
   "pmid": "",
   "pmcid": "",
   "journalTitle": "Current Epidemiology Reports",
-  "jcr": "",
+  "jcr": "CURR EPIDEMIOL REP",
   "corresponding": false
  },
  {
@@ -2440,7 +2440,7 @@
   "pmid": 26216600,
   "pmcid": "PMC4561996",
   "journalTitle": "Drug Safety",
-  "jcr": "",
+  "jcr": "DRUG SAFETY",
   "corresponding": false
  },
  {
@@ -2453,7 +2453,7 @@
   "pmid": 25907076,
   "pmcid": "PMC4690514",
   "journalTitle": "Pharmacoepidemiology and Drug Safety",
-  "jcr": "",
+  "jcr": "PHARMACOEPIDEM DR S",
   "corresponding": false
  },
  {
@@ -2466,7 +2466,7 @@
   "pmid": "26070268",
   "pmcid": "",
   "journalTitle": "Breast Cancer Research and Treatment",
-  "jcr": "",
+  "jcr": "BREAST CANCER RES TR",
   "corresponding": false
  },
  {
@@ -2479,7 +2479,7 @@
   "pmid": 25912671,
   "pmcid": "PMC5569896",
   "journalTitle": "Journal of the American Geriatrics Society",
-  "jcr": "",
+  "jcr": "J AM GERIATR SOC",
   "corresponding": false
  },
  {
@@ -2492,7 +2492,7 @@
   "pmid": "25577428",
   "pmcid": "",
   "journalTitle": "Journal of Stroke and Cerebrovascular Diseases",
-  "jcr": "",
+  "jcr": "J STROKE CEREBROVASC",
   "corresponding": false
  },
  {
@@ -2505,7 +2505,7 @@
   "pmid": 25239248,
   "pmcid": "PMC11235031",
   "journalTitle": "Evidence Based Mental Health",
-  "jcr": "",
+  "jcr": "EVID-BASED MENT HEAL",
   "corresponding": true
  },
  {
@@ -2518,7 +2518,7 @@
   "pmid": "25491551",
   "pmcid": "",
   "journalTitle": "International Journal of Stroke",
-  "jcr": "",
+  "jcr": "INT J STROKE",
   "corresponding": false
  },
  {
@@ -2531,7 +2531,7 @@
   "pmid": "24412584",
   "pmcid": "",
   "journalTitle": "Journal of the Formosan Medical Association",
-  "jcr": "",
+  "jcr": "J FORMOS MED ASSOC",
   "corresponding": false
  },
  {
@@ -2544,7 +2544,7 @@
   "pmid": "25316010",
   "pmcid": "",
   "journalTitle": "The Lancet Neurology",
-  "jcr": "",
+  "jcr": "LANCET NEUROL",
   "corresponding": false
  },
  {
@@ -2557,7 +2557,7 @@
   "pmid": "24346963",
   "pmcid": "",
   "journalTitle": "International Urology and Nephrology",
-  "jcr": "",
+  "jcr": "INT UROL NEPHROL",
   "corresponding": false
  },
  {
@@ -2570,7 +2570,7 @@
   "pmid": 24587038,
   "pmcid": "PMC3937342",
   "journalTitle": "PLoS ONE",
-  "jcr": "",
+  "jcr": "PLOS ONE",
   "corresponding": false
  },
  {
@@ -2596,7 +2596,7 @@
   "pmid": "23946049",
   "pmcid": "",
   "journalTitle": "Pharmacoepidemiology and Drug Safety",
-  "jcr": "",
+  "jcr": "PHARMACOEPIDEM DR S",
   "corresponding": false
  },
  {
@@ -2609,7 +2609,7 @@
   "pmid": "23696036",
   "pmcid": "",
   "journalTitle": "Pharmacoepidemiology and Drug Safety",
-  "jcr": "",
+  "jcr": "PHARMACOEPIDEM DR S",
   "corresponding": false
  },
  {
@@ -2622,7 +2622,7 @@
   "pmid": "23653370",
   "pmcid": "",
   "journalTitle": "Pharmacoepidemiology and Drug Safety",
-  "jcr": "",
+  "jcr": "PHARMACOEPIDEM DR S",
   "corresponding": false
  },
  {
@@ -2635,7 +2635,7 @@
   "pmid": 22315480,
   "pmcid": "PMC3627763",
   "journalTitle": "Schizophrenia Bulletin",
-  "jcr": "",
+  "jcr": "SCHIZOPHRENIA BULL",
   "corresponding": false
  },
  {
@@ -2648,7 +2648,7 @@
   "pmid": "23030457",
   "pmcid": "",
   "journalTitle": "Epilepsia",
-  "jcr": "",
+  "jcr": "EPILEPSIA",
   "corresponding": false
  }
 ]
