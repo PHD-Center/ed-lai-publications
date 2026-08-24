@@ -10,7 +10,7 @@ danielhttsai.github.io. The rest need JCR's own search endpoint, which requires 
 signed-in Web of Science session; those are listed in journals-todo.json and
 simply get no JCR link until then.
 """
-import json, io, os, time, urllib.request, urllib.parse
+import json, io, os, time, html, urllib.request, urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 EMAIL = "danielhttsai@gmail.com"
@@ -43,8 +43,10 @@ def main():
         try:
             # 'select' is only valid on the query endpoint, not on /works/{doi}.
             m = get(f"https://api.crossref.org/works/{urllib.parse.quote(doi)}?mailto={EMAIL}")["message"]
-            cache[n] = {"title": (m.get("container-title") or [""])[0],
-                        "short": (m.get("short-container-title") or [""])[0],
+            # Crossref returns some titles HTML-escaped ('Pharmacology &amp; Therapeutics');
+            # JCR would never match that, so unescape before storing.
+            cache[n] = {"title": html.unescape((m.get("container-title") or [""])[0]),
+                        "short": html.unescape((m.get("short-container-title") or [""])[0]),
                         "issn": (m.get("ISSN") or [""])[0]}
         except Exception as e:
             cache[n] = {"title": "", "short": "", "issn": "", "err": str(e)[:60]}
