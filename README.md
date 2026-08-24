@@ -13,8 +13,8 @@ requests. It is generated from the public version of Prof. Lai's CV, so the
 citations read as the CV has them.
 
 - 204 peer-reviewed papers, grouped by year, newest first
-- His name is normalised to **ECCL** and bolded in every entry, so it reads
-  identically throughout and is easy to find in a long author list
+- Every author is rendered as surname + initials (`Lai ECC`), the convention used
+  on danielhttsai.github.io, with Prof. Lai's name bolded
 - Papers where he is corresponding author are marked and given a green rule
 - Impact factor and category ranking as recorded in the CV
 - Client-side search across author, title and journal
@@ -36,10 +36,20 @@ belongs in a public repo. The generated page contains only publications.
 
 The extraction handles a few quirks in the CV:
 
-- His name is spelled six ways across the 204 entries — hyphenated,
-  unhyphenated, initialised as `E C-C Lai`, and once as `Chai-Cheng` (entry 154,
-  a typo). All are normalised to `ECCL`, so the typo never reaches the page.
-  Worth correcting in the CV itself.
+- Authors are written out in full and inconsistently: the same person appears as
+  `Shih-Chieh Shao`, `Shih Chieh Shao` and `Shieh-Chieh Shao`. Abbreviating to
+  surname + initials collapses all three onto `Shao SC`. The same applies to the
+  six spellings of Prof. Lai's own name, one of which is a typo (`Chai-Cheng`,
+  entry 154) — worth correcting in the CV itself.
+- Two names lost their space in the CV (`Chih-HungChen`, `Yu-WeiChen`) and one
+  compound surname is reversed once (`Yea-Huei Yang Kao` for `Kao Yang`). All are
+  handled in `build.py` and listed there; also worth fixing at source.
+- `authors-review.md` records every CV spelling and what it became, so the
+  rewrite is auditable rather than trusted.
 - A page range can look like a year (`2067-2076`), so the year is taken from the
   date block rather than the last four-digit number.
-- Co-author names and the rest of each citation are reproduced verbatim.
+- The author block cannot be found by splitting on the first `. `: dotted
+  initials sit inside names (`J. Simon Bell`, `Philip C. M. Au`), which truncated
+  11 entries mid-name. Two boundary rules are computed and the earlier wins.
+- Title, journal, date, impact factor and ranking are reproduced verbatim; only
+  author names are rewritten.

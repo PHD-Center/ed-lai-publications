@@ -54,28 +54,144 @@ def extract():
     return stats, out
 
 
-# The CV spells his name six ways across 204 entries: hyphenated, unhyphenated,
-# initialised ("E C-C Lai"), and one typo ("Chai-Cheng" in entry 154). All of them
-# are normalised to a single abbreviation, ECCL, so his name reads identically in
-# every citation and the typo cannot surface. Only his own name is rewritten;
-# co-author names and the rest of the citation are reproduced as the CV has them.
-NAME_RE = re.compile(
-    r"(?:Edward\s+Ch[ia]{2}[\s-]Cheng\s+Lai|E\s*C-?C\s+Lai)", re.I)
-ABBREV = "ECCL"
+# ── Author names ──────────────────────────────────────────────────────────────
+# The CV writes authors out in full, inconsistently: the same person appears as
+# "Shih-Chieh Shao", "Shih Chieh Shao" and "Shieh-Chieh Shao". Every author is
+# rewritten to the convention used on danielhttsai.github.io — surname followed
+# by initials, "Lai ECC" — which also collapses those variants onto one form.
+# Only the author block is touched; title, journal, date, IF and ranking are
+# reproduced exactly as the CV has them.
+
+PARTICLE = {"van", "von", "de", "der", "den", "del", "della", "di", "da",
+            "dos", "du", "la", "le", "el", "bin", "binti", "al"}
+
+# Surnames of two words. Without this list the first word would be read as a
+# given name: "Hsin-Yu Fan Chiang" would become "Chiang HYF" instead of
+# "Fan Chiang HY". Confirmed against the publisher-deposited family/given split
+# in the RIS records on Daniel's own site ("Fan Chiang, Hsin-Yu").
+COMPOUND_SURNAMES = {"kao yang", "fan chiang"}
+
+# The CV reverses this surname once, in a single entry. Both spellings are the
+# same person, so both map to the same output.
+SURNAME_ALIASES = {"yang kao": "Kao Yang"}
+
+# Two names lost their space in the CV. Worth correcting there too.
+MALFORMED = {"Chih-HungChen": "Chih-Hung Chen", "Yu-WeiChen": "Yu-Wei Chen"}
+
+
+def split_authors(c):
+    """Split a citation into (author block, everything else).
+
+    The naive "text before the first '. '" fails on 11 entries, because dotted
+    initials sit inside names — "J. Simon Bell", "Philip C. M. Au". Two
+    independent boundary rules are computed and the earlier one wins, because
+    each covers the other's failure:
+
+      (a) the first '. ' whose preceding token is a real word rather than a bare
+          initial — needed for an all-Title-Case title ("Look-Alike Medication
+          Packages and Patient Safety") that contains no lower-case word;
+      (b) the last dotted token before the title's first lower-case word —
+          needed when the author list ends on an initial ("Pratt Nicole L.
+          Suitability of databases...").
+    """
+    toks = c.split(" ")
+    a = None
+    for i, t in enumerate(toks[:-1]):
+        if t.endswith(".") and len(t.rstrip(".").rstrip("*")) > 1 and toks[i + 1][:1].isupper():
+            a = i
+            break
+    b = low = None
+    for i, t in enumerate(toks):
+        w = re.sub(r"^[^\w]+", "", t)
+        if w[:1].islower() and w.lower().strip(".,;:") not in PARTICLE and w.lower() != "and":
+            low = i
+            break
+    if low is not None:
+        for j in range(low - 1, -1, -1):
+            if toks[j].endswith("."):
+                b = j
+                break
+    cands = [x for x in (a, b) if x is not None]
+    if not cands:
+        return c, ""
+    cut = min(cands)
+    return " ".join(toks[:cut + 1]).rstrip("."), " ".join(toks[cut + 1:])
+
+
+def split_names(block):
+    """Author lists separate on commas, and the last pair on 'and' or '&'."""
+    out = []
+    for chunk in block.split(","):
+        for part in re.split(r"\s+(?:and|&)\s+", chunk):
+            part = part.strip()
+            if part:
+                out.append(part)
+    return out
+
+
+def abbrev(name):
+    """One author -> 'Surname II', preserving a trailing corresponding-author *."""
+    stars = re.search(r"\*+$", name.strip())
+    stars = stars.group(0) if stars else ""
+    n = MALFORMED.get(name.strip().rstrip("*"), name.strip().rstrip("*")).strip()
+    n = re.sub(r"\s+", " ", n)
+    if not n:
+        return name
+
+    toks = n.split(" ")
+    # Compound surname (two trailing words), checked before the default rule.
+    if len(toks) >= 3:
+        tail = " ".join(toks[-2:]).lower().replace(".", "")
+        alias = SURNAME_ALIASES.get(tail)
+        if alias or tail in COMPOUND_SURNAMES:
+            surname = alias or " ".join(w.capitalize() if w.islower() else w for w in toks[-2:])
+            given = toks[:-2]
+            return surname + " " + "".join(w[0].upper() for t in given
+                                           for w in re.split(r"[-\s.]", t) if w) + stars
+    surname = toks[-1]
+    given = toks[:-1]
+    initials = "".join(w[0].upper() for t in given for w in re.split(r"[-\s.]", t) if w)
+    return (surname + (" " + initials if initials else "")) + stars
+
+
+LAI = re.compile(r"^Lai ECC\**$")
 
 
 def cite_html(c):
-    """Escape first, then normalise every spelling of his name to ECCL, bolded."""
-    e = html.escape(c)
-    return NAME_RE.sub(f"<strong>{ABBREV}</strong>", e)
+    """Rewrite the author block to 'Surname II', then escape and bold Prof. Lai."""
+    block, rest = split_authors(c)
+    names = split_names(block)
+    if not names or not rest:
+        return html.escape(c)          # unparseable: reproduce verbatim
+    rebuilt = []
+    for n in names:
+        a = abbrev(n)
+        e = html.escape(a)
+        rebuilt.append(f"<strong>{e}</strong>" if LAI.match(a) else e)
+    return ", ".join(rebuilt) + ". " + html.escape(rest)
+
+
+def author_map(pubs):
+    """Every original name and what it became — written out for review."""
+    seen = {}
+    for p in pubs:
+        block, _ = split_authors(p["citation"])
+        for n in split_names(block):
+            key = n.strip().rstrip("*")
+            seen.setdefault(key, [abbrev(key), 0])
+            seen[key][1] += 1
+    return seen
+
 
 
 def build():
     stats, pubs = extract()
     for p in pubs:
-        # Match any spelling, not just the canonical one — otherwise a variant
-        # carrying the asterisk (entry 152, for instance) is silently missed.
-        p["corresponding"] = bool(re.search(NAME_RE.pattern + r"\s*\*", p["citation"], re.I))
+        # An asterisk on any spelling of his name marks him corresponding; the
+        # abbreviation carries the asterisk through, so test the rewritten form.
+        block, _ = split_authors(p["citation"])
+        p["corresponding"] = any(abbrev(n).startswith("Lai ECC") and abbrev(n).endswith("*")
+                                 for n in split_names(block))
     years = sorted({p["year"] for p in pubs}, reverse=True)
 
     sections = []
@@ -263,6 +379,19 @@ def build():
     io.open(os.path.join(OUT_DIR, "index.html"), "w", encoding="utf-8", newline="\n").write(doc)
     json.dump(pubs, io.open(os.path.join(OUT_DIR, "publications.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
+
+    # An auditable record of every name change, so the rewrite can be checked
+    # rather than trusted.
+    amap = author_map(pubs)
+    lines = ["# Author name mapping", "",
+             f"Every distinct author string in the CV ({len(amap)}) and the form it is",
+             "rendered as. Generated by `build.py`; do not edit by hand.", "",
+             "| CV spelling | Rendered | Papers |", "|---|---|---|"]
+    for orig, (new, n) in sorted(amap.items(), key=lambda x: (-x[1][1], x[0])):
+        lines.append(f"| {orig} | `{new}` | {n} |")
+    io.open(os.path.join(OUT_DIR, "authors-review.md"), "w", encoding="utf-8",
+            newline="\n").write("\n".join(lines) + "\n")
+    print("distinct author strings:", len(amap))
     print("papers:", len(pubs), "| years:", years[0], "-", years[-1],
           "| corresponding:", sum(1 for p in pubs if p["corresponding"]))
     print("wrote:", OUT_DIR, "| index.html", os.path.getsize(os.path.join(OUT_DIR, "index.html")) // 1024, "KB")
