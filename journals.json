@@ -124,6 +124,11 @@
   "short": "Osteoporos Int",
   "issn": "0937-941X"
  },
+ "26": {
+  "title": "Kidney360",
+  "short": "Kidney360",
+  "issn": "2641-7650"
+ },
  "27": {
   "title": "JAMA Internal Medicine",
   "short": "JAMA Intern Med",
@@ -159,10 +164,20 @@
   "short": "CLEP",
   "issn": "1179-1349"
  },
+ "34": {
+  "title": "The Lancet Regional Health - Western Pacific",
+  "short": "The Lancet Regional Health - Western Pacific",
+  "issn": "2666-6065"
+ },
  "35": {
   "title": "Mayo Clinic Proceedings",
   "short": "Mayo Clinic Proceedings",
   "issn": "0025-6196"
+ },
+ "36": {
+  "title": "CNS Drugs",
+  "short": "CNS Drugs",
+  "issn": "1172-7047"
  },
  "37": {
   "title": "JAMA Network Open",
@@ -214,6 +229,11 @@
   "short": "Diabetes Metabolism Res",
   "issn": "1520-7552"
  },
+ "47": {
+  "title": "Anesthesiology",
+  "short": "",
+  "issn": "0003-3022"
+ },
  "48": {
   "title": "British Journal of Dermatology",
   "short": "",
@@ -264,6 +284,11 @@
   "short": "eClinicalMedicine",
   "issn": "2589-5370"
  },
+ "58": {
+  "title": "International Journal of Rheumatic Diseases",
+  "short": "Int J of Rheum Dis",
+  "issn": "1756-1841"
+ },
  "59": {
   "title": "Clinical Pharmacology & Therapeutics",
   "short": "Clin Pharma and Therapeutics",
@@ -283,6 +308,16 @@
   "title": "Canadian Medical Association Journal",
   "short": "CMAJ",
   "issn": "0820-3946"
+ },
+ "63": {
+  "title": "Thyroid®",
+  "short": "Thyroid®",
+  "issn": "1050-7256"
+ },
+ "64": {
+  "title": "JAMA Network Open",
+  "short": "JAMA Netw Open",
+  "issn": "2574-3805"
  },
  "65": {
   "title": "American Journal of Ophthalmology",
@@ -445,9 +480,9 @@
   "issn": "0954-6820"
  },
  "97": {
-  "title": "",
-  "short": "",
-  "issn": ""
+  "title": "Journal of Bone and Mineral Research",
+  "short": "J of Bone & Mineral Res",
+  "issn": "0884-0431"
  },
  "98": {
   "title": "BMC Cancer",
@@ -463,6 +498,11 @@
   "title": "BioDrugs",
   "short": "BioDrugs",
   "issn": "1173-8804"
+ },
+ "101": {
+  "title": "Diabetes & Metabolism Journal",
+  "short": "Diabetes Metab J",
+  "issn": "2233-6079"
  },
  "102": {
   "title": "Asian Journal of Psychiatry",
@@ -550,9 +590,9 @@
   "issn": "1173-8804"
  },
  "119": {
-  "title": "",
-  "short": "",
-  "issn": ""
+  "title": "Annals of Internal Medicine",
+  "short": "Ann Intern Med",
+  "issn": "0003-4819"
  },
  "120": {
   "title": "Frontiers in Neurology",
@@ -635,9 +675,9 @@
   "issn": "1173-8804"
  },
  "136": {
-  "title": "",
-  "short": "",
-  "issn": ""
+  "title": "Diabetes, Obesity and Metabolism",
+  "short": "Diabetes Obesity Metabolism",
+  "issn": "1462-8902"
  },
  "137": {
   "title": "Cancers",
@@ -769,6 +809,11 @@
   "short": "Aliment Pharmacol Ther",
   "issn": "0269-2813"
  },
+ "163": {
+  "title": "Clinical Epidemiology",
+  "short": "CLEP",
+  "issn": "1179-1349"
+ },
  "164": {
   "title": "Pharmacoepidemiology and Drug Safety",
   "short": "Pharmacoepidemiology and Drug",
@@ -789,6 +834,11 @@
   "short": "Pharmacoepidemiology and Drug",
   "issn": "1053-8569"
  },
+ "168": {
+  "title": "The Lancet Psychiatry",
+  "short": "The Lancet Psychiatry",
+  "issn": "2215-0366"
+ },
  "169": {
   "title": "PLOS ONE",
   "short": "PLoS ONE",
@@ -808,6 +858,11 @@
   "title": "Clinical Epidemiology",
   "short": "CLEP",
   "issn": "1179-1349"
+ },
+ "173": {
+  "title": "The Bone & Joint Journal",
+  "short": "The Bone & Joint Journal",
+  "issn": "2049-4394"
  },
  "174": {
   "title": "Archives of Medical Science",
@@ -844,6 +899,11 @@
   "short": "Geriatrics Gerontology Int",
   "issn": "1444-1586"
  },
+ "181": {
+  "title": "Medicine",
+  "short": "",
+  "issn": "0025-7974"
+ },
  "182": {
   "title": "Pharmacoepidemiology and Drug Safety",
   "short": "Pharmacoepidemiol Drug Saf",
@@ -868,6 +928,11 @@
   "title": "Current Epidemiology Reports",
   "short": "Curr Epidemiol Rep",
   "issn": "2196-2995"
+ },
+ "187": {
+  "title": "Epidemiology",
+  "short": "Epidemiology",
+  "issn": "1044-3983"
  },
  "188": {
   "title": "Drug Safety",
@@ -923,6 +988,11 @@
   "title": "PLoS ONE",
   "short": "PLoS ONE",
   "issn": "1932-6203"
+ },
+ "199": {
+  "title": "Cerebrovascular Diseases",
+  "short": "Cerebrovasc Dis",
+  "issn": "1015-9770"
  },
  "200": {
   "title": "Pharmacoepidemiology and Drug Safety",

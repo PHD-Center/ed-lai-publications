@@ -80,6 +80,15 @@ def crossref_lookup(title, journal, year):
         ct = norm((it.get("title") or [""])[0])
         if not ct:
             continue
+        # A peer-review record and a preprint carry the article's own title and
+        # often its authors, so no amount of title matching distinguishes them --
+        # three slipped through and linked to review stubs. Reject by record type
+        # and DOI shape instead.
+        if it.get("type") in ("peer-review", "posted-content", "component", "grant"):
+            continue
+        d = (it.get("DOI") or "").lower()
+        if re.search(r"/review\d*$|/v\d+(/|$)", d) or d.startswith(("10.21203/", "10.1101/")):
+            continue
         sim = difflib.SequenceMatcher(None, nt, ct).ratio()
         cj = norm((it.get("container-title") or [""])[0])
         lai = any((a.get("family") or "").lower() == "lai" for a in it.get("author") or [])

@@ -200,12 +200,12 @@
   "pmcid": "PMC13083457"
  },
  "26": {
-  "doi": "",
-  "why": "title similarity 0.80 below 0.9",
+  "doi": "10.34067/kid.0000000981",
+  "why": "pass2 sim 1.00 lai=True journal=True dy=1",
   "title": "Sodium-Glucose Cotransporter 2 Inhibitors Prevent Nephrolithiasis in Patients with Diabetes: A TriNetX-Based Real-World Global Comparison",
   "journal": "Kidney360",
-  "pmid": "",
-  "pmcid": ""
+  "pmid": 41117521,
+  "pmcid": "PMC13065125"
  },
  "27": {
   "doi": "10.1001/jamainternmed.2025.6882",
@@ -264,12 +264,12 @@
   "pmcid": "PMC12664420"
  },
  "34": {
-  "doi": "",
-  "why": "title matched (1.00) but neither author nor journal corroborates",
+  "doi": "10.1016/j.lanwpc.2025.101715",
+  "why": "pass3 exact title+journal+year; author stored as 'Chia-Cheng Lai'",
   "title": "Mortality among transgender persons: a Taiwan matched-population and sibling-comparison cohort study",
   "journal": "Lancet Reg Health West Pac",
-  "pmid": "",
-  "pmcid": ""
+  "pmid": 41158824,
+  "pmcid": "PMC12556306"
  },
  "35": {
   "doi": "10.1016/j.mayocp.2025.07.007",
@@ -280,12 +280,12 @@
   "pmcid": ""
  },
  "36": {
-  "doi": "",
-  "why": "title similarity 0.79 below 0.9",
+  "doi": "10.1007/s40263-025-01215-2",
+  "why": "pass2 sim 1.00 lai=True journal=False dy=0",
   "title": "International Trends in Opioid Prescribing by Age and Sex from 2001 to 2019: An Observational Study Using Population-Based",
   "journal": "Databases from 18 Countries and One Special Administrative Region",
-  "pmid": "",
-  "pmcid": ""
+  "pmid": 40889082,
+  "pmcid": "PMC12515243"
  },
  "37": {
   "doi": "10.1001/jamanetworkopen.2025.36771",
@@ -368,12 +368,12 @@
   "pmcid": ""
  },
  "47": {
-  "doi": "",
-  "why": "title similarity 0.63 below 0.9",
+  "doi": "10.1097/ALN.0000000000005418",
+  "why": "pass3 verified via PubMed (full author list)",
   "title": "Global Trends in Analgesic Opioid Use in Pregnancy: A Retrospective Cohort Study",
   "journal": "Anesthesiology",
-  "pmid": "",
-  "pmcid": ""
+  "pmid": "39946665",
+  "pmcid": "PMC12061384"
  },
  "48": {
   "doi": "10.1093/bjd/ljaf101",
@@ -456,8 +456,8 @@
   "pmcid": "PMC12018050"
  },
  "58": {
-  "doi": "",
-  "why": "title similarity 0.89 below 0.9",
+  "doi": "10.1111/1756-185x.70203",
+  "why": "pass2 sim 1.00 lai=True journal=False dy=0",
   "title": "NHIRD and TriNetX in Rheumatology: Opportunities and Challenges",
   "journal": "Int J Rheum Dis",
   "pmid": "",
@@ -496,20 +496,20 @@
   "pmcid": "PMC11867598"
  },
  "63": {
-  "doi": "",
-  "why": "title similarity 0.53 below 0.9",
+  "doi": "10.1089/thy.2024.0387",
+  "why": "pass3 verified via PubMed (full author list)",
   "title": "Glucagon-Like Peptide 1 Receptor Agonists and Risk of Thyroid Cancer: An International Multisite Cohort Study",
   "journal": "Thyroid",
-  "pmid": "",
+  "pmid": "39772758",
   "pmcid": ""
  },
  "64": {
-  "doi": "",
-  "why": "title similarity 0.51 below 0.9",
+  "doi": "10.1001/jamanetworkopen.2024.51117",
+  "why": "pass3 verified via PubMed (full author list)",
   "title": "Lithium Use During Pregnancy in 14 Countries",
   "journal": "JAMA Netw Open",
-  "pmid": "",
-  "pmcid": ""
+  "pmid": "39680408",
+  "pmcid": "PMC11650410"
  },
  "65": {
   "doi": "10.1016/j.ajo.2024.07.029",
@@ -768,11 +768,11 @@
   "pmcid": ""
  },
  "97": {
-  "doi": "10.1002/jbmr.4821/v1/review2",
-  "why": "sim 0.96, lai=False, journal=True",
+  "doi": "10.1002/jbmr.4821",
+  "why": "pass4: replaced a peer-review/preprint stub, verified via PubMed",
   "title": "Global epidemiology of hip fractures: secular trends in incidence rate, post-fracture treatment, and all-cause mortality",
   "journal": "J Bone Miner Res",
-  "pmid": "",
+  "pmid": "37118993",
   "pmcid": ""
  },
  "98": {
@@ -800,12 +800,12 @@
   "pmcid": "PMC10195719"
  },
  "101": {
-  "doi": "",
-  "why": "title similarity 0.88 below 0.9",
+  "doi": "10.4093/dmj.2023.0164",
+  "why": "pass2 sim 0.92 lai=False journal=True dy=0",
   "title": "Risk of Diabetic Retinopathy between Sodium-Glucose Cotransporter-2 Inhibitors and Glucagon-Like Peptide-1 Receptor Agonists",
   "journal": "Diabetes & Metabolism Journal",
-  "pmid": "",
-  "pmcid": ""
+  "pmid": 37533199,
+  "pmcid": "PMC10404527"
  },
  "102": {
   "doi": "10.1016/j.ajp.2023.103533",
@@ -944,11 +944,11 @@
   "pmcid": ""
  },
  "119": {
-  "doi": "10.21203/rs.3.rs-1753308/v1",
-  "why": "sim 0.92, lai=False, journal=True",
+  "doi": "10.7326/M21-3498",
+  "why": "pass4: replaced a peer-review/preprint stub, verified via PubMed",
   "title": "Diabetes-Related Complications and Mortality in Patients With Atrial Fibrillation Receiving Different Oral Anticoagulants : A Nationwide Analysis",
   "journal": "ANNALS OF INTERNAL MEDICINE",
-  "pmid": "36284789",
+  "pmid": "35157495",
   "pmcid": ""
  },
  "120": {
@@ -1080,8 +1080,8 @@
   "pmcid": ""
  },
  "136": {
-  "doi": "10.1111/dom.14445/v1/review1",
-  "why": "sim 0.96, lai=False, journal=True",
+  "doi": "10.1111/dom.14445",
+  "why": "pass4: peer-review stub replaced by its parent article, verified",
   "title": "Risk of diabetic macular oedema with sodium-glucose cotransporter-2 inhibitors in type 2 diabetes patients: A multi-institutional cohort study in Taiwan",
   "journal": "DIABETES OBESITY & METABOLISM",
   "pmid": "",
@@ -1296,12 +1296,12 @@
   "pmcid": ""
  },
  "163": {
-  "doi": "",
-  "why": "title similarity 0.89 below 0.9",
+  "doi": "10.2147/clep.s196293",
+  "why": "pass2 sim 1.00 lai=True journal=True dy=0",
   "title": "Taiwan's National Health Insurance Research Database: past and future",
   "journal": "Clinical Epidemiology",
-  "pmid": "",
-  "pmcid": ""
+  "pmid": 31118821,
+  "pmcid": "PMC6509937"
  },
  "164": {
   "doi": "10.1002/pds.4713",
@@ -1336,11 +1336,11 @@
   "pmcid": ""
  },
  "168": {
-  "doi": "",
-  "why": "title similarity 0.68 below 0.9",
+  "doi": "10.1016/S2215-0366(18)30293-1",
+  "why": "pass3 verified via PubMed (full author list)",
   "title": "Trends in attention-deficit hyperactivity disorder medication use: a retrospective observational study using population-based databases",
   "journal": "Lancet Psychiatry",
-  "pmid": "",
+  "pmid": "30220514",
   "pmcid": ""
  },
  "169": {
@@ -1376,8 +1376,8 @@
   "pmcid": "PMC6067778"
  },
  "173": {
-  "doi": "",
-  "why": "title similarity 0.78 below 0.9",
+  "doi": "10.1302/0301-620x.100b6.bjj-2017-1183.r2",
+  "why": "pass2 sim 1.00 lai=True journal=True dy=0",
   "title": "Fractures and the Increased Risk of Suicide: A Population-Based Case-Control Study",
   "journal": "Bone and Joint Journal",
   "pmid": "",
@@ -1440,12 +1440,12 @@
   "pmcid": ""
  },
  "181": {
-  "doi": "",
-  "why": "title similarity 0.76 below 0.9",
+  "doi": "10.1097/md.0000000000004481",
+  "why": "pass2 sim 1.00 lai=True journal=True dy=0",
   "title": "Comparative persistence of antiepileptic drugs in patients with epilepsy: A STROBE-compliant retrospective cohort study",
   "journal": "Medicine (Baltimore)",
-  "pmid": "",
-  "pmcid": ""
+  "pmid": 27583857,
+  "pmcid": "PMC5008541"
  },
  "182": {
   "doi": "10.1002/pds.3944",
@@ -1488,11 +1488,11 @@
   "pmcid": ""
  },
  "187": {
-  "doi": "",
-  "why": "title similarity 0.48 below 0.9",
+  "doi": "10.1097/EDE.0000000000000325",
+  "why": "pass3 verified via PubMed",
   "title": "Brief Report: Databases in the Asia-Pacific Region: The Potential for a Distributed Network Approach",
   "journal": "Epidemiology",
-  "pmid": "",
+  "pmid": "26133022",
   "pmcid": ""
  },
  "188": {
@@ -1584,8 +1584,8 @@
   "pmcid": "PMC3937342"
  },
  "199": {
-  "doi": "",
-  "why": "title similarity 0.87 below 0.9",
+  "doi": "10.1159/000356348",
+  "why": "pass2 sim 0.87 lai=True journal=False dy=1",
   "title": "Is renal dysfunction associated with adverse stroke outcome after thrombolytic therapy? CEREBROVASCULAR DISEASES",
   "journal": "",
   "pmid": "",
