@@ -725,7 +725,7 @@
   "impactFactor": "6.3",
   "ranking": "MEDICINE, RESEARCH & EXPERIMENTAL-SCIE, 42/191",
   "year": "2023",
-  "corresponding": false
+  "corresponding": true
  },
  {
   "n": 92,
@@ -1213,7 +1213,7 @@
   "impactFactor": "2.8",
   "ranking": "MULTIDISCIPLINARY SCIENCES-SCIE, 48/140",
   "year": "2020",
-  "corresponding": false
+  "corresponding": true
  },
  {
   "n": 153,

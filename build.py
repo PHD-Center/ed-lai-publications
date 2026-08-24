@@ -54,24 +54,28 @@ def extract():
     return stats, out
 
 
-# The CV spells his name six different ways across 204 entries: hyphenated,
-# unhyphenated, initialised ("E C-C Lai"), and one typo ("Chai-Cheng"). Bold every
-# form rather than only the canonical one, and do not rewrite the text — the
-# citation is reproduced as the CV has it.
+# The CV spells his name six ways across 204 entries: hyphenated, unhyphenated,
+# initialised ("E C-C Lai"), and one typo ("Chai-Cheng" in entry 154). All of them
+# are normalised to a single abbreviation, ECCL, so his name reads identically in
+# every citation and the typo cannot surface. Only his own name is rewritten;
+# co-author names and the rest of the citation are reproduced as the CV has them.
 NAME_RE = re.compile(
     r"(?:Edward\s+Ch[ia]{2}[\s-]Cheng\s+Lai|E\s*C-?C\s+Lai)", re.I)
+ABBREV = "ECCL"
 
 
 def cite_html(c):
-    """Escape first, then bold whichever spelling of his name this entry uses."""
+    """Escape first, then normalise every spelling of his name to ECCL, bolded."""
     e = html.escape(c)
-    return NAME_RE.sub(lambda m: f"<strong>{m.group(0)}</strong>", e)
+    return NAME_RE.sub(f"<strong>{ABBREV}</strong>", e)
 
 
 def build():
     stats, pubs = extract()
     for p in pubs:
-        p["corresponding"] = bool(re.search(re.escape(LAI) + r"\s*\*", p["citation"]))
+        # Match any spelling, not just the canonical one — otherwise a variant
+        # carrying the asterisk (entry 152, for instance) is silently missed.
+        p["corresponding"] = bool(re.search(NAME_RE.pattern + r"\s*\*", p["citation"], re.I))
     years = sorted({p["year"] for p in pubs}, reverse=True)
 
     sections = []
