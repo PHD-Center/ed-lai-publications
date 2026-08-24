@@ -15,12 +15,30 @@ LAI = "Edward Chia-Cheng Lai"
 MON = r"Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec"
 
 
+# A proofread of the CV (Aug 2026) found these author-name errors, each
+# corroborated by the correct spelling appearing elsewhere in the same document.
+# Two also broke the abbreviator itself, not just the spelling: "Kao-Yang" as one
+# hyphenated word isn't recognised as the two-word compound surname, and
+# "Pratt Nicole L." (surname-first, no comma) parsed "L." as the surname.
+CITATION_FIXES = [
+    ("Jung-Hsien Chian,", "Jung-Hsien Chiang,"),           # #50: matches #87
+    ("Jenni Ilomaki", "Jenni Ilomäki"),                # 3x: 6 of 9 mentions keep the diaeresis
+    ("Pauline Bosco-Levy", "Pauline Bosco-Lévy"),      # #97: matches #138
+    ("Yea Huei Kao-Yang", "Yea-Huei Kao Yang"),             # #165: matches the other 45 mentions
+    ("Robert T Chen, and Pratt Nicole L.", "Robert T Chen, Nicole L Pratt"),  # #140
+]
+
+
 def extract():
     raw = subprocess.run(["antiword", "-w", "0", SRC_DOC], capture_output=True).stdout
     txt = raw.decode("cp1252")
     lines = txt.split("\n")
     start = next(i for i, l in enumerate(lines) if l.strip() == "REFERRED PAPERS")
     body = "\n".join(lines[start:])
+    for find, repl in CITATION_FIXES:
+        if find not in body:
+            print(f"  WARNING: citation fix target not found: {find!r}")
+        body = body.replace(find, repl)
 
     metric = re.search(r"Papers:\s*([\d,]+).*?FWCI:\s*([\d.]+).*?Citations:\s*([\d,]+)"
                        r".*?H index:\s*(\d+).*?:\s*([\d.]+)%", body)
@@ -184,6 +202,134 @@ def author_map(pubs):
 
 
 
+# ── Full CV, beyond the publication list ────────────────────────────────────
+# The CV's Chinese-language parentheticals (award names, grant titles) come out
+# of antiword as literal "?" -- it has no CJK support at all -- so only the
+# English portion of each entry is usable and is what's kept here. Everything
+# below is transcribed from CV_EDLai_20260821, with two changes Prof. Lai asked
+# for directly: his 2025 ISPE Spotlight Poster Award (not on the CV) is added,
+# and Kevin Yi-Chen Liou's 2025 ACPE Rising Star line is dropped at his request.
+# PII on the CV itself (sex, birth year, mobile, fax, personal email/extension)
+# is never carried onto this public page.
+
+PROFILE = {
+    "bio": [
+        "Edward Lai is a Professor in the School of Pharmacy at National Cheng Kung University in Taiwan and Director of the Population Health Data Center (PHDc). His research focuses on causal inference and methodological innovation in pharmacoepidemiology, with particular emphasis on evaluating medication effectiveness and safety, as well as broader clinical and population health questions, to generate rigorous real-world evidence. He has published more than 200 peer-reviewed papers, including articles in The BMJ, Nature Medicine, JAMA Internal Medicine, and the European Heart Journal. More than half of his publications involve international collaboration.",
+        "Edward has developed PHDc into a multidisciplinary center comprising approximately 20 researchers and staff members. PHDc integrates research infrastructure, data governance, methodological development, and training while collaborating with academic institutions, healthcare organizations, government agencies, and industry stakeholders. Its research draws on population-linked claims data, electronic health records, clinical registries, and multinational distributed data networks. Edward also serves as an ISPE Board Director representing Academic Asia-Pacific and as Education Lead of the Asian Pharmacoepidemiology Network (AsPEN), in addition to holding several governmental advisory roles in Taiwan. These experiences have strengthened his commitment to building sustainable research programs, connecting clinical and academic departments, and facilitating collaboration among the Asia-Pacific regions and other continents.",
+    ],
+    "expertise": [
+        "Pharmacoepidemiology", "International Pharmacoepidemiologic Studies", "Real-world Analysis",
+        "Real-world Evidence", "Causal Inference", "Comparative Effectiveness Research", "Methodology",
+        "Signal Detection", "Systematic Review and Meta-Analysis", "Clinical Pharmacy", "Biostatistics",
+        "Quantitative and Outcome Research",
+    ],
+    # PHDc: preparation began August 2023; Prof. Lai was formally appointed Director in May 2024 --
+    # split into two lines rather than the CV's single "2024-" entry.
+    "education": [
+        ("2023–Present", "Professor, School of Pharmacy, National Cheng Kung University, Tainan, Taiwan"),
+        ("2023–Present", "Founder, Population Health Data Center (PHDc), National Cheng Kung University, Tainan, Taiwan"),
+        ("2024–Present", "Director, Population Health Data Center (PHDc), National Cheng Kung University, Tainan, Taiwan"),
+        ("2024–2026", "Leader of Division, Institutional Research Division, Office of Research and Development, National Cheng Kung University"),
+        ("2024–2026", "Executive Secretary, NCKU Sustainable Development Committee"),
+        ("2020–2023", "Associate Professor, School of Pharmacy, National Cheng Kung University, Tainan, Taiwan"),
+        ("2016–2020", "Assistant Professor, School of Pharmacy, National Cheng Kung University, Tainan, Taiwan"),
+        ("2013–2015", "Research Fellow, Duke Clinical Research Institute, Duke University School of Medicine, Durham, NC, USA"),
+        ("2010–2015", "Ph.D., Institute of Clinical Pharmacy and Pharmaceutical Sciences, College of Medicine, National Cheng Kung University"),
+        ("2008–2010", "M.S., Institute of Clinical Pharmacy, College of Medicine, National Cheng Kung University"),
+    ],
+    "leadership": [
+        ("2025–Present", "Board of Directors, International Society for Pharmacoepidemiology (ISPE)"),
+        ("2023–Present", "Education Lead, Asian Pharmacoepidemiology Network (AsPEN)"),
+        ("2023–Present", "Fellow, International Society for Pharmacoepidemiology (FISPE)"),
+        ("2023–Present", "International Affairs Committee, Pharmaceutical Society of Taiwan"),
+        ("2023–Present", "Academic Development Committee, Pharmaceutical Society of Taiwan"),
+        ("2022–Present", "Advisory Expert, Tainan City Drug Abuse Prevention Center"),
+        ("2014–2017", "Chair, Asian Pharmacoepidemiology Network (AsPEN)"),
+    ],
+    "editor": [
+        ("2026–Present", "Associate Editor, Journal of Food and Drug Analysis (Official Journal of the Taiwan Food and Drug Administration)"),
+        ("2014–Present", "Associate Editor, Pharmacoepidemiology and Drug Safety (Official Journal of the International Society for Pharmacoepidemiology)"),
+    ],
+    "awards": [
+        ("2025", "The 21st Tien Te Lee Biomedical Award"),
+        ("2025", "ISPE Spotlight Poster Award"),
+        ("2024", "National Science and Technology Council Outstanding Research Award"),
+        ("2024", "Cheng Hsing Outstanding Paper Award"),
+        ("2024", "National Cheng Kung University Medical College Distinguished Teacher Award"),
+        ("2024", "National Cheng Kung University Medical College Best Paper Award"),
+        ("2024", "2030 Cross-Generation Young Scholars Program"),
+        ("2023", "K. T. Li Research Award"),
+        ("2023", "Cheng Hsing Outstanding Paper Award"),
+        ("2022", "National Cheng Kung University International Top Journal Award"),
+        ("2022", "National Cheng Kung University Medical College Best Paper Award"),
+        ("2022", "National Cheng Kung University University Social Responsibility Group Teaching Excellence Award"),
+        ("2022", "Cheng Hsing Outstanding Paper Award"),
+        ("2021", "Cheng Hsing Outstanding Paper Award"),
+        ("2020", "Tainan City Anti-Drug Contribution Award"),
+        ("2020", "National Cheng Kung University Medical College Distinguished Teacher Award"),
+        ("2020", "National Cheng Kung University Medical College Excellent Teaching Mentor Award"),
+        ("2019", "National Cheng Kung University Medical College Excellent Mentor Award"),
+    ],
+    "trainee_awards": [
+        ("2026", "42nd ISPE Stanley A. Edlavitch 3rd Place Award", "Daniel Hsiang-Te Tsai"),
+        ("2026", "NCKU–UOsaka Joint Research Day Poster Competition, Outstanding Poster Award", "Kevin Yi-Chen Liou"),
+        ("2025", "Foundation for the Advancement of Outstanding Scholarship — Scholarship for Postdoctoral Researchers Conducting Overseas Research on Sustainable Development", "Miyuki Hsing-Chun Hsieh"),
+        ("2025", "National Cheng Kung University Research Day Oral Competition, 1st Prize", "Daniel Hsiang-Te Tsai"),
+        ("2025", "National Cheng Kung University Research Day Oral Competition, 2nd Prize", "Chris Tzu-Ting Su"),
+        ("2025", "National Cheng Kung University College of Medicine Summer Research Program, 1st Prize", "Vincent Ping-Sheng Chou"),
+        ("2024–2025", "Stanford / Elsevier World's Top 2% Scientists List", "Shih-Chieh Shao"),
+        ("2024", "National Cheng Kung University Grand Review and Competition for PhD Student and Postdoctoral Research Fellow Research Award", "Miyuki Hsing-Chun Hsieh"),
+        ("2024", "40th Most Highly Rated Methods Abstract Submitted by a Student", "Michael Chun-Yuan Cheng"),
+        ("2024", "40th ISPE Stanley A. Edlavitch 1st Place Award", "Chris Tzu-Ting Su"),
+        ("2024", "16th ACPE Rising Star Award", "Albert Tzu-Ming Chuang"),
+        ("2024", "National Cheng Kung University College of Medicine Summer Research Program, 2nd Prize", "Maddie Chen-Syuan Ma"),
+        ("2023", "15th ACPE Rising Star Award", "Daniel Hsiang-Te Tsai"),
+        ("2023", "National Cheng Kung University Grand Review and Competition for PhD Student and Postdoctoral Research Fellow Research Award", "Steven Chin-Yao Shen"),
+        ("2023", "National Cheng Kung University Research Day Poster Competition, Big Data Analysis Group, 2nd Prize", "Steven Chin-Yao Shen"),
+        ("2023", "National Cheng Kung University College of Medicine Summer Research Program, Outstanding Award", "Kevin Yi-Chen Liou"),
+        ("2023", "National Cheng Kung University College of Medicine Summer Research Program, 2nd Prize", "Vincent Ping-Sheng Chou"),
+        ("2021", "37th ISPE Andrew McAfee Award", "Steven Chin-Yao Shen"),
+        ("2021", "13th ACPE Rising Star Award", "Shih-Chieh Shao"),
+    ],
+    "courses": [
+        ("Pharmacotherapy", "PharmD; 14 credits",
+         "Covers the pathophysiology and pharmacotherapeutic management of diseases across major clinical specialties, including gastroenterology and hepatology, cardiology, pulmonology, nephrology, infectious diseases, hematology and oncology, and general internal medicine."),
+        ("Evidence-based Medicine and Study Design", "MS and PhD; 2 credits",
+         "Introduces the fundamental concepts and methods of evidence-based medicine, including meta-analysis, cohort studies and case-control studies, establishing the methodological foundation for further study in pharmacoepidemiology."),
+        ("Pharmacoepidemiology", "MS and PhD; 2 credits",
+         "Covers major pharmacoepidemiologic methods and study designs, including propensity score methods, target trial emulation, and self-controlled designs, developing students' ability to apply counterfactual reasoning to medication-related research questions."),
+        ("Secondary Data Management (SAS software)", "MS and PhD; 1 credit",
+         "Introduces the characteristics, strengths, limitations, and appropriate selection of secondary databases, with hands-on SAS training to manage and analyze secondary data using descriptive and inferential statistics."),
+        ("Advanced Pharmacoepidemiology", "MS and PhD; 2 credits",
+         "Builds on the foundational Pharmacoepidemiology course to examine advanced methods for causal inference in observational research, including time-related biases, competing risks, clone-censor-weight approaches, and sequential trial emulation."),
+        ("Seminar in Pharmacoepidemiology", "MS and PhD; 8 credits",
+         "Develops students' logical reasoning and critical appraisal skills through research presentations, literature reviews, and group discussions, identifying and refining feasible directions for pharmacoepidemiologic research."),
+    ],
+    "grants": [
+        ("2026", "Preparedness for Unbiased Real World Evidence (PURE): federated network for transparency, outcome validity and the ICH standards (1/3)", "NSTC"),
+        ("2026", "Development of Open Causal Effect Analysis Network for Real-world Data (OCEAN) (3/4)", "NSTC"),
+        ("2025", "Development of Open Causal Effect Analysis Network for Real-world Data (OCEAN) (2/4)", "NSTC"),
+        ("2024", "Development of Open Causal Effect Analysis Network for Real-world Data (OCEAN) (1/4)", "NSTC"),
+        ("2023", "Predicting Real-world Effectiveness of new Drugs using International big data and Clinical Trial results (PREDICT) (3/3)", "NSTC"),
+        ("2022", "Predicting Real-world Effectiveness of new Drugs using International big data and Clinical Trial results (PREDICT) (2/3)", "NSTC"),
+        ("2021", "Predicting Real-world Effectiveness of new Drugs using International big data and Clinical Trial results (PREDICT) (1/3)", "NSTC"),
+        ("2018", "Develop Data Protection Analytical Approaches for Medical Big Data Analysis — using the comparative effectiveness of ophthalmologic biologic agents as an example", "NSTC"),
+        ("2017", "Establishment of Real World Research Model for Multinational Pharmacoepidemiologic Study — the Antipsychotics Use in Children, Adolescents, and Young Adults", "NSTC"),
+        ("2025", "Sustainability Development and University Network Responsibility In Social Pharmacy Education (SUNRISE)", "Teaching & USR"),
+        ("2024", "MBTI Framework Integration for Simulating Real Patient Personalities in Pharmacotherapy Courses: To Enhance Social Connections among Students", "Teaching & USR"),
+        ("2022", "Real World Learning to Cultivate University Social Responsibility for Pharmacy Students (III)", "Teaching & USR"),
+        ("2021", "Real World Learning to Cultivate University Social Responsibility for Pharmacy Students (II)", "Teaching & USR"),
+        ("2020", "Real World Learning to Cultivate University Social Responsibility for Pharmacy Students (I)", "Teaching & USR"),
+    ],
+}
+
+
+def timeline_html(rows):
+    return "".join(
+        f'<li><span class="yr2">{html.escape(y)}</span><span class="tx">{html.escape(t)}</span></li>'
+        for y, t in rows)
+
+
 def load_ids():
     """DOI / PubMed / PMC identifiers resolved by resolve_ids.py, if it has run.
 
@@ -232,6 +378,29 @@ def build():
                                  for n in split_names(block))
     years = sorted({p["year"] for p in pubs}, reverse=True)
 
+    bio_html = "".join(f"<p>{html.escape(p)}</p>" for p in PROFILE["bio"])
+    tags_html = "".join(f"<span>{html.escape(t)}</span>" for t in PROFILE["expertise"])
+    education_html = timeline_html(PROFILE["education"])
+    leadership_html = timeline_html(PROFILE["leadership"])
+    editor_html = timeline_html(PROFILE["editor"])
+    awards_html = timeline_html(PROFILE["awards"])
+    trainee_html = "".join(
+        f'<li><span class="yr2">{html.escape(y)}</span><span class="tx">{html.escape(t)}'
+        f' <span class="who2">— {html.escape(who)}</span></span></li>'
+        for y, t, who in PROFILE["trainee_awards"])
+    courses_html = "".join(
+        f'<div class="course"><h3>{html.escape(title)}</h3>'
+        f'<p class="cred">{html.escape(cred)}</p><p>{html.escape(desc)}</p></div>'
+        for title, cred, desc in PROFILE["courses"])
+    grant_groups = []
+    for label in ("NSTC", "Teaching & USR"):
+        rows = [(y, t) for y, t, g in PROFILE["grants"] if g == label]
+        if rows:
+            grant_groups.append(
+                f'<h3 class="subhead">{html.escape(label)}</h3><ul class="timeline">'
+                + timeline_html(rows) + "</ul>")
+    grants_html = "".join(grant_groups)
+
     sections = []
     for y in years:
         items = [p for p in pubs if p["year"] == y]
@@ -278,10 +447,10 @@ def build():
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Publications — Edward Chia-Cheng Lai</title>
-<meta name="description" content="Peer-reviewed publications of Edward Chia-Cheng Lai, Professor, School of Pharmacy, National Cheng Kung University, and Director of the Population Health Data Center (PHDc)." />
-<meta property="og:title" content="Publications — Edward Chia-Cheng Lai" />
-<meta property="og:description" content="{stats['papers']} peer-reviewed publications." />
+<title>Edward Chia-Cheng Lai — Curriculum Vitae</title>
+<meta name="description" content="Curriculum vitae of Edward Chia-Cheng Lai, Professor, School of Pharmacy, National Cheng Kung University, and Director of the Population Health Data Center (PHDc): bio, positions, leadership, editor experience, awards, grants, teaching, and {stats['papers']} peer-reviewed publications." />
+<meta property="og:title" content="Edward Chia-Cheng Lai — Curriculum Vitae" />
+<meta property="og:description" content="Bio, positions, leadership, awards, grants, teaching, and {stats['papers']} peer-reviewed publications." />
 <meta property="og:type" content="profile" />
 <style>
   :root {{
@@ -354,6 +523,35 @@ def build():
   footer .wrap {{ padding-top:1.6rem; padding-bottom:2.5rem; font-size:.8rem; color:var(--muted); }}
   .none {{ display:none; }}
   #empty {{ display:none; color:var(--muted); font-size:.9rem; padding:1rem 0; }}
+
+  nav.jump {{ display:flex; flex-wrap:wrap; gap:.3rem 1.1rem; margin-top:1.4rem; }}
+  nav.jump a {{ font-size:.82rem; font-weight:600; color:var(--brand-600); text-decoration:none; }}
+  nav.jump a:hover {{ text-decoration:underline; }}
+
+  section.block {{ margin-bottom:2.8rem; scroll-margin-top:1rem; }}
+  section.block h2 {{ font-size:1.22rem; color:var(--brand-700); margin:0 0 1.1rem; }}
+  .bio p {{ margin:0 0 .9rem; line-height:1.7; font-size:.93rem; }}
+  .bio p:last-child {{ margin-bottom:0; }}
+  .tags {{ display:flex; flex-wrap:wrap; gap:.4rem; }}
+  .tags span {{ background:var(--brand-50); color:var(--brand-700); font-size:.78rem;
+    font-weight:600; padding:.3rem .65rem; border-radius:999px; }}
+
+  ul.timeline {{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:.7rem; }}
+  ul.timeline li {{ display:flex; gap:1.1rem; font-size:.9rem; line-height:1.55; }}
+  ul.timeline .yr2 {{ flex:0 0 7.2rem; color:var(--muted); font-variant-numeric:tabular-nums;
+    font-weight:700; font-size:.82rem; padding-top:.1rem; }}
+  ul.timeline .tx {{ flex:1; color:var(--body); }}
+  ul.timeline .who2 {{ color:var(--muted); font-size:.85rem; }}
+  h3.subhead {{ font-size:.78rem; text-transform:uppercase; letter-spacing:.08em;
+    color:var(--muted); margin:1.3rem 0 .7rem; }}
+  h3.subhead:first-child {{ margin-top:0; }}
+
+  .course {{ border-left:2px solid var(--line); padding-left:1rem; margin-bottom:1.2rem; }}
+  .course:last-child {{ margin-bottom:0; }}
+  .course h3 {{ margin:0 0 .2rem; font-size:.95rem; color:var(--ink); font-weight:700; }}
+  .course .cred {{ font-size:.76rem; color:var(--muted); margin:0 0 .4rem; text-transform:uppercase;
+    letter-spacing:.04em; }}
+  .course p {{ margin:0; font-size:.85rem; color:var(--body); line-height:1.6; }}
 </style>
 </head>
 <body>
@@ -364,10 +562,63 @@ def build():
     <p class="who"><strong>Professor</strong>, School of Pharmacy, National Cheng Kung University, Tainan, Taiwan &middot;
       <strong>Director</strong>, Population Health Data Center (PHDc) &middot;
       Board Director, ISPE &middot; Education Lead, AsPEN</p>
+    <nav class="jump">
+      <a href="#bio">Bio</a><a href="#positions">Positions</a><a href="#leadership">Leadership</a>
+      <a href="#editor">Editor Experience</a><a href="#awards">Awards</a><a href="#grants">Grants</a>
+      <a href="#teaching">Teaching</a><a href="#trainees">Trainee Awards</a><a href="#publications">Publications</a>
+    </nav>
   </div>
 </header>
 
 <main class="wrap">
+  <section class="block bio" id="bio">
+    <h2>Bio</h2>
+    {bio_html}
+  </section>
+
+  <section class="block" id="expertise">
+    <h2>Expertise</h2>
+    <div class="tags">{tags_html}</div>
+  </section>
+
+  <section class="block" id="positions">
+    <h2>Education &amp; Work Experience</h2>
+    <ul class="timeline">{education_html}</ul>
+  </section>
+
+  <section class="block" id="leadership">
+    <h2>Leadership</h2>
+    <ul class="timeline">{leadership_html}</ul>
+  </section>
+
+  <section class="block" id="editor">
+    <h2>Editor Experience</h2>
+    <ul class="timeline">{editor_html}</ul>
+  </section>
+
+  <section class="block" id="awards">
+    <h2>Awards &amp; Honors</h2>
+    <ul class="timeline">{awards_html}</ul>
+  </section>
+
+  <section class="block" id="grants">
+    <h2>Funded Research Projects</h2>
+    {grants_html}
+  </section>
+
+  <section class="block" id="teaching">
+    <h2>Teaching</h2>
+    <p class="legend" style="margin-top:-.3rem">As lead instructor, School of Pharmacy, National Cheng Kung University.</p>
+    {courses_html}
+  </section>
+
+  <section class="block" id="trainees">
+    <h2>Trainee Achievements</h2>
+    <ul class="timeline">{trainee_html}</ul>
+  </section>
+
+  <section class="block" id="publications">
+  <h2>Publications</h2>
   <div class="stats">
     <span><b>{stats['papers']}</b> peer-reviewed papers</span>
     <span><b>{stats['citations']}</b> citations</span>
@@ -391,12 +642,13 @@ def build():
 
   <p id="empty">No publications match that search.</p>
   {"".join(sections)}
+  </section>
 </main>
 
 <footer>
   <div class="wrap">
     Compiled from the public version of Prof. Lai's curriculum vitae (August 2026).
-    Impact factors and rankings are those recorded at the time each paper was listed.
+    Impact factors and category rankings are recorded on file but not shown here.
   </div>
 </footer>
 
