@@ -208,7 +208,7 @@ def author_map(pubs):
 # English portion of each entry is usable and is what's kept here. Everything
 # below is transcribed from CV_EDLai_20260821, with two changes Prof. Lai asked
 # for directly: his 2025 ISPE Spotlight Poster Award (not on the CV) is added,
-# and Kevin Yi-Chen Liou's 2025 ACPE Rising Star line is dropped at his request.
+# and Kevin Yi-Chen Liao's 2025 ACPE Rising Star line is dropped at his request.
 # PII on the CV itself (sex, birth year, mobile, fax, personal email/extension)
 # is never carried onto this public page.
 
@@ -272,7 +272,7 @@ PROFILE = {
     ],
     "trainee_awards": [
         ("2026", "42nd ISPE Stanley A. Edlavitch 3rd Place Award", "Daniel Hsiang-Te Tsai"),
-        ("2026", "NCKU–UOsaka Joint Research Day Poster Competition, Outstanding Poster Award", "Kevin Yi-Chen Liou"),
+        ("2026", "NCKU–UOsaka Joint Research Day Poster Competition, Outstanding Poster Award", "Kevin Yi-Chen Liao"),
         ("2025", "Foundation for the Advancement of Outstanding Scholarship — Scholarship for Postdoctoral Researchers Conducting Overseas Research on Sustainable Development", "Miyuki Hsing-Chun Hsieh"),
         ("2025", "National Cheng Kung University Research Day Oral Competition, 1st Prize", "Daniel Hsiang-Te Tsai"),
         ("2025", "National Cheng Kung University Research Day Oral Competition, 2nd Prize", "Chris Tzu-Ting Su"),
@@ -286,7 +286,7 @@ PROFILE = {
         ("2023", "15th ACPE Rising Star Award", "Daniel Hsiang-Te Tsai"),
         ("2023", "National Cheng Kung University Grand Review and Competition for PhD Student and Postdoctoral Research Fellow Research Award", "Steven Chin-Yao Shen"),
         ("2023", "National Cheng Kung University Research Day Poster Competition, Big Data Analysis Group, 2nd Prize", "Steven Chin-Yao Shen"),
-        ("2023", "National Cheng Kung University College of Medicine Summer Research Program, Outstanding Award", "Kevin Yi-Chen Liou"),
+        ("2023", "National Cheng Kung University College of Medicine Summer Research Program, Outstanding Award", "Kevin Yi-Chen Liao"),
         ("2023", "National Cheng Kung University College of Medicine Summer Research Program, 2nd Prize", "Vincent Ping-Sheng Chou"),
         ("2021", "37th ISPE Andrew McAfee Award", "Steven Chin-Yao Shen"),
         ("2021", "13th ACPE Rising Star Award", "Shih-Chieh Shao"),
